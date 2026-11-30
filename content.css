@@ -1575,3 +1575,10 @@ html[data-ff-rtl] div.group:has(> [data-ff-hero-host="ceo"] > .ffh[data-status="
 
 /* ------------------------------------------------------------------ ۹) ناوبری: برچسب‌های دوخطی */
 html[data-ff] .ffd-nav a { line-height: 1.5; }
+
+/* ------------------------------------------------------------------ ۱۰) نمودار قیف: از انار به زعفرانِ کم‌رنگ، نه ارغوانی تند */
+html[data-ff] svg stop[stop-color="#e20074" i] { stop-color: var(--ff-pri); }
+html[data-ff] svg stop[stop-color="#8b5cf6" i] { stop-color: color-mix(in srgb, var(--ff-pri) 40%, var(--ff-saffron-2)); }
+
+/* ------------------------------------------------------------------ ۱۱) صفحه‌ی ورود: دکمه با جوهر و حلقه‌ی تمرکز روشن */
+html[data-ff] form button[type="submit"] { border-radius: var(--v3-r) !important; font-weight: 700 !important; letter-spacing: 0 !important; }
