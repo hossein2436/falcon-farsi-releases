@@ -1554,7 +1554,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const items = []; const re = /\s*(?:and\s+|,\s*)?([^,()]+?) \(([^()]*)\)/g; let x;
       while ((x = re.exec(list))) items.push(`${tr(x[1].replace(/^and\s+/i, "").trim())} (${orders(pts(x[2]))})`);
       if (!items.length) return null;
-      return `${/gaps/i.test(k) ? "بیشترین شکاف برآوردیِ سفارش" : "بیشترین سفارشِ اضافه‌ی برآوردی"}: ${items.join("، ")}`;
+      return `${/gaps/i.test(k) ? "بیشترین شکاف برآوردی سفارش" : "بیشترین سفارش اضافه‌ی برآوردی"}: ${items.join("، ")}`;
     });
     r(/^vs avg (\d+) (Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*$/i, (m, n, x) => `در برابر میانگین ${n} ${day(x)}ِ گذشته`);
     r(/^([\d.,]+[KMB]?) actual · ([\d.,]+[KMB]?) expected$/i, (m, a, b) => `${a} واقعی · ${b} مورد انتظار`);
@@ -3407,7 +3407,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         h("span", { class: "ffh-why-bar", "aria-hidden": "true" }, h("i", { class: x.pt < 0 ? "is-down" : "is-up", style: { width: `${Math.max(4, (Math.abs(x.orders || 0) / max) * 100).toFixed(1)}%` } })),
         h("span", { class: "ffh-why-o" }, x.orders != null ? `حدود ${iso(fa(x.ordersTxt))} سفارش` : "")));
       main.appendChild(h("div", { class: "ffh-why" },
-        h("h3", null, why.gaps ? (why.dir === "rise" ? "بیشترین سفارشِ اضافه‌ی برآوردی" : "بیشترین شکاف برآوردیِ سفارش") : why.dir === "rise" ? "رشد از کجا آمده" : "افت از کجا آمده"),
+        h("h3", null, why.gaps ? (why.dir === "rise" ? "بیشترین سفارش اضافه‌ی برآوردی" : "بیشترین شکاف برآوردی سفارش") : why.dir === "rise" ? "رشد از کجا آمده" : "افت از کجا آمده"),
         h("ol", null, rows),
         why.together ? h("p", { class: "ffh-why-sum" }, `این ${fa(why.items.length)} مورد روی هم حدود ${iso(fa(why.together))} از ${iso(fa(why.of))} سفارش ${why.dir === "rise" ? "اضافه" : "کمبود"} را توضیح می‌دهند.`) : null));
     } else if (v.reason) {
