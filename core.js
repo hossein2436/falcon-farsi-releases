@@ -3573,8 +3573,10 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const host = p.parentElement; if (!host) return;
       if (p.closest('[role="dialog"]')) {
         const hide = [p];
-        const nx = p.nextElementSibling;
-        if (nx && nx.tagName === "P" && /رکورد|record/i.test(nx.textContent)) hide.push(nx);
+        // جمله‌های بعدی (علت، «اول اینجا را ببین»، رکوردها) در خود کارت آمده‌اند؛ تا «این عدد چطور…» و فهرست بخش‌ها پنهان شوند
+        for (let nx = p.nextElementSibling; nx && nx.tagName !== "A" && !/cursor-help/.test(nx.className) && !nx.classList.contains("ffh"); nx = nx.nextElementSibling) {
+          if (/رکورد|record|Largest|بیشترین|اول اینجا|Look first|Compared|شکاف/i.test(nx.textContent)) hide.push(nx);
+        }
         out.push({ host, before: p, hide, variant: "modal" });
       } else if (p.closest(".ck-hero")) {
         out.push({ host, before: host.firstElementChild, hide: [...host.children].filter((c) => !c.classList.contains("ffh")), variant: "cro" });
