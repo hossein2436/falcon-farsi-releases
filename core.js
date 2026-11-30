@@ -1,4 +1,4 @@
-/* falcon-farsi core v2.8.0 · compat-marker: __fxLoaded */
+/* falcon-farsi core v3.0.0 · compat-marker: __fxLoaded */
 /* فالکون · پوسته‌ی فارسی — فرهنگ واژه‌ها (v2)
    کلید: متن انگلیسی با حروف کوچک و فاصله‌ی یکسان. اصطلاحات جاافتاده (CR، Close Cart، Supertype، Gem، Off-Box،
    Meal For One، Retention، Funnel، RCA، pp/pt، نام پلتفرم‌ها و رویدادها) عمداً انگلیسی می‌مانند. */
@@ -1444,6 +1444,91 @@ window.FF_DICT = {
   "labels": "برچسب‌ها",
   "tehran": "تهران",
   "status is comparative, not a fixed threshold.": "وضعیت نسبی است، نه یک آستانه‌ی ثابت.",
+  /* ── v3: قالب تازه‌ی قیف‌های کلان (جست‌وجو، پارتی، Meal For One، Best Value، لندینگ، ...) ── */
+  "funnel cr (net)": "CR قیف (خالص)",
+  "funnel cr": "CR قیف",
+  "entered sessions": "سشن‌های ورودی",
+  "entered": "ورودی",
+  "entered (cr base)": "ورودی (مبنای CR)",
+  "entered (cs base)": "ورودی (مبنای CR)",
+  "share of platform": "سهم از پلتفرم",
+  "sessions / net orders": "سشن / سفارش خالص",
+  "search page view": "بازدید صفحه‌ی جست‌وجو",
+  "landing page view": "بازدید لندینگ",
+  "vendor menu": "منوی فروشنده",
+  "micro funnels": "قیف‌های خُرد",
+  "each entry point of this funnel, ranked. click a column title to rank by it, a row to see its funnel above.": "همه‌ی نقطه‌های ورودِ این قیف، رتبه‌بندی‌شده. روی عنوان ستون بزنید تا بر اساس آن مرتب شود، و روی هر ردیف تا قیفش بالا نشان داده شود.",
+  "each platform's share of this funnel's sessions and net orders, and its crs.": "سهم هر پلتفرم از سشن‌ها و سفارش‌های خالص این قیف، و CRهایش.",
+  "more detail": "جزئیات بیشتر",
+  "city -1": "شهر نامشخص",
+  "none": "هیچ",
+  "home search box": "کادر جست‌وجوی خانه",
+  "list search box": "کادر جست‌وجوی لیست",
+  "result product card": "کارت محصول در نتایج",
+  "result tab": "تب نتایج",
+  "result filter": "فیلتر نتایج",
+  "show all vendors": "نمایش همه‌ی فروشنده‌ها",
+  "result vendor card": "کارت فروشنده در نتایج",
+  "list card": "کارت لیست",
+  "home show more": "«بیشتر» در خانه",
+  "home card": "کارت خانه",
+  "list show more": "«بیشتر» در لیست",
+  "party page card": "کارت صفحه‌ی پارتی",
+  "offbox tab card": "کارت تب Off-Box",
+  "card click": "کلیک کارت",
+  "card impression": "Impression کارت",
+  "landing vendor card": "کارت فروشنده در لندینگ",
+  "landing product card": "کارت محصول در لندینگ",
+  "pro landing card": "کارت لندینگ Pro",
+  "banner kalabarg": "بنر کالابرگ",
+  "banner vendor menu": "بنر منوی فروشنده",
+  "banner home other": "بنرهای دیگر خانه",
+  "banner vendor list other": "بنرهای دیگر لیست فروشنده‌ها",
+  "bottom nav orders": "سفارش‌ها در نوار پایین",
+  "open baskets icon": "آیکون سبدهای باز",
+  "open baskets continue": "ادامه‌ی سبد باز",
+  "favorite vendor": "فروشنده‌ی محبوب",
+  "vendor list card": "کارت لیست فروشنده‌ها",
+  "home vendor card": "کارت فروشنده در خانه",
+  "fbt banner": "بنر FBT",
+  "home carousel title": "عنوان کاروسل خانه",
+  "gem page vendor card": "کارت فروشنده در صفحه‌ی Gem",
+  "gem page tab": "تب صفحه‌ی Gem",
+  "category home row": "ردیف دسته‌بندی در خانه",
+  "chips are the change of that share vs the comparison period.": "چیپ‌ها تغییر همین سهم نسبت به دوره‌ی مقایسه‌اند.",
+  "a session can place more than one order, so gross can be above close cart.": "یک سشن می‌تواند بیش از یک سفارش ثبت کند، پس ناخالص می‌تواند از Close Cart بیشتر باشد.",
+  "a session that changes channel is counted under each, and users are summed per day, so do not add sessions or users across channels.": "سشنی که کانالش عوض می‌شود زیر هر دو شمرده می‌شود و کاربرها روزبه‌روز جمع می‌شوند؛ پس سشن یا کاربر کانال‌ها را با هم جمع نزنید.",
+  "current": "اکنون",
+  "acknowledged": "دیده شد",
+  "investigating": "در حال بررسی",
+  "acknowledge": "دیدم",
+  "resolve": "حل شد",
+  "actions": "اقدام‌ها",
+  "history": "تاریخچه",
+  "judged day": "روزِ سنجیده‌شده",
+  "what was the cause? (optional)": "علت چه بود؟ (اختیاری)",
+  "search city…": "جست‌وجوی شهر…",
+  "search city...": "جست‌وجوی شهر…",
+  /* ── v3: سیگنال‌ها، منبع داده، دستیار داده ── */
+  "product manager": "مدیر محصول",
+  "data assistant": "دستیار داده",
+  "local model, may be wrong. verify figures.": "مدل محلی است و ممکن است اشتباه کند؛ عددها را خودتان بررسی کنید.",
+  "ask a question…": "سؤالتان را بپرسید…",
+  "ask a question...": "سؤالتان را بپرسید…",
+  "send": "ارسال",
+  "stored tabs": "جدول‌های ذخیره",
+  "clickhouse table": "جدول ClickHouse",
+  "marts tables": "جدول‌های marts",
+  "last written": "آخرین نوشتن",
+  "show sql": "نمایش SQL",
+  "hide sql": "پنهان کردن SQL",
+  "copy sql": "کپی SQL",
+  "copied": "کپی شد",
+  "none (computed / app database)": "ندارد (محاسبه‌شده / پایگاه‌داده‌ی اپ)",
+  "one day read from platform_marts.": "یک روز از platform_marts خوانده می‌شود.",
+  "platform daily": "Platform Daily",
+  "platform entry daily": "Platform Entry Daily",
+  "endpoint": "Endpoint",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1734,6 +1819,31 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Conversion (.+?) pt: with more orders than usual, a lower rate is more traffic, not missed orders$/i, (m, a) => `نرخ تبدیل ${a} واحد: با سفارشِ بیشتر از معمول، نرخ پایین‌تر یعنی ترافیک بیشتر، نه سفارشِ ازدست‌رفته`);
     r(/^Possible campaign: Net orders (.+?)× their usual, (.+?) sessions$/i, (m, a, b) => `کمپین احتمالی: سفارش خالص ${a}× معمول، ${b} سشن`);
     r(/^(Incident|Recovery) (\d{1,2}:\d{2}\s*[–-]\s*\d{1,2}:\d{2})$/i, (m, k, t) => `${/incident/i.test(k) ? "رخداد" : "بازیابی"} ${t}`);
+    // v3: قالب قیف‌های کلان
+    const FSTEP = (x) => PARTS[norm(x)] || (T(x) === x ? tr(x) : T(x));
+    r(/^Net ÷ (Entered|First click|.+?) · Gross (.+)$/i, (m, b, g) => `خالص ÷ ${FSTEP(b)} · ناخالص ${g}`);
+    r(/^Net ÷ ([\d.,]+[KMB]?) platform valid sessions$/i, (m, a) => `خالص ÷ ${a} سشن معتبر پلتفرم`);
+    r(/^([\d.,]+ ?%) of platform valid sessions$/i, (m, a) => `${a} از سشن‌های معتبر پلتفرم`);
+    r(/^([\d.,]+ ?%) of platform Net orders$/i, (m, a) => `${a} از سفارش‌های خالص پلتفرم`);
+    r(/^All of (.+)$/i, (m, a) => `همه‌ی ${FSTEP(a)}`);
+    r(/^(.+?) · (.+?) page$/i, (m, a, b) => { const A = PARTS[norm(a)] || T(a); if (A === a) return null; return `${A} · صفحه‌ی ${FSTEP(b)}`; });
+    r(/^Qa (.+)$/, (m, a) => `دسترسی سریع · ${iso(a)}`);
+    r(/^Percent under each count is the share of the first stage \((.+?)\); the Funnel CR is Net ÷ (.+?), the CR base$/i,
+      (m, a, b) => `درصد زیر هر عدد، سهم آن از مرحله‌ی اول (${FSTEP(a)}) است؛ CR قیف = خالص ÷ ${FSTEP(b)} (مبنای CR)`);
+    r(/^The (\d+) cities with the most Net orders; shares are of this funnel's total$/i, (m, n) => `${n} شهرِ دارای بیشترین سفارش خالص؛ سهم‌ها از کل این قیف است`);
+    r(/^([\d.,]+[KMB]?) sessions with a close cart$/i, (m, a) => `${a} سشن با Close Cart`);
+    r(/^(\d+) (?:small values|مقدار کوچک): (.+)$/i, (m, n, a) => `${n} مقدار کوچک: ${a}`);
+    r(/^Order rate = Net orders \/ all sessions of that channel \(days with orders only, from (.+?)\), not the Overall CR \(which divides by valid sessions\)$/i,
+      (m, a) => `نرخ سفارش = سفارش خالص / همه‌ی سشن‌های آن کانال (فقط روزهای دارای سفارش، از ${a})، نه CR کلی (که بر سشن‌های معتبر تقسیم می‌کند)`);
+    r(/^On (.+?) it (fell|rose|dropped|climbed|grew) to (.+?), (.+?) (below|above) its (.+?) of (.+?)$/i,
+      (m, dt, k, x, y, w, lab, z) => `در ${T(dt)} ${/fell|dropped/i.test(k) ? "به" : "تا"} ${x} ${/fell|dropped/i.test(k) ? "افت کرد" : "بالا رفت"}؛ ${y} ${w.toLowerCase() === "below" ? "پایین‌تر" : "بالاتر"} از ${T(lab)} (${z})`);
+    r(/^([−+-]?[\d.,]+[KMB]?) orders against the usual on that day$/i, (m, a) => `${a} سفارش نسبت به معمولِ همان روز`);
+    r(/^(.+?) orders (lost|gained) · (.+)$/i, (m, n, k, o) => `${n} سفارش ${k.toLowerCase() === "lost" ? "از دست رفت" : "بیشتر"} · ${T(o)}`);
+    const NONE = { home_untracked: "خانه (ردیابی‌نشده)", other: "سایر", direct_menu: "منوی مستقیم", google: "گوگل", snapp_apps: "اپ‌های اسنپ", payment_return: "بازگشت از پرداخت", deeplink: "دیپ‌لینک", push: "پوش", sms: "پیامک" };
+    r(/^none:([a-z_]+)$/, (m, a) => `بدون کلیک ورود · ${NONE[a] || iso(a)}`);
+    r(/^Read from platform_marts every (\d+) minutes(?: \(the latest (\d+) days again\))?(?:; (.+))?$/i, (m, n, d2, rest) => `هر ${n} دقیقه از platform_marts خوانده می‌شود` + (d2 ? ` (${d2} روز آخر دوباره)` : "") + (rest ? `؛ ${rest.replace(/the numbers follow the marts' definitions \(one attribution per order, real money from vw_orders\)/i, "عددها تعریف‌های marts را دنبال می‌کنند (یک انتساب برای هر سفارش، مبلغ واقعی از vw_orders)")}` : ""));
+    r(/^Calendar Pulse: today's occasion and Tehran's current weather([\s\S]*)$/i, (m, rest) => `تقویم: مناسبت امروز و هوای فعلی تهران${rest}`);
+    r(/^Try: “(.+?)” or “(.+?)”$/i, (m, a, b) => `مثلاً بپرسید: «${a}» یا «${b}»`);
     r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
     r(/^valid ([\d.,]+[KMB]?)$/i, (m, a) => `معتبر ${a}`);
     r(/^gross ([\d.,]+[KMB]?)$/i, (m, a) => `ناخالص ${a}`);
@@ -1989,6 +2099,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       [/\bpartial day\b/gi, "روز ناقص"],
       [/\busual = (\d+) days\b/gi, "معمول = $1 روز"],
       [/\b(\d+)-week median\b/gi, "میانه‌ی $1 هفته‌ای"],
+      [/\bdust (\d+) µg\/m³/gi, "گردوغبار $1 µg/m³"],
     ];
 
     const SPLIT = /(?<=(?<!\b(?:Est|vs|approx|e\.g|i\.e))[.!?])\s+(?=[A-Z0-9“"(⁦])/;
@@ -2034,6 +2145,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         return sign || (u && u.trim() !== "%") ? LRI + out + PDI : out;
       });
     }
+    /* «·» کنار رقم فارسی با «۰» اشتباه گرفته می‌شود؛ کنار عدد به «،» تبدیل می‌شود (بقیه‌ی «·»ها مثل «کارت فروشنده · جست‌وجو» می‌مانند) */
+    function sepFix(s) {
+      return s.replace(/([۰-۹٪KMBk%][\u2066-\u2069]?)\s+·\s+/g, "$1، ").replace(/\s+·\s+(?=[\u2066-\u2069]?[+−\-]?[۰-۹])/g, "، ");
+    }
+    window.__ffSepFix = sepFix;
     // علائم نگارشی فارسی وقتی متن فارسی است
     function punct(s) {
       const fa = (s.replace(/[۰-۹٫٬٪]/g, "").match(/[؀-ۿ]/g) || []).length, la = (s.match(/[A-Za-z]/g) || []).length;
@@ -2056,6 +2172,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         core = punct(core);
       }
       if (S.digits && /\d/.test(core)) core = faNum(core);
+      if (S.digits && core.includes("·")) core = sepFix(core);
       if (inSvg !== "title" && !inSvg && S.rtl && /[A-Za-z]/.test(core) && !/[؀-ۿ]/.test(core) && /[\s.,:;()?!→·-]/.test(core) && !core.startsWith(LRI)) core = LRI + core + PDI;
       return lead + core + trail;
     }
@@ -2123,6 +2240,14 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     }
     window.__ffMissing = () => { try { return JSON.parse(localStorage.getItem("ff-missing") || "{}"); } catch (e) { return {}; } };
 
+    /* «روز در جریان»: فقط اولین نمونه‌ی صفحه متن می‌ماند، بقیه نقطه‌ی زنده با title */
+    let liveT = 0;
+    function markLive(p) {
+      if (!p || p.children.length || p.textContent.length > 30) return;
+      if (!p.hasAttribute("data-ff-chip")) { p.setAttribute("data-ff-chip", "live"); p.title = "روز در جریان: امروز هنوز تمام نشده"; }
+      clearTimeout(liveT);
+      liveT = setTimeout(() => { const all = document.querySelectorAll('main [data-ff-chip^="live"]'); all.forEach((e, i) => e.setAttribute("data-ff-chip", i === 0 ? "live-first" : "live")); }, 120);
+    }
     function processText(node) {
       const p = node.parentElement;
       if (!p || p.closest(SKIP) || p.closest(".ff-verdict")) return;
@@ -2130,9 +2255,15 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       if (rec && cur === rec.out) return;
       if (S.translate && !p.closest("svg")) { const src0 = rec && cur === "" ? rec.src : cur; if (VERDICT.test(src0.trim()) && renderVerdict(node, src0)) return; }
       const out = transform(cur, p.tagName === "TITLE" ? "title" : !!p.closest("svg"));
+      if (S.digits && /^\s*·\s*$/.test(cur) && !p.closest("svg")) {   // «·» تنها بین دو عدد → «،»
+        const sib = (n, dir) => { let x = n[dir]; while (x && !(x.textContent || "").trim()) x = x[dir]; return x ? (x.textContent || "").replace(/[\u2066-\u2069]/g, "").trim() : ""; };
+        const P1 = sib(node.parentNode === p && node.previousSibling ? node : p, "previousSibling"), N1 = sib(node.parentNode === p && node.nextSibling ? node : p, "nextSibling");
+        if (/[۰-۹٪KMB]$/.test(P1) || /^[+−\-]?[۰-۹]/.test(N1)) { const o2 = cur.replace("·", "،"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
+      }
       if (out !== cur) { recs.set(node, { src: cur, out }); touched.add(node); node.nodeValue = out; }
       else if (rec) { recs.delete(node); touched.delete(node); }
       if (/[A-Za-z]{3}/.test(out) && !p.closest("svg,title") && p.offsetParent !== null) noteMissing(out);
+      if (/^\s*day in progress\s*$/i.test(cur) || (rec && /^\s*day in progress\s*$/i.test(rec.src))) markLive(p);
     }
     function processAttrs(el) {
       if (!S.translate && !S.digits) return;
@@ -2190,10 +2321,32 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       joined.add(el);
       return true;
     }
+    /* جمله‌ای که لای چند <span> شکسته («On ‹date› it fell to ‹x›, ‹y› below its ‹label› of ‹z›.»): کل جمله یکجا ترجمه
+       و بچه‌های عنصری پنهان می‌شوند. فقط برای الگوهای شناخته‌شده (RICH) تا چیدمان‌های دیگر دست نخورند. */
+    const RICH = [/^On .+? it (?:fell|rose|dropped|climbed|grew) to .+?, .+? (?:below|above) its .+? of .+?\.?$/i];
+    const richDone = new WeakMap();
+    function tryRich(el) {
+      if (!el || el.nodeType !== 1 || !S.translate || el.closest(SKIP) || el.closest("svg")) return false;
+      if (![...el.childNodes].some((c) => c.nodeType === 1) || ![...el.childNodes].some((c) => c.nodeType === 3 && /[A-Za-z]/.test(srcOf(c)))) return false;
+      const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); const all = []; let t;
+      while ((t = tw.nextNode())) all.push(t);
+      const full = all.map(srcOf).join("").replace(/[⁦-⁩]/g, "").replace(/\s+/g, " ").trim();
+      if (!RICH.some((re) => re.test(full))) return false;
+      if (richDone.get(el) === full) return true;
+      const out = transform(full, false);
+      const first = [...el.childNodes].find((c) => c.nodeType === 3);
+      [...el.childNodes].forEach((c) => {
+        if (c.nodeType === 1) c.setAttribute("data-ff-hide", "");
+        else if (c.nodeType === 3) { const want = c === first ? out : ""; recs.set(c, { src: srcOf(c), out: want }); touched.add(c); c.nodeValue = want; }
+      });
+      richDone.set(el, full);
+      return true;
+    }
     function processTree(n) {
       if (n.nodeType === 3) {
         const p = n.parentElement;
         if (p && (joined.has(p) || [...p.childNodes].filter((c) => c.nodeType === 3).length > 1) && tryJoin(p)) return;
+        if (p && tryRich(p)) return;
         processText(n); return isolateRuns(p);
       }
       if (n.nodeType !== 1) return;
@@ -2203,6 +2356,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       while ((x = w.nextNode())) { texts.push(x); if (x.parentElement) parents.add(x.parentElement); }
       const done = new Set();
       parents.forEach((p) => { if (tryJoin(p)) done.add(p); });
+      parents.forEach((p) => { if (!done.has(p) && tryRich(p)) done.add(p); });
       for (const t of texts) if (!done.has(t.parentElement)) processText(t);
       parents.forEach((p) => { if (!done.has(p)) isolateRuns(p); });
       if (n.hasAttribute && (n.hasAttribute("title") || n.hasAttribute("aria-label") || n.hasAttribute("placeholder"))) processAttrs(n);
@@ -2464,7 +2618,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
       else e.setAttribute(k, v === true ? "" : v);
     }
-    for (const k of kids.flat(Infinity)) if (k != null && k !== false) e.appendChild(typeof k === "string" || typeof k === "number" ? document.createTextNode(String(k)) : k);
+    for (const k of kids.flat(Infinity)) if (k != null && k !== false) e.appendChild(typeof k === "string" || typeof k === "number" ? document.createTextNode(window.__ffSepFix ? window.__ffSepFix(String(k)) : String(k)) : k);
     return e;
   };
   const NS = "http://www.w3.org/2000/svg";
@@ -2477,7 +2631,10 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
 
   /* ================================================================ داده */
   const cache = new Map();
+  let track = null;   // پیشرفت منبع‌ها در حالت بارگذاری
+  const trackLabel = () => { if (track && track.el && track.el.isConnected) track.el.textContent = track.n > 1 ? `در حال دریافت داده‌ها — ${fa(track.ok)} از ${fa(track.n)} منبع آماده` : "در حال آماده‌سازی داشبورد…"; };
   async function api(path, ttl = 300000) {
+    if (track) { const t = track; t.n++; trackLabel(); const done = () => { if (track === t) { t.ok++; trackLabel(); } }; setTimeout(() => { const pp = cache.get(path); if (pp) pp.p.then(done, done); }, 0); }
     const hit = cache.get(path);
     if (hit && Date.now() - hit.t < ttl) return hit.p;
     const p = fetch(path, { credentials: "same-origin", headers: { Accept: "application/json" }, __ff: 1 }).then(async (r) => {
@@ -2719,9 +2876,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     body.appendChild(h("p", { class: "ffd-lead" }, d.desc));
     const grid = h("div", { class: "ffd-grid ffd-loading" }, d.slow ? h("p", { class: "ffd-wait" }, d.slow) : null, [1, 2, 3, 4].map((i) => h("div", { class: "ffd-skel" }, i === 1 && window.__ffMotion ? window.__ffMotion.lattice("در حال آماده‌سازی داشبورد…") : null)));
     body.appendChild(grid);
+    track = { n: 0, ok: 0, el: grid.querySelector(".ffl-t") };
     try {
       const out = await d.render(Object.assign({}, window.__ffDash, { rerender: () => { if (cur === d.id) render(); } }));
       if (cur !== d.id || tok !== renderTok) return;
+      track = null;
       grid.className = "ffd-grid"; grid.textContent = "";
       (Array.isArray(out) ? out : [out]).forEach((x) => x && grid.appendChild(x));
       panel.querySelector(".ffd-updated").textContent = "به‌روز: " + new Date().toLocaleTimeString("fa-IR", { hour: "2-digit", minute: "2-digit" });
@@ -2759,7 +2918,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     if (!nav || nav.querySelector(".ffd-nav")) return;
     sideSec = h("div", { class: "ffd-nav" },
       h("p", null, "داشبوردهای فارسی"),
-      h("ul", null, DASH.map((d) => h("li", null, h("a", { href: "#ff=" + d.id, "data-id": d.id, title: d.desc, onclick: (e) => { e.preventDefault(); open(d.id); } }, h("span", { class: "ffd-nav-ico" }, d.icon || "◆"), h("span", null, d.title))))));
+      h("ul", null, DASH.map((d) => h("li", null, h("a", { href: "#ff=" + d.id, "data-id": d.id, title: d.desc, onclick: (e) => { e.preventDefault(); open(d.id); } }, h("span", { class: "ffd-nav-ico" }, d.icon || "◆"), h("span", null, d.title.length > 22 && d.short ? d.short : d.title))))));
     const first = nav.querySelector(":scope > div");
     if (first) first.after(sideSec); else nav.appendChild(sideSec);
     markNav();
@@ -3530,26 +3689,34 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       hd.confidence ? h("span", { class: "ffh-conf" }, `اطمینان ${CONF[String(hd.confidence).toLowerCase()] || T(hd.confidence)}`) : null));
 
     /* تیتر و زیرتیتر */
-    root.appendChild(h("h2", { class: "ffh-title" }, T(v.lead || d.sentence || "")));
-    if (v.detail) root.appendChild(h("p", { class: "ffh-sub" }, T(v.detail)));
+    root.appendChild(h("div", { class: "ffh-head" },
+      h("h2", { class: "ffh-title" }, T(v.lead || d.sentence || "")),
+      v.detail ? h("p", { class: "ffh-sub" }, T(v.detail)) : null));
 
-    const body = h("div", { class: "ffh-body" });
-    const main = h("div", { class: "ffh-main" });
-    const side = h("aside", { class: "ffh-side" });
+    /* روز کمپین: زمینه‌ی خواندن حکم، نه یک کارت جدا */
+    const cp = hd.campaign;
+    if (cp && (cp.ratio || cp.entry_point)) {
+      const ep = cp.entry_point ? T(cp.entry_point) : null;
+      root.appendChild(h("p", { class: "ffh-note" },
+        h("b", null, "روز کمپین"),
+        h("span", null, [cp.ratio ? `سشن‌ها ${iso(fa(Number(cp.ratio).toFixed(2)) + "×")} معمول` : "ترافیک کمپین", ep ? `بیشتر از «${ep}»` : null, cp.extra_sessions ? `${iso("+" + compact(cp.extra_sessions))} سشن اضافه` : null].filter(Boolean).join("، ") + ". "),
+        h("span", { class: "ffh-note-m" }, "نرخ تبدیلِ پایین‌تر در روز کمپین از رقیق شدن ترافیک است، نه لزوماً سفارشِ ازدست‌رفته.")));
+    }
 
     /* شاخص‌ها */
     if (showKpis && hd.cr != null) {
       const gap = hd.orders != null && hd.expected_orders != null ? hd.orders - hd.expected_orders : null;
       const risk = toman(hd.revenue_at_risk_toman);
       const tile = (label, value, sub, tone) => h("div", { class: "ffh-kpi" + (tone ? " is-" + tone : "") }, h("span", { class: "ffh-kpi-l" }, label), h("b", { class: "ffh-kpi-v" }, value), sub ? h("span", { class: "ffh-kpi-s" }, sub) : null);
-      main.appendChild(h("div", { class: "ffh-kpis" },
-        tile(hd.net_orders != null ? "Net CR" : "CR (Close Cart)", pct(hd.cr, 1), h("span", null, `معمول ${pct(hd.baseline, 1)} · `, h("em", { class: down ? "is-down" : "is-up" }, signedPt(hd.delta_pt))), null),
-        tile("سفارش", num(hd.orders), hd.expected_orders ? `انتظار ${compact(hd.expected_orders)} · بازه ${compact(hd.expected_low)} تا ${compact(hd.expected_high)}` : null),
+      root.appendChild(h("div", { class: "ffh-kpis" },
+        tile(hd.net_orders != null ? "Net CR" : "CR (Close Cart)", pct(hd.cr, 1), h("span", null, `معمول ${pct(hd.baseline, 1)}، `, h("em", { class: down ? "is-down" : "is-up" }, signedPt(hd.delta_pt))), null),
+        tile("سفارش", num(hd.orders), hd.expected_orders ? `انتظار ${compact(hd.expected_orders)}، بازه‌ی ${compact(hd.expected_low)} تا ${compact(hd.expected_high)}` : null),
         tile("فاصله با انتظار", gap == null ? "—" : `${signedK(gap)} سفارش`, risk ? `حدود ${risk} در خطر` : "داخل بازه‌ی عادی", gap != null && hd.orders_at_risk > 0 ? "bad" : null),
-        tile("انحراف از معمول (z)", hd.z != null ? iso(`${hd.z < 0 ? "−" : hd.z > 0 ? "+" : ""}${fa(Math.abs(hd.z).toFixed(2))}`) : "—", [Math.abs(hd.z) >= 2 ? "بیرون از نوسان روزمره" : "داخل نوسان روزمره", hd.baseline_days ? `مبنا ${fa(hd.baseline_days)} روز هم‌نام` : null].filter(Boolean).join(" · "), Math.abs(hd.z) >= 2 ? (hd.z < 0 ? "bad" : null) : null)));
+        tile("انحراف از معمول (z)", hd.z != null ? iso(`${hd.z < 0 ? "−" : hd.z > 0 ? "+" : ""}${fa(Math.abs(hd.z).toFixed(2))}`) : "—", [Math.abs(hd.z) >= 2 ? "بیرون از نوسان روزمره" : "داخل نوسان روزمره", hd.baseline_days ? `مبنا: ${fa(hd.baseline_days)} روز هم‌نام` : null].filter(Boolean).join("، "), Math.abs(hd.z) >= 2 ? (hd.z < 0 ? "bad" : null) : null)));
     }
 
-    /* از کجا آمده */
+    /* شواهد: علت · اول اینجا را ببین · رکوردها — سه کارت هم‌قد */
+    const grid = h("div", { class: "ffh-grid" });
     if (why.items.length) {
       const max = Math.max(...why.items.map((x) => Math.abs(x.orders || 0)), 1);
       const rows = why.items.map((x) => h("li", { class: "ffh-why-row" },
@@ -3557,48 +3724,32 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         h("span", { class: "ffh-why-pt " + (x.pt < 0 ? "is-down" : "is-up") }, signedPt(x.pt)),
         h("span", { class: "ffh-why-bar", "aria-hidden": "true" }, h("i", { class: x.pt < 0 ? "is-down" : "is-up", style: { width: `${Math.max(4, (Math.abs(x.orders || 0) / max) * 100).toFixed(1)}%` } })),
         h("span", { class: "ffh-why-o" }, x.orders != null ? `حدود ${iso(fa(x.ordersTxt))} سفارش` : "")));
-      main.appendChild(h("div", { class: "ffh-why" },
-        h("h3", null, why.gaps ? (why.dir === "rise" ? "بیشترین سفارش اضافه‌ی برآوردی" : "بیشترین شکاف برآوردی سفارش") : why.dir === "rise" ? "رشد از کجا آمده" : "افت از کجا آمده"),
+      grid.appendChild(h("div", { class: "ffh-card ffh-why" },
+        h("h3", { class: "ffh-card-k" }, why.gaps ? (why.dir === "rise" ? "بیشترین سفارش اضافه‌ی برآوردی" : "بیشترین شکاف برآوردی سفارش") : why.dir === "rise" ? "رشد از کجا آمده" : "افت از کجا آمده"),
         h("ol", null, rows),
         why.together ? h("p", { class: "ffh-why-sum" }, `این ${fa(why.items.length)} مورد روی هم حدود ${iso(fa(why.together))} از ${iso(fa(why.of))} سفارش ${why.dir === "rise" ? "اضافه" : "کمبود"} را توضیح می‌دهند.`) : null));
     } else if (v.reason) {
-      main.appendChild(h("p", { class: "ffh-why-text" }, T(v.reason)));
+      grid.appendChild(h("div", { class: "ffh-card ffh-why" }, h("h3", { class: "ffh-card-k" }, "علت"), h("p", { class: "ffh-why-text" }, T(v.reason))));
     }
-
-    /* اول اینجا را ببین */
     if (v.focus) {
-      side.appendChild(h("div", { class: "ffh-look" },
-        h("span", { class: "ffh-look-k" }, "اول اینجا را ببین"),
-        h("b", null, T(v.focus)),
-        h("span", { class: "ffh-look-m" }, [v.focus_orders ? `${num(v.focus_orders)} سفارش` : null, v.more ? `${fa(v.more)} سیگنال دیگر` : null].filter(Boolean).join(" · "))));
+      grid.appendChild(h("div", { class: "ffh-card ffh-look" },
+        h("h3", { class: "ffh-card-k" }, "اول اینجا را ببین"),
+        h("b", { class: "ffh-look-t" }, T(v.focus)),
+        h("span", { class: "ffh-look-m" }, [v.focus_orders ? `${num(v.focus_orders)} سفارش` : null, v.more ? `${fa(v.more)} سیگنال دیگر` : null].filter(Boolean).join("، "))));
     }
-    /* رکورد */
     const rec = hd.record;
-    const recBox = (label, value, ratio, sub) => h("div", { class: "ffh-rec" },
-      h("div", { class: "ffh-rec-h" }, h("span", null, label), h("b", null, value)),
+    const recRow = (label, value, ratio, sub) => h("div", { class: "ffh-rec" },
+      h("div", { class: "ffh-rec-h" }, h("span", null, label), h("b", { class: "ffh-rec-v" }, value)),
       h("div", { class: "ffh-rec-bar", "aria-hidden": "true" }, h("i", { style: { "--w": (Math.max(0, Math.min(1, ratio)) * 100).toFixed(1) + "%" } })),
       h("span", { class: "ffh-rec-s" }, sub));
-    const recs = h("div", { class: "ffh-recs" });
+    const recs = [];
     if (rec && rec.cr && hd.cr != null)
-      recs.appendChild(recBox("رکورد Net CR", pct(rec.cr, 2), hd.cr / rec.cr, `${signedPt((hd.cr - rec.cr) * 100, 2)} تا رکورد · ${jalali(rec.date)}`));
+      recs.push(recRow("Net CR", pct(rec.cr, 2), hd.cr / rec.cr, `${signedPt((hd.cr - rec.cr) * 100, 2)} تا رکورد، ${jalali(rec.date)}`));
     const netO = hd.net_orders != null ? hd.net_orders : hd.orders;
     if (rec && rec.orders && netO != null)
-      recs.appendChild(recBox("رکورد سفارش خالص", iso(compact(rec.orders)), netO / rec.orders, `${signedK(netO - rec.orders)} تا رکورد · ${jalali(rec.orders_date || rec.date)}`));
-    if (recs.children.length) side.appendChild(recs);
-    /* روز کمپین */
-    const cp = hd.campaign;
-    if (cp && (cp.ratio || cp.entry_point)) {
-      const ep = cp.entry_point ? T(cp.entry_point) : null;
-      side.appendChild(h("div", { class: "ffh-camp" },
-        h("span", { class: "ffh-camp-k" }, "روز کمپین"),
-        h("b", null, cp.ratio ? `سشن ${iso(fa(Number(cp.ratio).toFixed(2)) + "×")} معمول` : "ترافیک کمپین"),
-        h("span", { class: "ffh-camp-s" }, [ep ? `بیشتر از ${ep}` : null, cp.extra_sessions ? `${iso("+" + compact(cp.extra_sessions))} سشن اضافه` : null].filter(Boolean).join(" · ")),
-        h("span", { class: "ffh-camp-n" }, "نرخ تبدیلِ پایین‌ترِ روز کمپین از رقیق شدن ترافیک است، نه لزوماً سفارشِ ازدست‌رفته.")));
-    }
-
-    body.appendChild(main);
-    if (side.children.length) body.appendChild(side); else body.classList.add("is-single");
-    root.appendChild(body);
+      recs.push(recRow("سفارش خالص", iso(compact(rec.orders)), netO / rec.orders, `${signedK(netO - rec.orders)} تا رکورد، ${jalali(rec.orders_date || rec.date)}`));
+    if (recs.length) grid.appendChild(h("div", { class: "ffh-card ffh-recs" }, h("h3", { class: "ffh-card-k" }, "فاصله تا رکورد"), recs));
+    if (grid.children.length) { grid.style.setProperty("--n", String(grid.children.length)); root.appendChild(grid); }
     return root;
   }
 
@@ -3791,7 +3942,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
   /* ------------------------------------------------ ۱) شمارنده‌ی کیلومترشماری (Farsify · counter)
      هر رقم فارسی ستونی از ۰ تا ۹ است که تا رقم تازه می‌غلتد؛ بار اول از صفر، بعد فقط رقم‌های عوض‌شده.
      پس از پایان، دوباره متن ساده می‌شود تا انتخاب متن، کپی و صفحه‌خوان دست‌نخورده بمانند. */
-  const ODO = ".ffd-stat-v, .ffh-kpi-v, .ffh-rec-h b, .fft-kpi-v, .ffh-camp b, .ffw-num";
+  const ODO = ".ffd-stat-v, .ffh-kpi-v, .ffh-rec-v, .fft-kpi-v, .ffw-num";
   const RUN = /[+−-]?[۰-۹][۰-۹٬٫]*/g;
   const memo = new Map();
   const keyOf = (el) => {
