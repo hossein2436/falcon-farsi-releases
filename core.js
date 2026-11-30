@@ -1431,6 +1431,19 @@ window.FF_DICT = {
   "if there was a campaign, log it in the": "اگر کمپینی در کار بوده، آن را در",
   "(kind: campaign) so the day is read as one.": "(نوع: campaign) ثبت کنید تا این روز روز کمپین خوانده شود.",
   "is not reconciled yet, showing the last complete day.": "هنوز تطبیق داده نشده؛ آخرین روز کامل نشان داده می‌شود.",
+  "major": "عمده",
+  "synthetic not reachable": "Synthetic در دسترس نیست",
+  "observed": "مشاهده‌شده",
+  "modelled": "مدل‌شده",
+  "grade": "رتبه",
+  "box": "کادر",
+  "areas": "مناطق",
+  "light": "روشن",
+  "streets": "خیابان‌ها",
+  "satellite": "ماهواره",
+  "labels": "برچسب‌ها",
+  "tehran": "تهران",
+  "status is comparative, not a fixed threshold.": "وضعیت نسبی است، نه یک آستانه‌ی ثابت.",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1698,7 +1711,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       (m, dt, a, b, c, e, x, src) => `${dt}: ${a} سفارش خالص، ${b} · ${c} سفارش ناخالص، ${e}` + (x ? `، کمپین: سفارش خالص ${x}× معمول` : "") + (src ? `، بیشترِ سشن‌های اضافه از ${evt(src) || iso(src)}` : ""));
     r(/^Estimated additional net orders if conversion had stayed at its comparable usual rate, holding the day's valid sessions fixed$/i, () => "سفارش خالصِ اضافه‌ای که اگر نرخ تبدیل در سطح معمولِ قابل‌مقایسه‌اش می‌ماند ثبت می‌شد، با ثابت نگه داشتن سشن‌های معتبرِ همان روز");
     r(/^Counted only when the drop is beyond everyday swing \(z ≤ (.+?)\)$/i, (m, z) => `فقط وقتی شمرده می‌شود که افت از نوسان روزمره بیشتر باشد (z ≤ ${z})`);
-    r(/^Formula: (.+)$/i, (m, a) => `فرمول: ${a.replace(/valid sessions/gi, "سشن معتبر").replace(/usual net CR/gi, "Net CR معمول").replace(/actual net orders/gi, "سفارش خالص واقعی")}`);
+    const STEP = { "click": "کلیک", "add to cart": "افزودن به سبد", "basket": "سبد", "continue purchase": "ادامه‌ی خرید" };
+    r(/^Formula: (.+)$/i, (m, a) => `فرمول: ${a.replace(/, ordered within the session, each session once$/i, "، به ترتیبِ درون سشن، هر سشن یک بار")
+      .replace(/sessions reaching (add to cart|continue purchase|click|basket)/gi, (q, x) => `سشن‌هایی که به ${STEP[x.toLowerCase()]} رسیدند`)
+      .replace(/sessions with an order/gi, "سشن‌های دارای سفارش").replace(/all sessions/gi, "همه‌ی سشن‌ها")
+      .replace(/valid sessions/gi, "سشن معتبر").replace(/usual net CR/gi, "Net CR معمول").replace(/actual net orders/gi, "سفارش خالص واقعی")}`);
     r(/^Data error: the sessions and orders stored for (.+) disagree by more than (.+?)$/i, (m, list, p) =>
       `خطای داده: سشن‌ها و سفارش‌های ذخیره‌شده برای ${list.replace(/\(CR (.+?) vs a usual (.+?), (.+?)\)/g, "(CR $1 در برابر معمولِ $2، $3)").replace(/\), /g, ")، ")} بیش از ${p} با هم نمی‌خوانند`);
     r(/^The reconciliation recomputes these days from Trino and the orders and Falcon reads them again; until they are fixed they are left out of comparisons and averages$/i,
@@ -1716,6 +1733,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Net orders (above|below) the usual \((.+?) expected\)$/i, (m, k, a) => `سفارش خالص ${k.toLowerCase() === "above" ? "بالاتر" : "پایین‌تر"} از معمول (انتظار ${a})`);
     r(/^Conversion (.+?) pt: with more orders than usual, a lower rate is more traffic, not missed orders$/i, (m, a) => `نرخ تبدیل ${a} واحد: با سفارشِ بیشتر از معمول، نرخ پایین‌تر یعنی ترافیک بیشتر، نه سفارشِ ازدست‌رفته`);
     r(/^Possible campaign: Net orders (.+?)× their usual, (.+?) sessions$/i, (m, a, b) => `کمپین احتمالی: سفارش خالص ${a}× معمول، ${b} سشن`);
+    r(/^(Incident|Recovery) (\d{1,2}:\d{2}\s*[–-]\s*\d{1,2}:\d{2})$/i, (m, k, t) => `${/incident/i.test(k) ? "رخداد" : "بازیابی"} ${t}`);
     r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
     r(/^valid ([\d.,]+[KMB]?)$/i, (m, a) => `معتبر ${a}`);
     r(/^gross ([\d.,]+[KMB]?)$/i, (m, a) => `ناخالص ${a}`);
@@ -1970,6 +1988,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       [/\bowner: unassigned\b/gi, "مالک: بدون مالک"],
       [/\bpartial day\b/gi, "روز ناقص"],
       [/\busual = (\d+) days\b/gi, "معمول = $1 روز"],
+      [/\b(\d+)-week median\b/gi, "میانه‌ی $1 هفته‌ای"],
     ];
 
     const SPLIT = /(?<=(?<!\b(?:Est|vs|approx|e\.g|i\.e))[.!?])\s+(?=[A-Z0-9“"(⁦])/;
