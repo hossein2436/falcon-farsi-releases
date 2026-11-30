@@ -2566,7 +2566,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     const body = panel.querySelector(".ffd-body");
     body.textContent = "";
     body.appendChild(h("p", { class: "ffd-lead" }, d.desc));
-    const grid = h("div", { class: "ffd-grid ffd-loading" }, d.slow ? h("p", { class: "ffd-wait" }, d.slow) : null, [1, 2, 3, 4].map((i) => h("div", { class: "ffd-skel" }, i === 1 && window.__ffMotion ? window.__ffMotion.lattice(d.slow ? "داده‌ی سنگین؛ کمی بیشتر طول می‌کشد…" : "در حال آماده‌سازی داشبورد…") : null)));
+    const grid = h("div", { class: "ffd-grid ffd-loading" }, d.slow ? h("p", { class: "ffd-wait" }, d.slow) : null, [1, 2, 3, 4].map((i) => h("div", { class: "ffd-skel" }, i === 1 && window.__ffMotion ? window.__ffMotion.lattice("در حال آماده‌سازی داشبورد…") : null)));
     body.appendChild(grid);
     try {
       const out = await d.render(Object.assign({}, window.__ffDash, { rerender: () => { if (cur === d.id) render(); } }));

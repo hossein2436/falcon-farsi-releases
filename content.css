@@ -1397,7 +1397,8 @@ html[data-ff] .ffd-tab { transition: color 200ms, background-color 160ms, transf
 html[data-ff] .ffd-tab:active { transform: scale(.96); }
 
 /* ۴) بارگذار شبکه‌ای */
-html[data-ff] .ffd-skel:first-child { display: grid; place-items: center; }
+html[data-ff] .ffd-skel:has(.ffl) { display: grid; place-items: center; }
+html[data-ff] .ffd-loading:has(.ffl) .ffd-wait::before { display: none; }
 html[data-ff] .ffl { display: inline-flex; align-items: center; gap: 12px; color: var(--ff-ink-3); font-size: 13px; font-weight: 600; line-height: 1.6; }
 html[data-ff] .ffl-grid { display: grid; grid-template-columns: repeat(3, 7px); gap: 3px; }
 html[data-ff] .ffl-grid i { width: 7px; height: 7px; border-radius: 2px; background: var(--ff-pri); opacity: .18; animation: ffl-step 1.35s var(--ff-ease-out) infinite; animation-delay: calc(var(--o) * 110ms); }
