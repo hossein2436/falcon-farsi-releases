@@ -1,4 +1,4 @@
-/* falcon-farsi core v2.8.0 */
+/* falcon-farsi core v3.0.0 */
 /* ==================================================================
    فالکون · پوسته‌ی فارسی v2
    زبان طراحی «شاهین»: کاغذ گرم و مرکب لاجوردی در روز، شب عمیق در تاریکی.
@@ -218,19 +218,19 @@ html[data-ff] table tbody tr:hover { background: var(--ff-surface-2); }
 html[data-ff-rtl] table th, html[data-ff-rtl] table td { text-align: start; }
 
 /* ------------------------------------------------------------------ سایدبار */
-html[data-ff] aside {
+html[data-ff] aside:has(nav) {
   background: var(--ff-surface) !important;
   border-color: var(--ff-line) !important;
 }
 /* بلوک برند: شاهین */
-html[data-ff] aside > div:first-child { min-height: 68px; }
-html[data-ff] aside > div:first-child > div > a {
+html[data-ff] aside:has(nav) > div:first-child { min-height: 68px; }
+html[data-ff] aside:has(nav) > div:first-child > div > a {
   border-color: var(--ff-line) !important;
   gap: 12px !important;
   padding-block: 16px !important;
 }
-html[data-ff] aside > div:first-child > div > a > img { display: none !important; }
-html[data-ff] aside > div:first-child > div > a::before {
+html[data-ff] aside:has(nav) > div:first-child > div > a > img { display: none !important; }
+html[data-ff] aside:has(nav) > div:first-child > div > a::before {
   content: "";
   flex: none;
   width: 38px;
@@ -241,28 +241,28 @@ html[data-ff] aside > div:first-child > div > a::before {
   transition: transform 420ms cubic-bezier(.34, 1.56, .64, 1);
 }
 html[data-ff-rtl] aside > div:first-child > div > a::before { transform: scaleX(-1); }
-html[data-ff] aside > div:first-child > div > a:hover::before { transform: rotate(-6deg) scale(1.04); }
+html[data-ff] aside:has(nav) > div:first-child > div > a:hover::before { transform: rotate(-6deg) scale(1.04); }
 html[data-ff-rtl] aside > div:first-child > div > a:hover::before { transform: scaleX(-1) rotate(-6deg) scale(1.04); }
-html[data-ff] aside > div:first-child > div > a > span > span:first-child {
+html[data-ff] aside:has(nav) > div:first-child > div > a > span > span:first-child {
   font-size: 19px !important;
   font-weight: 900 !important;
   color: var(--ff-ink) !important;
   line-height: 1.3 !important;
 }
-html[data-ff] aside > div:first-child > div > a > span > span:last-child {
+html[data-ff] aside:has(nav) > div:first-child > div > a > span > span:last-child {
   font-size: 11px !important;
   color: var(--ff-ink-3) !important;
   line-height: 1.5 !important;
 }
-html[data-ff] aside > div:first-child > button {
+html[data-ff] aside:has(nav) > div:first-child > button {
   border-color: var(--ff-line) !important;
   border-radius: 9px !important;
   color: var(--ff-ink-3) !important;
   background: var(--ff-surface-2) !important;
 }
 /* عنوان دسته‌ها: برچسب کوچک + خط مو */
-html[data-ff] aside nav { gap: 18px !important; }
-html[data-ff] aside nav > div > p {
+html[data-ff] aside:has(nav) nav { gap: 18px !important; }
+html[data-ff] aside:has(nav) nav > div > p {
   display: flex !important;
   align-items: center;
   gap: 10px;
@@ -275,7 +275,7 @@ html[data-ff] aside nav > div > p {
   text-transform: none !important;
 }
 html[data-ff]:not([data-ff-tr]) aside nav > div > p { letter-spacing: .06em !important; text-transform: uppercase !important; font-size: 10.5px !important; }
-html[data-ff] aside nav > div > p::after {
+html[data-ff] aside:has(nav) nav > div > p::after {
   content: "";
   flex: 1;
   height: 1px;
@@ -284,7 +284,7 @@ html[data-ff] aside nav > div > p::after {
 html[data-ff]:not([data-ff-rtl]) aside nav > div > p::after { background: linear-gradient(to right, var(--ff-line), transparent); }
 html[data-ff-rtl] aside nav > div > p::after { background: linear-gradient(to left, var(--ff-line), transparent); }
 /* آیتم‌ها */
-html[data-ff] aside nav li > a {
+html[data-ff] aside:has(nav) nav li > a {
   position: relative;
   min-height: 38px;
   border-radius: 11px !important;
@@ -293,19 +293,19 @@ html[data-ff] aside nav li > a {
   color: var(--ff-ink-2) !important;
   transition: background-color 180ms var(--ff-ease), color 180ms var(--ff-ease) !important;
 }
-html[data-ff] aside nav li > a svg { color: var(--ff-ink-3) !important; transition: color 180ms, transform 220ms var(--ff-ease); }
-html[data-ff] aside nav li > a:hover { background: var(--ff-surface-3) !important; color: var(--ff-ink) !important; }
-html[data-ff] aside nav li > a:hover svg { color: var(--ff-ink-2) !important; }
-html[data-ff] aside nav li > a.bg-brand-container,
-html[data-ff] aside nav li > a[aria-current="page"] {
+html[data-ff] aside:has(nav) nav li > a svg { color: var(--ff-ink-3) !important; transition: color 180ms, transform 220ms var(--ff-ease); }
+html[data-ff] aside:has(nav) nav li > a:hover { background: var(--ff-surface-3) !important; color: var(--ff-ink) !important; }
+html[data-ff] aside:has(nav) nav li > a:hover svg { color: var(--ff-ink-2) !important; }
+html[data-ff] aside:has(nav) nav li > a.bg-brand-container,
+html[data-ff] aside:has(nav) nav li > a[aria-current="page"] {
   background: var(--ff-pri-soft) !important;
   color: var(--ff-pri-ink) !important;
   font-weight: 700 !important;
 }
-html[data-ff] aside nav li > a.bg-brand-container svg,
-html[data-ff] aside nav li > a[aria-current="page"] svg { color: var(--ff-pri) !important; }
-html[data-ff] aside nav li > a.bg-brand-container::before,
-html[data-ff] aside nav li > a[aria-current="page"]::before {
+html[data-ff] aside:has(nav) nav li > a.bg-brand-container svg,
+html[data-ff] aside:has(nav) nav li > a[aria-current="page"] svg { color: var(--ff-pri) !important; }
+html[data-ff] aside:has(nav) nav li > a.bg-brand-container::before,
+html[data-ff] aside:has(nav) nav li > a[aria-current="page"]::before {
   content: "";
   position: absolute;
   inset-inline-start: -12px;
@@ -316,15 +316,15 @@ html[data-ff] aside nav li > a[aria-current="page"]::before {
   background: linear-gradient(180deg, var(--ff-saffron-2), var(--ff-pri));
 }
 /* زیرمنو */
-html[data-ff] aside nav li ul {
+html[data-ff] aside:has(nav) nav li ul {
   border-inline-start: 1px solid var(--ff-line);
   margin-inline-start: 20px !important;
   padding-inline-start: 6px !important;
 }
-html[data-ff] aside nav li ul li > a { min-height: 32px; font-size: 13px !important; }
-html[data-ff] aside nav li ul li > a.bg-brand-container::before { inset-inline-start: -8px; }
+html[data-ff] aside:has(nav) nav li ul li > a { min-height: 32px; font-size: 13px !important; }
+html[data-ff] aside:has(nav) nav li ul li > a.bg-brand-container::before { inset-inline-start: -8px; }
 /* بلوک کاربر پایین سایدبار */
-html[data-ff] aside > div:last-child { border-color: var(--ff-line) !important; background: var(--ff-surface-2); }
+html[data-ff] aside:has(nav) > div:last-child { border-color: var(--ff-line) !important; background: var(--ff-surface-2); }
 
 /* فلش‌های جهت‌دار در RTL */
 html[data-ff-rtl] svg.lucide-chevron-right,
@@ -596,9 +596,9 @@ html[data-ff] main table tbody tr:hover { background: var(--ff-pri-soft) !import
 html[data-ff] main table td { font-variant-numeric: tabular-nums; }
 
 /* کارت کاربر پایین سایدبار: آواتار */
-html[data-ff] aside > div:last-child > div { gap: 10px !important; }
-html[data-ff] aside > div:last-child > div > div:first-child { position: relative; padding-inline-start: 42px; }
-html[data-ff] aside > div:last-child > div > div:first-child::before {
+html[data-ff] aside:has(nav) > div:last-child > div { gap: 10px !important; }
+html[data-ff] aside:has(nav) > div:last-child > div > div:first-child { position: relative; padding-inline-start: 42px; }
+html[data-ff] aside:has(nav) > div:last-child > div > div:first-child::before {
   content: "";
   position: absolute;
   inset-inline-start: 0;
@@ -1083,18 +1083,18 @@ html[data-ff] .ffd-tip-r { color: var(--ff-ink-2); font-variant-numeric: tabular
 /* ------------------------------------------------------------------ بخش سایدبار */
 html[data-ff] .ffd-nav { display: block; }
 html[data-ff] .ffd-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
-html[data-ff] aside nav .ffd-nav li > a { display: flex; align-items: center; gap: 10px; padding: 0 12px; text-decoration: none; cursor: pointer; }
-html[data-ff] aside nav .ffd-nav li > a .ffd-nav-ico { color: var(--ff-saffron); }
-html[data-ff] aside nav .ffd-nav li > a.is-on { background: var(--ff-pri-soft) !important; color: var(--ff-pri-ink) !important; font-weight: 700 !important; }
-html[data-ff] aside nav .ffd-nav li > a.is-on::before {
+html[data-ff] aside:has(nav) nav .ffd-nav li > a { display: flex; align-items: center; gap: 10px; padding: 0 12px; text-decoration: none; cursor: pointer; }
+html[data-ff] aside:has(nav) nav .ffd-nav li > a .ffd-nav-ico { color: var(--ff-saffron); }
+html[data-ff] aside:has(nav) nav .ffd-nav li > a.is-on { background: var(--ff-pri-soft) !important; color: var(--ff-pri-ink) !important; font-weight: 700 !important; }
+html[data-ff] aside:has(nav) nav .ffd-nav li > a.is-on::before {
   content: ""; position: absolute; inset-inline-start: -12px; top: 9px; bottom: 9px; width: 3px; border-radius: 3px;
   background: linear-gradient(180deg, var(--ff-saffron-2), var(--ff-pri));
 }
 /* وقتی پنل باز است، آیتم فعال خود فالکون کم‌رنگ شود */
-html[data-ffd-open] aside nav > div:not(.ffd-nav) li > a[aria-current="page"],
-html[data-ffd-open] aside nav > div:not(.ffd-nav) li > a.bg-brand-container { background: transparent !important; color: var(--ff-ink-2) !important; font-weight: 500 !important; }
-html[data-ffd-open] aside nav > div:not(.ffd-nav) li > a[aria-current="page"]::before,
-html[data-ffd-open] aside nav > div:not(.ffd-nav) li > a.bg-brand-container::before { display: none; }
+html[data-ffd-open] aside:has(nav) nav > div:not(.ffd-nav) li > a[aria-current="page"],
+html[data-ffd-open] aside:has(nav) nav > div:not(.ffd-nav) li > a.bg-brand-container { background: transparent !important; color: var(--ff-ink-2) !important; font-weight: 500 !important; }
+html[data-ffd-open] aside:has(nav) nav > div:not(.ffd-nav) li > a[aria-current="page"]::before,
+html[data-ffd-open] aside:has(nav) nav > div:not(.ffd-nav) li > a.bg-brand-container::before { display: none; }
 
 @media (max-width: 760px) {
   html[data-ff] .ffd-top { padding: 14px 16px 0; }
@@ -1262,8 +1262,6 @@ html[data-ff] .ffh-rec-h b { font-size: 16px; font-weight: 800; color: var(--ff-
 html[data-ff] .ffh-rec-bar { height: 6px; border-radius: 999px; background: var(--ff-line); overflow: hidden; }
 html[data-ff] .ffh-rec-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(to left, var(--ff-saffron-2), var(--ff-pri)); }
 html[data-ff] .ffh-rec-s { font-size: 12px; color: var(--ff-ink-2); }
-html[data-ff] .ffh-recs { display: grid; gap: 8px; }
-@container (min-width: 520px) and (max-width: 819px) { html[data-ff] .ffh-recs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* روز کمپین */
 html[data-ff] .ffh-camp { display: grid; gap: 3px; padding: 12px 14px; border-radius: 12px; border: 1px dashed color-mix(in srgb, var(--ff-saffron-2) 55%, var(--ff-line)); background: color-mix(in srgb, var(--ff-saffron-2) 7%, var(--ff-surface)); }
 html[data-ff] .ffh-camp-k { font-size: 12px; font-weight: 800; color: var(--ff-saffron-ink, var(--ff-ink-2)); }
@@ -1345,7 +1343,6 @@ html[data-ff] .fft .is-up { color: var(--ff-turq); }
 /* همه‌ی نقش‌ها: کارت فشرده — ستون کنار به ردیفی زیر علت تبدیل می‌شود تا فضای خالی نماند */
 html[data-ff] .ffh .ffh-body { grid-template-columns: minmax(0, 1fr) !important; }
 html[data-ff] .ffh .ffh-side { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); align-items: stretch; }
-html[data-ff] .ffh .ffh-recs { display: contents; }
 
 /* ------------------------------------------------------------------ لایه‌ی حرکت (v2.8) — الهام از Farsify */
 html[data-ff] { --ff-spring: cubic-bezier(.34, 1.36, .5, 1); --ff-ease-out: cubic-bezier(.2, .8, .2, 1); }
@@ -1438,3 +1435,150 @@ html[data-ff] .ffh[data-status="warn"]:not([data-ff-calm]) .ffh-pill i::after {
   html[data-ff] .ffl-grid i { opacity: .6; }
   html[data-ff] [data-ff-glow]::after, html[data-ff] [data-ff-glow]::before { opacity: 0; }
 }
+
+/* ==================================================================
+   فالکون · پوسته‌ی فارسی v3 — لایه‌ی بازطراحی
+   اصل‌ها: ۱) انار فقط برای برند و اقدام اصلی؛ حالت «فعال» با جوهر.  ۲) رنگ برای وضعیت، نه تزئین.
+   ۳) یک مقیاس فاصله (۴/۸/۱۲/۱۶/۲۴) و یک مقیاس گردی (۸/۱۲/۱۶).  ۴) «·» کنار عدد → «،» (در JS).
+   این فایل آخرین لایه است و روی content/dash/hero می‌نشیند.
+   ================================================================== */
+html[data-ff] {
+  --v3-r-sm: 8px; --v3-r: 12px; --v3-r-lg: 16px;
+  --v3-ink-pill: var(--ff-ink);
+  --v3-on-ink: var(--ff-surface);
+  --v3-card: var(--ff-surface-2);
+}
+
+/* ------------------------------------------------------------------ ۱) حالت فعال: جوهر، نه انار */
+html[data-ff] [role="tab"][aria-selected="true"],
+html[data-ff] [role="tab"].bg-brand {
+  background: var(--v3-ink-pill) !important;
+  color: var(--v3-on-ink) !important;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--ff-ink) 20%, transparent), 0 6px 14px -10px color-mix(in srgb, var(--ff-ink) 70%, transparent) !important;
+}
+html[data-ff] [role="tab"]:not([aria-selected="true"]):not(.bg-brand):hover { background: var(--ff-surface-3) !important; color: var(--ff-ink) !important; }
+/* زبانه‌های داشبورد فارسی: خط زیر (جوهر لغزان) به‌جای قرص */
+html[data-ff] .ffd-tab[role="tab"][aria-selected="true"] { background: transparent !important; color: var(--ff-ink) !important; box-shadow: none !important; }
+html[data-ff] .ffd-tab[role="tab"]:not([aria-selected="true"]) { color: var(--ff-ink-3) !important; }
+html[data-ff] .ffd-tab-ink { background: var(--ff-ink) !important; height: 2px; }
+html[data-ff] .ffd-tab-ink::after { content: ""; position: absolute; inset-inline: 30%; inset-block: 0; background: var(--ff-pri); border-radius: 2px; }
+
+/* ------------------------------------------------------------------ ۲) سربرگ: نشان تقویم */
+html[data-ff] span[title^="Calendar Pulse"] > span:last-child,
+html[data-ff] span[title^="تقویم"] > span:last-child {
+  display: inline-grid; place-items: center; min-width: 22px; height: 18px; padding: 0 6px; border-radius: 999px;
+  background: var(--ff-surface); border: 1px solid var(--ff-line); color: var(--ff-ink-2) !important; font-size: 10.5px; font-weight: 700;
+}
+
+/* ------------------------------------------------------------------ ۳) جزیره‌ی «مشکل داده» (fda-island): تیره در هر دو تم، جمع‌وجور */
+html[data-ff] .fda-island {
+  background: #12162a !important; color: #f4efe6 !important;
+  border: 1px solid rgba(255, 255, 255, .08) !important; border-radius: 18px !important;
+  box-shadow: 0 18px 40px -18px rgba(8, 10, 24, .55), 0 0 0 1px rgba(207, 52, 52, .35) !important;
+  padding: 10px 12px !important; gap: 12px !important; max-width: min(620px, 92vw) !important;
+  direction: rtl; text-align: right;
+}
+html[data-ff] .fda-island .fda-icon { background: rgba(207, 52, 52, .18) !important; border-radius: 12px !important; }
+html[data-ff] .fda-island .fda-label { color: #f0a3a3 !important; font-size: 11.5px !important; font-weight: 700 !important; }
+html[data-ff] .fda-island .fda-title { color: #f4efe6 !important; font-size: 13px !important; line-height: 1.7 !important; font-weight: 600 !important; }
+html[data-ff] .fda-island .fda-b { border-radius: 10px !important; font-size: 12.5px !important; font-weight: 700 !important; padding: 7px 12px !important; border: 0 !important; }
+html[data-ff] .fda-island .fda-g { background: rgba(255, 255, 255, .08) !important; color: #d9d3c8 !important; }
+html[data-ff] .fda-island .fda-g:hover { background: rgba(255, 255, 255, .14) !important; }
+html[data-ff] .fda-island .fda-p { background: var(--ff-pri) !important; color: #fff !important; }
+
+/* ------------------------------------------------------------------ ۴) دستیار داده: راست‌به‌چپ */
+html[data-ff-rtl] div[dir="ltr"].fixed.bottom-5 > div:first-child { direction: rtl; text-align: right; }
+html[data-ff-rtl] div[dir="ltr"].fixed.bottom-5 input { direction: rtl; text-align: right; }
+
+/* ------------------------------------------------------------------ ۵) «روز در جریان»: یک بار متن، بقیه نقطه‌ی زنده */
+html[data-ff] [data-ff-chip="live"] {
+  font-size: 0 !important; width: 8px !important; height: 8px !important; min-width: 0 !important; padding: 0 !important;
+  border-radius: 50% !important; border: 0 !important; background: var(--ff-saffron-2) !important; flex: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ff-saffron-2) 22%, transparent);
+  align-self: center;
+}
+html[data-ff] [data-ff-chip="live"] * { display: none !important; }
+html[data-ff][data-ff-motion] [data-ff-chip="live"] { animation: v3-live 2.4s ease-in-out infinite; }
+@keyframes v3-live { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ff-saffron-2) 6%, transparent); } }
+
+/* ------------------------------------------------------------------ ۶) سرستون‌های جدول: دو خط به‌جای بریدن */
+html[data-ff] main thead th, html[data-ff] main thead th > * {
+  white-space: normal !important; text-overflow: clip !important; overflow: visible !important;
+  line-height: 1.45 !important; vertical-align: bottom;
+}
+html[data-ff] main thead th .truncate { max-width: none !important; }
+
+/* ------------------------------------------------------------------ ۷) داشبوردهای فارسی: کاشی خنثی، وضعیت با نوار */
+html[data-ff] .ffd-stat { background: var(--ff-surface) !important; border: 1px solid var(--ff-line) !important; position: relative; overflow: hidden; }
+html[data-ff] .ffd-stat[class*="ffd-tone-"]::after {
+  content: ""; position: absolute; inset-block: 12px; inset-inline-start: 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--tone-c, var(--ff-line-2));
+}
+html[data-ff] .ffd-stat.ffd-tone-good { --tone-c: var(--ff-turq); }
+html[data-ff] .ffd-stat.ffd-tone-warn { --tone-c: var(--ff-saffron-2); }
+html[data-ff] .ffd-stat.ffd-tone-bad { --tone-c: var(--ff-red); }
+html[data-ff] .ffd-stat.ffd-tone-info { --tone-c: var(--ff-lapis); }
+html[data-ff] .ffd-stat.ffd-tone-bad .ffd-stat-v { color: var(--ff-red); }
+html[data-ff] .ffd-stat-l { letter-spacing: 0 !important; }
+/* بارگذاری: پیشرفت منبع‌ها */
+html[data-ff] .ffl-t b { font-weight: 800; color: var(--ff-ink-2); }
+
+/* ------------------------------------------------------------------ ۸) کارت حکم v3 */
+html[data-ff] .ffh { gap: 14px; }
+html[data-ff] .ffh-head { display: grid; gap: 4px; min-width: 0; }
+html[data-ff] .ffh-head .ffh-title { margin: 0 !important; }
+html[data-ff] .ffh-head .ffh-sub { margin: 0 !important; color: var(--ff-ink-2); }
+html[data-ff] .ffh-note {
+  margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px;
+  padding: 9px 14px; border-radius: var(--v3-r); font-size: 13px; line-height: 1.8; color: var(--ff-ink-2);
+  background: color-mix(in srgb, var(--ff-saffron-2) 9%, var(--ff-surface));
+  border: 1px solid color-mix(in srgb, var(--ff-saffron-2) 28%, var(--ff-line));
+  border-inline-start: 3px solid var(--ff-saffron-2);
+}
+html[data-ff] .ffh-note b { color: var(--ff-ink); font-weight: 800; }
+html[data-ff] .ffh-note-m { color: var(--ff-ink-3); }
+html[data-ff] .ffh-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); align-items: stretch; }
+@container (min-width: 880px) { html[data-ff] .ffh-grid[style*="--n: 3"] { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) minmax(0, 1fr); } }
+html[data-ff] .ffh-card {
+  display: grid; gap: 8px; align-content: start; min-width: 0;
+  padding: 14px 16px; border-radius: var(--v3-r); background: var(--v3-card); border: 1px solid var(--ff-line);
+}
+html[data-ff] .ffh-card-k { margin: 0 !important; font-size: 12px !important; font-weight: 700 !important; color: var(--ff-ink-3) !important; line-height: 1.6 !important; }
+html[data-ff] .ffh-card .ffh-why { margin: 0; }
+html[data-ff] .ffh-card ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+html[data-ff] .ffh-look { border-inline-start: 3px solid var(--ff-pri) !important; background: var(--ff-surface) !important; }
+html[data-ff] .ffh-look .ffh-card-k { color: var(--ff-pri-ink) !important; }
+html[data-ff] .ffh-look-t { font-size: 15px; font-weight: 800; color: var(--ff-ink); line-height: 1.65; }
+html[data-ff] .ffh-look-m { font-size: 12px; color: var(--ff-ink-3); }
+html[data-ff] .ffh .ffh-card.ffh-recs { display: grid !important; gap: 10px; }
+html[data-ff] .ffh-recs .ffh-rec { display: grid; gap: 4px; padding: 0 !important; border: 0 !important; background: none !important; border-radius: 0 !important; }
+html[data-ff] .ffh-recs .ffh-rec + .ffh-rec { padding-top: 10px !important; border-top: 1px dashed var(--ff-line) !important; }
+html[data-ff] .ffh-recs .ffh-rec-h { font-size: 12.5px; }
+html[data-ff] .ffh-recs .ffh-rec-v { font-size: 16px; font-weight: 800; color: var(--ff-ink); font-variant-numeric: tabular-nums; }
+html[data-ff] .ffh-recs .ffh-rec-bar { height: 5px; }
+html[data-ff] .ffh-recs .ffh-rec-s { font-size: 11.5px; color: var(--ff-ink-3); }
+html[data-ff] .ffh-kpis { margin: 0; }
+html[data-ff] .ffh-kpi { background: var(--ff-surface) !important; }
+
+/* CRO: کارت حکم تمام‌عرض؛ سه شاخص فالکون در یک ردیف زیرش */
+html[data-ff] .ck-hero > .grid:has(> [data-ff-hero-host="cro"]) { grid-template-columns: minmax(0, 1fr) !important; }
+html[data-ff] .ck-hero > .grid:has(> [data-ff-hero-host="cro"]) > div:last-child {
+  border-left-width: 0 !important; border-right-width: 0 !important; border-top: 1px solid var(--ff-line) !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+html[data-ff] .ck-hero > .grid:has(> [data-ff-hero-host="cro"]) > div:last-child > div { padding: 14px 22px !important; }
+html[data-ff] [data-ff-hero-host="cro"]:not(#ff-x):not(#ff-y) { padding: 22px 24px 18px !important; }
+
+/* حالت کارت CEO: روی کارت فالکون، لبه‌ی وضعیت */
+html[data-ff] div.group:has(> [data-ff-hero-host="ceo"]) { border-radius: var(--v3-r-lg) !important; }
+html[data-ff] div.group:has(> [data-ff-hero-host="ceo"] > .ffh[data-status="bad"]) { box-shadow: inset 3px 0 0 var(--ff-red), var(--ff-shadow) !important; }
+html[data-ff-rtl] div.group:has(> [data-ff-hero-host="ceo"] > .ffh[data-status="bad"]) { box-shadow: inset -3px 0 0 var(--ff-red), var(--ff-shadow) !important; }
+
+/* ------------------------------------------------------------------ ۹) ناوبری: برچسب‌های دوخطی */
+html[data-ff] .ffd-nav a { line-height: 1.5; }
+
+/* ------------------------------------------------------------------ ۱۰) نمودار قیف: از انار به زعفرانِ کم‌رنگ، نه ارغوانی تند */
+html[data-ff] svg stop[stop-color="#e20074" i] { stop-color: var(--ff-pri); }
+html[data-ff] svg stop[stop-color="#8b5cf6" i] { stop-color: color-mix(in srgb, var(--ff-pri) 40%, var(--ff-saffron-2)); }
+
+/* ------------------------------------------------------------------ ۱۱) صفحه‌ی ورود: دکمه با جوهر و حلقه‌ی تمرکز روشن */
+html[data-ff] form button[type="submit"] { border-radius: var(--v3-r) !important; font-weight: 700 !important; letter-spacing: 0 !important; }
