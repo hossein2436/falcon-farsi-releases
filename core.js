@@ -1426,6 +1426,11 @@ window.FF_DICT = {
   ": they explain": ": این‌ها",
   "), split over the stages with shapley values: the parts add up to the change exactly.": ")، که با مقدارهای Shapley میان مرحله‌ها تقسیم شده: جمع بخش‌ها دقیقاً برابر تغییر است.",
   ": the baseline is built count by count, so the product of the baseline rates differs from the baseline value itself by this much.": ": خط پایه شمارش‌به‌شمارش ساخته می‌شود، پس حاصل‌ضربِ نرخ‌های خط پایه به همین اندازه با خودِ مقدار خط پایه فرق دارد.",
+  "observed against the same weekday, every 5 minutes (tehran time), with the incident and recovery windows": "مقایسه با همان روز هفته، هر ۵ دقیقه (به وقت تهران)، همراه با بازه‌های رخداد و بازیابی",
+  "orders (net, per hour)": "سفارش‌ها (خالص، ساعتی)",
+  "if there was a campaign, log it in the": "اگر کمپینی در کار بوده، آن را در",
+  "(kind: campaign) so the day is read as one.": "(نوع: campaign) ثبت کنید تا این روز روز کمپین خوانده شود.",
+  "is not reconciled yet, showing the last complete day.": "هنوز تطبیق داده نشده؛ آخرین روز کامل نشان داده می‌شود.",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1708,6 +1713,9 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     // Meal For One و هشدارها
     r(/^(.+?) is (outperforming|underperforming) the network$/i, (m, a, k) => `${tr(a)} ${/out/i.test(k) ? "بهتر" : "ضعیف‌تر"} از میانگین شبکه عمل می‌کند`);
     r(/^(.+?) converts at (.+?), (.+?) (above|below) the (.+?) benchmark, on (.+?) of traffic$/i, (m, a, b, c, k, e, f) => `${tr(a)} با نرخ ${b} تبدیل می‌کند؛ ${c} ${k.toLowerCase() === "above" ? "بالاتر" : "پایین‌تر"} از معیار ${e}، روی ${f} از ترافیک`);
+    r(/^Net orders (above|below) the usual \((.+?) expected\)$/i, (m, k, a) => `سفارش خالص ${k.toLowerCase() === "above" ? "بالاتر" : "پایین‌تر"} از معمول (انتظار ${a})`);
+    r(/^Conversion (.+?) pt: with more orders than usual, a lower rate is more traffic, not missed orders$/i, (m, a) => `نرخ تبدیل ${a} واحد: با سفارشِ بیشتر از معمول، نرخ پایین‌تر یعنی ترافیک بیشتر، نه سفارشِ ازدست‌رفته`);
+    r(/^Possible campaign: Net orders (.+?)× their usual, (.+?) sessions$/i, (m, a, b) => `کمپین احتمالی: سفارش خالص ${a}× معمول، ${b} سشن`);
     r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
     r(/^valid ([\d.,]+[KMB]?)$/i, (m, a) => `معتبر ${a}`);
     r(/^gross ([\d.,]+[KMB]?)$/i, (m, a) => `ناخالص ${a}`);
