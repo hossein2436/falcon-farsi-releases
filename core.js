@@ -1,4 +1,4 @@
-/* falcon-farsi core v2.7.0 · compat-marker: __fxLoaded */
+/* falcon-farsi core v2.8.0 · compat-marker: __fxLoaded */
 /* فالکون · پوسته‌ی فارسی — فرهنگ واژه‌ها (v2)
    کلید: متن انگلیسی با حروف کوچک و فاصله‌ی یکسان. اصطلاحات جاافتاده (CR، Close Cart، Supertype، Gem، Off-Box،
    Meal For One، Retention، Funnel، RCA، pp/pt، نام پلتفرم‌ها و رویدادها) عمداً انگلیسی می‌مانند. */
@@ -1251,6 +1251,199 @@ window.FF_DICT = {
   "search...": "جست‌وجو…",
   "all time": "کل دوره",
   "custom": "سفارشی",
+  /* ── v2.8: مرکز کنترل جدید، CEO Board، قیف ─────────── */
+  "vs yest.": "نسبت به دیروز",
+  "conversion · gross": "نرخ تبدیل · ناخالص",
+  "conversion · net": "نرخ تبدیل · خالص",
+  "net orders compared with recent comparable days": "سفارش خالص در مقایسه با روزهای مشابه اخیر",
+  "net orders yesterday": "سفارش خالص دیروز",
+  "share of all sessions, compared over the same hours.": "سهم از همه‌ی سشن‌ها، مقایسه در همان ساعت‌ها.",
+  "share of sessions with a classified entry click.": "سهم سشن‌هایی که کلیک ورودِ شناخته‌شده دارند.",
+  "signals ranked by severity and estimated impact.": "سیگنال‌ها به ترتیب شدت و اثر برآوردی.",
+  "more in expand": "موارد بیشتر در بزرگ‌نمایی",
+  "business impact": "اثر کسب‌وکاری",
+  "conversion gap and estimated order opportunity.": "شکاف نرخ تبدیل و فرصت برآوردی سفارش.",
+  "not counted": "شمرده نمی‌شود",
+  "end-of-day outlook": "چشم‌انداز پایان روز",
+  "projected orders": "سفارش پیش‌بینی‌شده",
+  "mapped cities by province.": "شهرهای روی نقشه به تفکیک استان.",
+  "conversion is net orders per session.": "نرخ تبدیل = سفارش خالص به ازای هر سشن.",
+  "sharp drop": "افت شدید",
+  "below usual": "پایین‌تر از معمول",
+  "above usual": "بالاتر از معمول",
+  "near usual": "نزدیک معمول",
+  "bigger halo = more orders at stake": "هاله‌ی بزرگ‌تر = سفارش بیشتر در خطر",
+  "net orders, net cr and gross cr on verified full days.": "سفارش خالص، Net CR و Gross CR در روزهای کاملِ تأییدشده.",
+  "campaign": "کمپین",
+  "gross cr": "Gross CR",
+  "net cr": "Net CR",
+  "net revenue as a share of the company total.": "سهم درآمد خالص از کل شرکت.",
+  "no reconciled path revenue for this day.": "برای این روز درآمد تطبیق‌داده‌شده‌ی مسیر وجود ندارد.",
+  "observed higher": "بالاتر دیده شد",
+  "observed lower": "پایین‌تر دیده شد",
+  "orders vs usual": "سفارش نسبت به معمول",
+  "orders today": "سفارش‌های امروز",
+  "estimated missed orders": "سفارش‌های ازدست‌رفته‌ی برآوردی",
+  "still outside the threshold": "هنوز بیرون از آستانه",
+  "these four judge today so far against its usual level at this same time of day, and move with every half hour": "این چهار عدد امروزِ تا این لحظه را با سطح معمولِ همین ساعت از روز می‌سنجند و هر نیم ساعت جابه‌جا می‌شوند",
+  "experiment / variant monitoring": "پایش آزمایش / واریانت",
+  "ceo board": "داشبورد CEO",
+  "daily snapshots · services up to": "تصویر روزانه · سرویس‌ها تا",
+  "services up to": "سرویس‌ها تا",
+  "· company up to": "· کل شرکت تا",
+  "toman": "تومان",
+  "vs same weekday last week": "نسبت به همین روزِ هفته‌ی قبل",
+  "vs the day before": "نسبت به روز قبل",
+  "fell": "افت",
+  "rose": "رشد",
+  "services, day by day": "سرویس‌ها، روز به روز",
+  "same weekday a week earlier · green up, red down · blank when comparison unavailable": "همان روزِ هفته‌ی قبل · سبز رشد، قرمز افت · خالی یعنی مقایسه در دسترس نیست",
+  "service": "سرویس",
+  "mon": "دوشنبه", "tue": "سه‌شنبه", "wed": "چهارشنبه", "thu": "پنجشنبه", "fri": "جمعه", "sat": "شنبه", "sun": "یکشنبه",
+  "who produces the": "سهم سرویس‌ها از",
+  "services have the day": "سرویس داده‌ی این روز را دارند",
+  "gross revenue": "درآمد ناخالص",
+  "net revenue": "درآمد خالص",
+  "all services together": "همه‌ی سرویس‌ها با هم",
+  "company total": "کل شرکت",
+  "outside listed services": "بیرون از سرویس‌های فهرست‌شده",
+  "day in progress": "روز در جریان",
+  "today is not over: no comparison with a whole day yet.": "امروز هنوز تمام نشده: فعلاً مقایسه‌ای با یک روز کامل نیست.",
+  "gross orders ÷ close-cart sessions": "سفارش ناخالص ÷ سشن‌های Close Cart",
+  "gross orders ÷ order placed": "سفارش ناخالص ÷ ثبت سفارش",
+  "gross order rate": "نرخ سفارش ناخالص",
+  "close-cart session rate": "نرخ سشن Close Cart",
+  "sessions that navigated to the basket": "سشن‌هایی که به سبد خرید رفتند",
+  "share of the first stage": "سهم از مرحله‌ی اول",
+  "dropped before this stage": "پیش از این مرحله ریزش کرده",
+  "sessions lost here": "سشن‌های ازدست‌رفته در این مرحله",
+  "share of the whole funnel's loss": "سهم از کل ریزش قیف",
+  "share of first stage, comparison period": "سهم از مرحله‌ی اول، دوره‌ی مقایسه",
+  "first click": "اولین کلیک",
+  "an estimate, not a causal loss.": "یک برآورد است، نه زیانِ علّی.",
+  "history is not in platform_marts yet": "تاریخچه هنوز در platform_marts نیست",
+  "users are summed per day (user-days); sessions are exact.": "کاربرها روزبه‌روز جمع زده می‌شوند (کاربر-روز)؛ سشن‌ها دقیق‌اند.",
+  ", newer days still loading": "، روزهای تازه‌تر هنوز در حال بارگذاری‌اند",
+  "newer days still loading": "روزهای تازه‌تر هنوز در حال بارگذاری‌اند",
+  /* ── v2.8: هشدار داده، Incident Intelligence، نقشه‌ی مناطق، RCA قیف (مستندات MVP) ── */
+  "data problem": "مشکل داده",
+  "don’t trust these numbers.": "به این عددها اعتماد نکنید.",
+  "don't trust these numbers.": "به این عددها اعتماد نکنید.",
+  "🔇 mute": "🔇 بی‌صدا",
+  "mute": "بی‌صدا",
+  "got it": "متوجه شدم",
+  "campaign day: lower conversion here is diluted traffic, not lost orders.": "روز کمپین: نرخ تبدیلِ پایین‌تر این‌جا از رقیق شدن ترافیک است، نه سفارشِ ازدست‌رفته.",
+  "insufficient data": "داده‌ی ناکافی",
+  "no estimate yet.": "هنوز برآوردی نیست.",
+  "no usable reference day (same weekday, earlier weeks)": "روز مرجعِ قابل‌استفاده نیست (همان روز هفته در هفته‌های قبل)",
+  "orders lost during incident": "سفارش‌های ازدست‌رفته در طول رخداد",
+  "no estimate": "بدون برآورد",
+  "recovered orders": "سفارش‌های بازیابی‌شده",
+  "no gap to recover": "شکافی برای بازیابی نیست",
+  "net lost orders": "خالص سفارش‌های ازدست‌رفته",
+  "recovery time": "زمان بازیابی",
+  "impact timeline": "خط زمانی اثر",
+  "conversion rate": "نرخ تبدیل",
+  "5 min": "۵ دقیقه",
+  "range across reference weeks": "بازه در هفته‌های مرجع",
+  "checkout health": "سلامت پرداخت",
+  "the minute-by-minute checkout data is not loaded for this day yet.": "داده‌ی دقیقه‌به‌دقیقه‌ی پرداخت برای این روز هنوز بارگذاری نشده است.",
+  "impact mechanism (why)": "سازوکار اثر (چرا)",
+  "how the order gap happened during the incident (by session start)": "شکاف سفارش در طول رخداد چطور پیش آمد (بر اساس شروع سشن)",
+  "sessions not started": "سشن‌هایی که شروع نشدند",
+  "users who did not get into the app or site": "کاربرانی که وارد اپ یا سایت نشدند",
+  "entered but not converted": "وارد شدند اما سفارش ندادند",
+  "sessions started but did not order": "سشن شروع شد اما سفارشی ثبت نشد",
+  "estimated orders": "سفارش برآوردی",
+  "unknown / unattributed": "نامعلوم / نسبت‌داده‌نشده",
+  "part of the gap the two above do not explain": "بخشی از شکاف که دو مورد بالا توضیحش نمی‌دهند",
+  "no gap to split": "شکافی برای تفکیک نیست",
+  "impact distribution (where)": "توزیع اثر (کجا)",
+  "placed orders by platform during the incident; click a row to see that platform": "سفارش‌های ثبت‌شده به تفکیک پلتفرم در طول رخداد؛ روی هر ردیف بزنید تا همان پلتفرم را ببینید",
+  "no per-platform estimate for this incident.": "برای این رخداد برآوردِ تفکیکیِ پلتفرم نیست.",
+  "investigation findings": "یافته‌های بررسی",
+  "read from the figures above; each says what it is measured on": "برگرفته از عددهای بالا؛ هر کدام می‌گوید روی چه چیزی سنجیده شده",
+  "investigate with funnel rca →": "بررسی با RCA قیف ←",
+  "no finding stands out for this incident.": "برای این رخداد یافته‌ی برجسته‌ای نیست.",
+  "methodology & data quality": "روش‌شناسی و کیفیت داده",
+  "how expected values, the recovery window and the impact are calculated": "مقدار مورد انتظار، بازه‌ی بازیابی و اثر چطور محاسبه می‌شوند",
+  "data filling in": "داده در حال تکمیل",
+  "reference weeks": "هفته‌های مرجع",
+  "same weekday 5-min level": "سطح ۵ دقیقه‌ایِ همان روز هفته",
+  "recovery window:": "بازه‌ی بازیابی:",
+  "area map": "نقشه‌ی مناطق",
+  "where is each area, and how is it converting?": "هر منطقه کجاست و چطور تبدیل می‌کند؟",
+  "below bench.": "زیر معیار",
+  "geometry ⚠": "هندسه ⚠",
+  "valid geometry only": "فقط هندسه‌ی معتبر",
+  "reset filters": "پاک کردن فیلترها",
+  "ranked by opportunity": "به ترتیب فرصت",
+  "fit filtered": "بزرگ‌نمایی روی فیلترشده‌ها",
+  "all iran": "کل ایران",
+  "⇩ geojson": "⇩ GeoJSON",
+  "cr vs benchmark": "CR در برابر معیار",
+  "- - - dashed = geometry issue": "- - - خط‌چین = مشکل هندسه",
+  "tiles © esri · here, garmin, © openstreetmap contributors": "کاشی‌ها © Esri · HERE، Garmin، © مشارکت‌کنندگان OpenStreetMap",
+  "cr = close-cart sessions / impression sessions. sorted by close-cart sessions, highest first.": "CR = سشن‌های Close Cart / سشن‌های Impression. مرتب بر اساس سشن‌های Close Cart، از بیشترین.",
+  "orders = net orders from the mart, or de-duplicated close_cart order codes?": "سفارش = سفارش خالص از mart، یا کدهای سفارش close_cart بدون تکرار؟",
+  "sessions = all sessions or valid sessions?": "سشن = همه‌ی سشن‌ها یا سشن‌های معتبر؟",
+  "is sequence.date the tehran day or utc? is datetime utc?": "sequence.date روزِ تهران است یا UTC؟ datetime به UTC است؟",
+  "which steps may be skipped (reorder, deal offers)? is “1st valid click” a stage or a branch?": "کدام مرحله‌ها ممکن است جا بیفتند (سفارش دوباره، پیشنهادها)؟ «اولین کلیک معتبر» مرحله است یا شاخه؟",
+  "the layout the mvp will have; values stay empty until real data is queried.": "چیدمانی که MVP خواهد داشت؛ تا داده‌ی واقعی کوئری نشود مقدارها خالی می‌مانند.",
+  "the session fired close_cart after continue purchase, within the timeout (proposed 120 min).": "سشن پس از «ادامه‌ی خرید» و در مهلت زمانی (پیشنهاد ۱۲۰ دقیقه) رویداد close_cart را فرستاده است.",
+  "the funnel source, already counted per half hour: session_id, user_id, event, datetime, platform, city_id, extra (json).": "منبع قیف که از پیش به ازای هر نیم ساعت شمرده شده: session_id، user_id، event، datetime، platform، city_id، extra (JSON).",
+  "gross / net orders and revenue per half hour, tied to sessions inside the mart.": "سفارش ناخالص / خالص و درآمد به ازای هر نیم ساعت، متصل به سشن‌ها داخل mart.",
+  "pulls the sql in ingestion/sql into clickhouse; the live lane re-pulls today about every 30 min.": "SQLهای ingestion/sql را به ClickHouse می‌کشد؛ مسیر زنده داده‌ی امروز را حدوداً هر ۳۰ دقیقه دوباره می‌کشد.",
+  "fastapi /api/v1, permission view_cr + scope platform_funnel.": "FastAPI /api/v1، مجوز view_cr + دامنه‌ی platform_funnel.",
+  "today's stages are not an ordered funnel: each step counts sessions that fired the event at all that day. a new ordered, session-level computation is needed; the daily aggregates cannot rebuild it.": "مرحله‌های فعلی قیفِ ترتیبی نیستند: هر مرحله سشن‌هایی را می‌شمارد که آن روز اصلاً آن رویداد را فرستاده‌اند. یک محاسبه‌ی تازه‌ی ترتیبی در سطح سشن لازم است؛ تجمیع‌های روزانه نمی‌توانند آن را بازسازی کنند.",
+  "there is no intraday (30-min) funnel aggregate. only the meal for one sql works per hour (asia/tehran).": "تجمیعِ درون‌روزیِ قیف (۳۰ دقیقه‌ای) وجود ندارد. فقط SQLِ Meal For One ساعتی (Asia/Tehran) کار می‌کند.",
+  "net orders (after cancellation) come only from the daily mart; a session-level net order needs an order table with status, which is not in the repo.": "سفارش خالص (پس از لغو) فقط از mart روزانه می‌آید؛ سفارش خالص در سطح سشن به جدول سفارشِ دارای وضعیت نیاز دارد که در ریپو نیست.",
+  "reading sequence per session for 4–8 weeks of baselines is falcon's most expensive read: it must be incremental, checkpointed, in the ingestion lane, never from a page request.": "خواندن sequence به ازای هر سشن برای ۴ تا ۸ هفته خط پایه پرهزینه‌ترین خواندنِ فالکون است: باید افزایشی، با checkpoint و در مسیر ingestion باشد، هرگز از درخواستِ صفحه.",
+  "the latest 30-min window is always partial (iceberg commits ~30 min) and must be flagged, not compared.": "آخرین بازه‌ی ۳۰ دقیقه‌ای همیشه ناقص است (commitهای Iceberg حدود ۳۰ دقیقه) و باید علامت بخورد، نه مقایسه.",
+  "the wed–fri session rise with falling orders may be traffic mix (a campaign, a platform), not a broken stage.": "رشد سشن در چهارشنبه تا جمعه همراه با افت سفارش ممکن است از ترکیب ترافیک باشد (یک کمپین، یک پلتفرم)، نه یک مرحله‌ی خراب.",
+  "each one changes a definition; gate b waits for them.": "هر کدام یک تعریف را عوض می‌کند؛ Gate B منتظر آن‌هاست.",
+  "retention budget for a 30-min × segment table on the data server.": "بودجه‌ی نگه‌داری برای جدول ۳۰ دقیقه × بخش روی Data Server.",
+  "read-only 30-min ordered funnel for one day (not run yet)": "قیف ترتیبیِ ۳۰ دقیقه‌ای فقط‌خواندنی برای یک روز (هنوز اجرا نشده)",
+  "median of the 8 previous same weekdays (≥ 3 complete)": "میانه‌ی ۸ روزِ هم‌نامِ قبلی (دست‌کم ۳ روز کامل)",
+  "net orders ÷ valid sessions": "سفارش خالص ÷ سشن معتبر",
+  "net orders ÷ sessions": "سفارش خالص ÷ سشن",
+  "orders per converting session": "سفارش به ازای هر سشنِ تبدیل‌شده",
+  "suspect traffic": "ترافیک مشکوک",
+  "of the drop.": "از افت را توضیح می‌دهند.",
+  "stages (": "مرحله‌ها (",
+  "8-week median": "میانه‌ی ۸ هفته‌ای",
+  ": rate effect": ": اثر نرخ",
+  ", traffic-mix effect": "، اثر ترکیب ترافیک",
+  "vs the median of": "در برابر میانه‌ی",
+  "without the suspect": "بدون سشن‌های اضافه‌ی مشکوکِ",
+  "' extra sessions the rate would be": "نرخ می‌شد",
+  "matching weekdays, while close-cart rate fell": "روزِ هم‌نام، در حالی که نرخ Close Cart افت کرد",
+  ". mix = sessions moved between": ". ترکیب = جابه‌جایی سشن‌ها میان",
+  "areas)": "منطقه)",
+  "boundaries from marketingareas1.csv (": "مرزها از MarketingAreas1.csv (",
+  "dashed outlines are source polygons with topology errors, shown as given, not repaired.": "خط‌چین‌ها چندضلعی‌های منبع با خطای توپولوژی‌اند؛ همان‌طور که هستند نشان داده می‌شوند و اصلاح نشده‌اند.",
+  "grey = no funnel data for the selected period.": "خاکستری = برای بازه‌ی انتخاب‌شده داده‌ی قیف نیست.",
+  ": they explain": ": این‌ها",
+  "), split over the stages with shapley values: the parts add up to the change exactly.": ")، که با مقدارهای Shapley میان مرحله‌ها تقسیم شده: جمع بخش‌ها دقیقاً برابر تغییر است.",
+  ": the baseline is built count by count, so the product of the baseline rates differs from the baseline value itself by this much.": ": خط پایه شمارش‌به‌شمارش ساخته می‌شود، پس حاصل‌ضربِ نرخ‌های خط پایه به همین اندازه با خودِ مقدار خط پایه فرق دارد.",
+  "observed against the same weekday, every 5 minutes (tehran time), with the incident and recovery windows": "مقایسه با همان روز هفته، هر ۵ دقیقه (به وقت تهران)، همراه با بازه‌های رخداد و بازیابی",
+  "orders (net, per hour)": "سفارش‌ها (خالص، ساعتی)",
+  "if there was a campaign, log it in the": "اگر کمپینی در کار بوده، آن را در",
+  "(kind: campaign) so the day is read as one.": "(نوع: campaign) ثبت کنید تا این روز روز کمپین خوانده شود.",
+  "is not reconciled yet, showing the last complete day.": "هنوز تطبیق داده نشده؛ آخرین روز کامل نشان داده می‌شود.",
+  "major": "عمده",
+  "synthetic not reachable": "Synthetic در دسترس نیست",
+  "observed": "مشاهده‌شده",
+  "modelled": "مدل‌شده",
+  "grade": "رتبه",
+  "box": "کادر",
+  "areas": "مناطق",
+  "light": "روشن",
+  "streets": "خیابان‌ها",
+  "satellite": "ماهواره",
+  "labels": "برچسب‌ها",
+  "tehran": "تهران",
+  "status is comparative, not a fixed threshold.": "وضعیت نسبی است، نه یک آستانه‌ی ثابت.",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1273,7 +1466,13 @@ window.FF_PARTS = {
   "pro vendor card": "کارت فروشنده‌ی Pro", "pro landing": "لندینگ Pro", "gem": "Gem", "eco-landing": "لندینگ Eco",
   "jimbo": "jimbo", "supertype": "Supertype", "off-box": "Off-Box", "eco (best value)": "Eco (Best Value)",
   "orders page (retention)": "صفحه‌ی سفارش‌ها (بازگشتی)", "landing pages": "صفحه‌های لندینگ", "no entry click": "بدون کلیک ورود",
-  "sponsored": "اسپانسری", "retention": "بازگشتی"
+  "sponsored": "اسپانسری", "retention": "بازگشتی",
+  "bottom nav bar": "نوار پایین", "deal offer card": "کارت پیشنهاد", "reorder": "سفارش دوباره", "order history active card": "کارت سفارش فعال",
+  "order history card": "کارت سفارش قبلی", "show more carousel": "«بیشتر» کاروسل", "category item": "آیتم دسته‌بندی", "super type": "Supertype",
+  "vendor": "فروشنده", "product": "محصول", "orders page": "صفحه‌ی سفارش‌ها", "-": "",
+  "multibasket": "چندسبدی", "see more supertype": "«بیشتر» Supertype", "quick access item": "آیتم دسترسی سریع", "toggle filter": "فیلتر سوئیچی",
+  "supertype filter": "فیلتر Supertype", "gem fbt": "Gem FBT", "tab list item": "آیتم تب", "show all searched vendors": "همه‌ی فروشنده‌های جست‌وجوشده",
+  "off box tab": "تب Off-Box", "off box": "Off-Box", "meal for one": "Meal For One", "eco landing": "لندینگ Eco", "search vendor list": "لیست فروشنده‌های جست‌وجو"
 };
 
 window.FF_DAYS = { saturday: "شنبه", sunday: "یکشنبه", monday: "دوشنبه", tuesday: "سه‌شنبه", wednesday: "چهارشنبه", thursday: "پنجشنبه", friday: "جمعه", sat: "شنبه", sun: "یکشنبه", mon: "دوشنبه", tue: "سه‌شنبه", wed: "چهارشنبه", thu: "پنجشنبه", fri: "جمعه" };
@@ -1462,6 +1661,91 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     const r = (re, fn) => R.push([re, fn]);
     r(/^(.+) · Falcon$/, (m, a) => `${T(a)} · فالکون`);
     r(/^Falcon \| SnappFood$/i, () => "فالکون | اسنپ‌فود");
+    /* ── v2.8: مرکز کنترل جدید (حکم، رکوردها، شکاف سفارش، آزمایش‌ها، داستان‌ها)، CEO Board، قیف */
+    const pts = (s) => s.replace(/([-+−]?[\d.,]+) ?pt\b/g, (q, n) => `${LRI}${n}${PDI} واحد`);
+    // رویداد خام «vendor_card_click@Vendor_List» → «کارت فروشنده · لیست فروشنده‌ها»
+    const evt = (s) => {
+      const m = s.match(/^`?([a-z][a-z0-9_]*)@([A-Za-z_\-]+)`?$/); if (!m) return null;
+      let raw = m[1], suf = "";
+      raw = raw.replace(/^click_on_/, "").replace(/_click_list$/, "").replace(/_click_(pdp|plp|vdp)$/, (x, y) => { suf = ` (${y.toUpperCase()})`; return ""; }).replace(/_(click|tap|view)$/, "");
+      const a = raw.replace(/_/g, " "), b = m[2] === "-" ? "" : m[2].replace(/[_\-]/g, " ").toLowerCase();
+      const A = PARTS[a] || d(a), B = b ? PARTS[norm(b)] || d(b) : "";
+      if (!A) return null;
+      return (B ? `${A} · ${B}` : A) + suf;
+    };
+    r(/^`?[a-z][a-z0-9_]*@[A-Za-z_\-]+`?$/, (m) => evt(m));
+    r(/^Conversion is ([\d.,]+) points? (below|above) usual$/i, (m, a, k) => `نرخ تبدیل ${a} واحد ${k.toLowerCase() === "below" ? "پایین‌تر" : "بالاتر"} از معمول است`);
+    r(/^Conversion is (near|at) usual$/i, () => "نرخ تبدیل نزدیک سطح معمول است");
+    r(/^(\d+)-year (Net|Gross) (CR|orders) record$/i, (m, n, k, x) => /cr/i.test(x) ? `رکورد ${k} CR در ${n} سال` : `رکورد سفارش ${/net/i.test(k) ? "خالص" : "ناخالص"} در ${n} سال`);
+    r(/^([\d.,]+[KMB]?) to go$/i, (m, a) => `${a} تا رکورد`);
+    r(/^Largest estimated order (gaps|gains): (.+?)$/i, (m, k, list) => {
+      const items = []; const re = /\s*(?:and\s+|,\s*)?([^,()]+?) \(([^()]*)\)/g; let x;
+      while ((x = re.exec(list))) items.push(`${tr(x[1].replace(/^and\s+/i, "").trim())} (${orders(pts(x[2]))})`);
+      if (!items.length) return null;
+      return `${/gaps/i.test(k) ? "بیشترین شکاف برآوردی سفارش" : "بیشترین سفارش اضافه‌ی برآوردی"}: ${items.join("، ")}`;
+    });
+    r(/^vs avg (\d+) (Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*$/i, (m, n, x) => `در برابر میانگین ${n} ${day(x)}ِ گذشته`);
+    r(/^([\d.,]+[KMB]?) actual · ([\d.,]+[KMB]?) expected$/i, (m, a, b) => `${a} واقعی · ${b} مورد انتظار`);
+    r(/^expected ([\d.,]+[KMB]?) from recent comparable days$/i, (m, a) => `انتظار ${a} بر پایه‌ی روزهای مشابه اخیر`);
+    r(/^Today to (\d{1,2}:\d{2})$/i, (m, t) => `امروز تا ${t}`);
+    r(/^(\d+) more in Expand$/i, (m, n) => `${n} مورد دیگر در بزرگ‌نمایی`);
+    r(/^(.+?) \(not counted\)$/i, (m, a) => `${T(a)} (شمرده نمی‌شود)`);
+    r(/^Campaign day \((.+?)\): lower conversion is diluted campaign traffic, not missed orders$/i, (m, a) => `روز کمپین (${tr(a)}): نرخ تبدیلِ پایین‌تر از رقیق شدن ترافیک کمپین است، نه سفارشِ ازدست‌رفته`);
+    r(/^Projected net orders by (\d{1,2}:\d{2}) against the expected day$/i, (m, t) => `سفارش خالصِ پیش‌بینی‌شده تا ${t} در برابر روزِ مورد انتظار`);
+    r(/^campaign ×([\d.,]+)$/i, (m, n) => `کمپین ×${n}`);
+    r(/^Observed buyer rate vs control,? (?:on matching dates in )?(?:the )?last (\d+) closed days$/i, (m, n) => `نرخ خریدارِ دیده‌شده در برابر کنترل، ${/matching/i.test(m) ? "در تاریخ‌های متناظرِ " : ""}${n} روزِ بسته‌شده‌ی اخیر`);
+    r(/^Within ([\d.,]+) ?pt$/i, (m, a) => `در محدوده‌ی ${a} واحد`);
+    r(/^Conversion vs control, (\d+) days$/i, (m, n) => `نرخ تبدیل در برابر کنترل، ${n} روز`);
+    r(/^Experiment (\S+): variation (\d+) converts (higher|lower) than control(?: \((.+?) orders\))?(?:, plus (\d+) more)?$/i,
+      (m, a, n, k, o, more) => `آزمایش ${iso(a)}: واریانت ${n} ${k.toLowerCase() === "higher" ? "بالاتر" : "پایین‌تر"} از کنترل تبدیل می‌کند` + (o ? ` (${o} سفارش)` : "") + (more ? `، و ${more} مورد دیگر` : ""));
+    r(/^Sessions that saw variation (\d+) ordered at (.+?) against (.+?) for control \((.+?) points? (higher|lower), (.+?) sessions, last (\d+) days\)$/i,
+      (m, n, a, b, c, k, s, dd) => `سشن‌هایی که واریانت ${n} را دیدند با نرخ ${a} سفارش دادند، در برابر ${b} برای کنترل (${c} واحد ${k.toLowerCase() === "higher" ? "بیشتر" : "کمتر"}، ${s} سشن، ${dd} روز اخیر)`);
+    r(/^Est\. (.+?) close-cart sessions lost$/i, (m, a) => `حدود ${a} سشن Close Cart از دست رفته (برآورد)`);
+    r(/^(.+?) to (.+?) is the weakest step \((.+?) orders\)$/i, (m, a, b, n) => { const A = T(a), B = T(b); return A === a && B === b ? null : `از ${A} تا ${B} ضعیف‌ترین مرحله است (${n} سفارش)`; });
+    r(/^Sessions that visited the `?(.+?)`? page before the basket$/i, (m, a) => `سشن‌هایی که پیش از سبد خرید صفحه‌ی ${tr(a)} را دیده‌اند`);
+    r(/^The (.+?) carousel, from impression to order$/i, (m, a) => `کاروسل ${tr(a)}، از Impression تا سفارش`);
+    r(/^Platform `(.+?)`(?: \((.+?)\))?$/i, (m, a, b) => `پلتفرم ${iso(a)}` + (b ? ` (${T(b)})` : ""));
+    r(/^It accounts for about (.+?) of the movement in the overall session-to-order rate$/i, (m, a) => `حدود ${a} از تغییرِ نرخ کلیِ سشن به سفارش سهم اوست`);
+    r(/^`(.+?)` page$/i, (m, a) => `صفحه‌ی ${iso(a)}`);
+    r(/^(\d{4}\/\d{2}\/\d{2}): (.+?) Net orders, (.+?) · (.+?) gross orders, ([^,]+?)(?:, campaign: Net orders (.+?)x usual(?:, most extra sessions from (.+))?)?$/i,
+      (m, dt, a, b, c, e, x, src) => `${dt}: ${a} سفارش خالص، ${b} · ${c} سفارش ناخالص، ${e}` + (x ? `، کمپین: سفارش خالص ${x}× معمول` : "") + (src ? `، بیشترِ سشن‌های اضافه از ${evt(src) || iso(src)}` : ""));
+    r(/^Estimated additional net orders if conversion had stayed at its comparable usual rate, holding the day's valid sessions fixed$/i, () => "سفارش خالصِ اضافه‌ای که اگر نرخ تبدیل در سطح معمولِ قابل‌مقایسه‌اش می‌ماند ثبت می‌شد، با ثابت نگه داشتن سشن‌های معتبرِ همان روز");
+    r(/^Counted only when the drop is beyond everyday swing \(z ≤ (.+?)\)$/i, (m, z) => `فقط وقتی شمرده می‌شود که افت از نوسان روزمره بیشتر باشد (z ≤ ${z})`);
+    const STEP = { "click": "کلیک", "add to cart": "افزودن به سبد", "basket": "سبد", "continue purchase": "ادامه‌ی خرید" };
+    r(/^Formula: (.+)$/i, (m, a) => `فرمول: ${a.replace(/, ordered within the session, each session once$/i, "، به ترتیبِ درون سشن، هر سشن یک بار")
+      .replace(/sessions reaching (add to cart|continue purchase|click|basket)/gi, (q, x) => `سشن‌هایی که به ${STEP[x.toLowerCase()]} رسیدند`)
+      .replace(/sessions with an order/gi, "سشن‌های دارای سفارش").replace(/all sessions/gi, "همه‌ی سشن‌ها")
+      .replace(/valid sessions/gi, "سشن معتبر").replace(/usual net CR/gi, "Net CR معمول").replace(/actual net orders/gi, "سفارش خالص واقعی")}`);
+    r(/^Data error: the sessions and orders stored for (.+) disagree by more than (.+?)$/i, (m, list, p) =>
+      `خطای داده: سشن‌ها و سفارش‌های ذخیره‌شده برای ${list.replace(/\(CR (.+?) vs a usual (.+?), (.+?)\)/g, "(CR $1 در برابر معمولِ $2، $3)").replace(/\), /g, ")، ")} بیش از ${p} با هم نمی‌خوانند`);
+    r(/^The reconciliation recomputes these days from Trino and the orders and Falcon reads them again; until they are fixed they are left out of comparisons and averages$/i,
+      () => "فرایند تطبیق این روزها را از Trino و جدول سفارش‌ها دوباره محاسبه می‌کند و فالکون دوباره می‌خواندشان؛ تا اصلاح نشده‌اند از مقایسه‌ها و میانگین‌ها کنار گذاشته می‌شوند");
+    // CEO Board
+    r(/^Daily snapshots · services up to (.+?)(?: · company up to (.+))?$/i, (m, a, b) => `تصویر روزانه · سرویس‌ها تا ${a}` + (b ? ` · کل شرکت تا ${b}` : ""));
+    r(/^(\d+) services have the day$/i, (m, n) => `${n} سرویس داده‌ی این روز را دارند`);
+    // قیف
+    r(/^([\d.,]+ ?%) of Gross$/i, (m, a) => `${a} از ناخالص`);
+    r(/^Reached from ["“](.+?)["”]$/i, (m, a) => `رسیده از «${T(a)}»`);
+    r(/^vs the prior (\d+)-day average, Overall CR is (.+?) \((.+?)\)$/i, (m, n, a, b) => `نسبت به میانگین ${n} روز قبل، CR کلی ${a} است (${b})`);
+    // Meal For One و هشدارها
+    r(/^(.+?) is (outperforming|underperforming) the network$/i, (m, a, k) => `${tr(a)} ${/out/i.test(k) ? "بهتر" : "ضعیف‌تر"} از میانگین شبکه عمل می‌کند`);
+    r(/^(.+?) converts at (.+?), (.+?) (above|below) the (.+?) benchmark, on (.+?) of traffic$/i, (m, a, b, c, k, e, f) => `${tr(a)} با نرخ ${b} تبدیل می‌کند؛ ${c} ${k.toLowerCase() === "above" ? "بالاتر" : "پایین‌تر"} از معیار ${e}، روی ${f} از ترافیک`);
+    r(/^Net orders (above|below) the usual \((.+?) expected\)$/i, (m, k, a) => `سفارش خالص ${k.toLowerCase() === "above" ? "بالاتر" : "پایین‌تر"} از معمول (انتظار ${a})`);
+    r(/^Conversion (.+?) pt: with more orders than usual, a lower rate is more traffic, not missed orders$/i, (m, a) => `نرخ تبدیل ${a} واحد: با سفارشِ بیشتر از معمول، نرخ پایین‌تر یعنی ترافیک بیشتر، نه سفارشِ ازدست‌رفته`);
+    r(/^Possible campaign: Net orders (.+?)× their usual, (.+?) sessions$/i, (m, a, b) => `کمپین احتمالی: سفارش خالص ${a}× معمول، ${b} سشن`);
+    r(/^(Incident|Recovery) (\d{1,2}:\d{2}\s*[–-]\s*\d{1,2}:\d{2})$/i, (m, k, t) => `${/incident/i.test(k) ? "رخداد" : "بازیابی"} ${t}`);
+    r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
+    r(/^valid ([\d.,]+[KMB]?)$/i, (m, a) => `معتبر ${a}`);
+    r(/^gross ([\d.,]+[KMB]?)$/i, (m, a) => `ناخالص ${a}`);
+    r(/^range (.+?) … (.+?) · estimate$/i, (m, a, b) => `بازه‌ی ${a} … ${b} · برآورد`);
+    r(/^Sessions are up but conversion is down, and the extra sessions from (.+?) barely convert: check that traffic \(bots, a campaign link, a client resending sessions\) before reading the drop as a product problem$/i,
+      (m, a) => `سشن‌ها بالا رفته اما نرخ تبدیل پایین آمده و سشن‌های اضافه از ${a.replace(/Unknown city \(no city_id\)/i, "شهر نامعلوم (بدون city_id)")} تقریباً تبدیل نمی‌شوند: پیش از آن‌که افت را مشکل محصول بدانید، این ترافیک را بررسی کنید (بات‌ها، لینک کمپین، کلاینتی که سشن‌ها را دوباره می‌فرستد)`);
+    r(/^Where is each area, and how is it converting\? (.+)$/i, (m, b) => `هر منطقه کجاست و چطور تبدیل می‌کند؟ ${T(b)}`);
+    r(/^(Below|Above) ([≥≤<>]) (.+)$/i, (m, k, op, a) => `${k.toLowerCase() === "below" ? "زیر" : "بالای"} معیار ${op} ${a}`);
+    r(/^(.+?): same weekday 5-min level$/i, (m, a) => `${T(a)}: سطح ۵ دقیقه‌ایِ همان روز هفته`);
+    r(/^sessions · (.+)$/i, (m, a) => `سشن · ${T(a)}`);
+    r(/^· (.+?) notified$/i, (m, a) => `· به ${d(a) || iso(a)} اطلاع داده شد`);
+    r(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w* (\d+): (.+?) against an average of (.+)$/i, (m, mo, n, a, b) => `${n} ${month(mo)}: ${a} در برابر میانگین ${b}`);
     // مرکز کنترل
     r(/^Conversion is (near|below|above|well below|well above|far below|far above) its usual level(?:: (.+))?$/i, (m, l, rest) => {
       const L = { near: "نزدیک سطح معمول است", below: "پایین‌تر از سطح معمول است", above: "بالاتر از سطح معمول است", "well below": "خیلی پایین‌تر از سطح معمول است", "well above": "خیلی بالاتر از سطح معمول است", "far below": "خیلی پایین‌تر از سطح معمول است", "far above": "خیلی بالاتر از سطح معمول است" }[l.toLowerCase()];
@@ -1704,9 +1988,10 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       [/\bowner: unassigned\b/gi, "مالک: بدون مالک"],
       [/\bpartial day\b/gi, "روز ناقص"],
       [/\busual = (\d+) days\b/gi, "معمول = $1 روز"],
+      [/\b(\d+)-week median\b/gi, "میانه‌ی $1 هفته‌ای"],
     ];
 
-    const SPLIT = /(?<=[.!?])\s+(?=[A-Z0-9“"(⁦])/;
+    const SPLIT = /(?<=(?<!\b(?:Est|vs|approx|e\.g|i\.e))[.!?])\s+(?=[A-Z0-9“"(⁦])/;
     function rule(s) {
       for (const [re, fn] of R) {
         const m = s.match(re);
@@ -1764,7 +2049,10 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       if (!core) return src;
       if (S.translate && /[A-Za-z]/.test(core)) {
         if (S.rtl && core === "«") core = "»"; else if (S.rtl && core === "»") core = "«";
-        core = T(core);
+        // فالکون حالا گاهی خودش رقم فارسی می‌گذارد (تاریخ شمسی)؛ برای تطبیق قانون‌ها موقتاً لاتین می‌شود
+        const lat = /[۰-۹]/.test(core) ? core.replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%") : core;
+        const t1 = T(lat);
+        core = t1 === lat ? core : t1;
         core = punct(core);
       }
       if (S.digits && /\d/.test(core)) core = faNum(core);
@@ -1779,7 +2067,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       node.nodeValue = val;
     }
     /* ---- کارت حکم (CPO / CRO): جمله‌ی بلند به ساختار تیتر، آمار، علت و «اول اینجا را ببین» شکسته می‌شود */
-    const VERDICT = /^(Conversion (?:is (?:near|below|above|well below|well above|far below|far above) its usual level|(?:fell|rose|dropped|grew) .+? points?)): (.+?) against (.+?) usual · (.+?) orders(?: · about (.+?) (short|ahead|over|extra))?\. (.+?)\. Look first at: (.+) \(([^()]+?) orders\)(?:, plus (\d+) more)?\.?$/i;
+    const VERDICT = /^(Conversion (?:is (?:near|below|above|well below|well above|far below|far above) its usual level|is [\d.,]+ points? (?:below|above) usual|is (?:near|at) usual|(?:fell|rose|dropped|grew) .+? points?)): (.+?) against (.+?) usual · (.+?) orders(?: · about (.+?) (short|ahead|over|extra))?\. (.+?)\. Look first at: (.+) \(([^()]+?) orders\)(?:, plus (\d+) more)?\.?$/i;
     const vEls = new WeakMap(), vNodes = new Set();
     const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
     const num = (x) => (S.digits ? faNum(x) : x);
@@ -1810,12 +2098,13 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       return true;
     }
     /* ---- جمع‌آوری متن‌های ترجمه‌نشده (فقط در همین مرورگر، localStorage) */
-    const KEEP = /^(CR|E2E|Close|Cart|Supertype|Gem|Off-Box|Meal|For|One|Eco|Best|Value|RCA|pp|pt|SUPERAPP\w*|PWA|PSA_\w+|Fidilio|IRANCELL|OUTBOX|PROCUREMENT|SABA|Impression|Trino|ClickHouse|CSV|JSON|Markdown|EN|CEO|CPO|CRO|Shapley|MVP|API|SQL|PDP|PLP|VDP|Pro|Synthetic|Cannibalization|GrowthBook|CUPED|WAPE|MAE|SE|Asia|Tehran|Snapp|SnappFood|iOS|Android|Funnel|Incrementality|Retention)$/;
+    const KEEP = /^(CR|E2E|Close|Cart|Supertype|Gem|Off-Box|Meal|For|One|Eco|Best|Value|RCA|pp|pt|SUPERAPP\w*|PWA|PSA_\w+|Fidilio|IRANCELL|OUTBOX|PROCUREMENT|SABA|Impression|Trino|ClickHouse|CSV|JSON|Markdown|EN|CEO|CPO|CRO|Shapley|MVP|API|SQL|PDP|PLP|VDP|Pro|Synthetic|Cannibalization|GrowthBook|CUPED|WAPE|MAE|SE|Asia|Tehran|Snapp|SnappFood|iOS|Android|Funnel|Incrementality|Retention|Net|Gross|GeoJSON|Esri|HERE|Garmin|OpenStreetMap|Fidilio)$/;
     const missing = new Map(); let saveT = 0;
     function noteMissing(out) {
       if (!S.translate || /^\/shock-monitor/.test(location.pathname)) return;
       const t = out.replace(/[\u2066-\u2069]/g, "").replace(/\s+/g, " ").trim();
       if (!t || t.length > 300 || /^[a-z0-9_\-.\/:]+$/i.test(t) && !/\s/.test(t)) return;
+      if (/^\/(areas|meal-for-one|cities)/.test(location.pathname) && (/^[a-z][a-z\s\-']*$/.test(t) || /^[A-Z][A-Za-z]*(?:[- ]+[A-Za-z][A-Za-z]*)*-[A-Za-z]/.test(t))) return;   // نام محله‌ها
       const words = t.match(/[A-Za-z][A-Za-z'\-]+/g) || [];
       if (!words.some((w) => !KEEP.test(w) && !/_/.test(w) && !/^[A-Z0-9]+$/.test(w))) return;
       const fa = (t.match(/[؀-ۿ]/g) || []).length, la = (t.match(/[A-Za-z]/g) || []).length;
@@ -2424,10 +2713,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     const tok = ++renderTok;
     panel.querySelector(".ffd-title").textContent = d.title;
     panel.querySelectorAll(".ffd-tab").forEach((t) => { const on = t.dataset.id === cur; t.classList.toggle("is-on", on); t.setAttribute("aria-selected", String(on)); });
+    if (window.__ffMotion) requestAnimationFrame(() => window.__ffMotion.tabs(panel.querySelector(".ffd-tabs")));
     const body = panel.querySelector(".ffd-body");
     body.textContent = "";
     body.appendChild(h("p", { class: "ffd-lead" }, d.desc));
-    const grid = h("div", { class: "ffd-grid ffd-loading" }, d.slow ? h("p", { class: "ffd-wait" }, d.slow) : null, [1, 2, 3, 4].map(() => h("div", { class: "ffd-skel" })));
+    const grid = h("div", { class: "ffd-grid ffd-loading" }, d.slow ? h("p", { class: "ffd-wait" }, d.slow) : null, [1, 2, 3, 4].map((i) => h("div", { class: "ffd-skel" }, i === 1 && window.__ffMotion ? window.__ffMotion.lattice("در حال آماده‌سازی داشبورد…") : null)));
     body.appendChild(grid);
     try {
       const out = await d.render(Object.assign({}, window.__ffDash, { rerender: () => { if (cur === d.id) render(); } }));
@@ -3209,8 +3499,13 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
   function parseReason(reason) {
     const out = { dir: null, items: [], together: null, of: null };
     if (!reason) return out;
-    const head = reason.match(/^The (drop|rise) comes from (.+?)(?:: together about (.+?) of the (.+?) orders (?:short|extra|ahead|over))?\.?$/i);
-    if (!head) return out;
+    let head = reason.match(/^The (drop|rise) comes from (.+?)(?:: together about (.+?) of the (.+?) orders (?:short|extra|ahead|over))?\.?$/i);
+    if (!head) {
+      const g = reason.match(/^Largest estimated order (gaps|gains): (.+?)\.?$/i);
+      if (!g) return out;
+      head = [g[0], /gaps/i.test(g[1]) ? "drop" : "rise", g[2], null, null];
+      out.gaps = true;
+    }
     out.dir = head[1].toLowerCase();
     out.together = head[3] || null; out.of = head[4] || null;
     const re = /\s*(?:and\s+|,\s*)?([^,()]+?) \(([-+−]?[\d.]+) pt(?:, about ([\d.,]+[KMB]?) orders)?\)/gi;
@@ -3248,7 +3543,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const risk = toman(hd.revenue_at_risk_toman);
       const tile = (label, value, sub, tone) => h("div", { class: "ffh-kpi" + (tone ? " is-" + tone : "") }, h("span", { class: "ffh-kpi-l" }, label), h("b", { class: "ffh-kpi-v" }, value), sub ? h("span", { class: "ffh-kpi-s" }, sub) : null);
       main.appendChild(h("div", { class: "ffh-kpis" },
-        tile("CR (Close Cart)", pct(hd.cr, 1), h("span", null, `معمول ${pct(hd.baseline, 1)} · `, h("em", { class: down ? "is-down" : "is-up" }, signedPt(hd.delta_pt))), null),
+        tile(hd.net_orders != null ? "Net CR" : "CR (Close Cart)", pct(hd.cr, 1), h("span", null, `معمول ${pct(hd.baseline, 1)} · `, h("em", { class: down ? "is-down" : "is-up" }, signedPt(hd.delta_pt))), null),
         tile("سفارش", num(hd.orders), hd.expected_orders ? `انتظار ${compact(hd.expected_orders)} · بازه ${compact(hd.expected_low)} تا ${compact(hd.expected_high)}` : null),
         tile("فاصله با انتظار", gap == null ? "—" : `${signedK(gap)} سفارش`, risk ? `حدود ${risk} در خطر` : "داخل بازه‌ی عادی", gap != null && hd.orders_at_risk > 0 ? "bad" : null),
         tile("انحراف از معمول (z)", hd.z != null ? iso(`${hd.z < 0 ? "−" : hd.z > 0 ? "+" : ""}${fa(Math.abs(hd.z).toFixed(2))}`) : "—", [Math.abs(hd.z) >= 2 ? "بیرون از نوسان روزمره" : "داخل نوسان روزمره", hd.baseline_days ? `مبنا ${fa(hd.baseline_days)} روز هم‌نام` : null].filter(Boolean).join(" · "), Math.abs(hd.z) >= 2 ? (hd.z < 0 ? "bad" : null) : null)));
@@ -3263,7 +3558,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         h("span", { class: "ffh-why-bar", "aria-hidden": "true" }, h("i", { class: x.pt < 0 ? "is-down" : "is-up", style: { width: `${Math.max(4, (Math.abs(x.orders || 0) / max) * 100).toFixed(1)}%` } })),
         h("span", { class: "ffh-why-o" }, x.orders != null ? `حدود ${iso(fa(x.ordersTxt))} سفارش` : "")));
       main.appendChild(h("div", { class: "ffh-why" },
-        h("h3", null, why.dir === "rise" ? "رشد از کجا آمده" : "افت از کجا آمده"),
+        h("h3", null, why.gaps ? (why.dir === "rise" ? "بیشترین سفارش اضافه‌ی برآوردی" : "بیشترین شکاف برآوردی سفارش") : why.dir === "rise" ? "رشد از کجا آمده" : "افت از کجا آمده"),
         h("ol", null, rows),
         why.together ? h("p", { class: "ffh-why-sum" }, `این ${fa(why.items.length)} مورد روی هم حدود ${iso(fa(why.together))} از ${iso(fa(why.of))} سفارش ${why.dir === "rise" ? "اضافه" : "کمبود"} را توضیح می‌دهند.`) : null));
     } else if (v.reason) {
@@ -3279,12 +3574,26 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     }
     /* رکورد */
     const rec = hd.record;
-    if (rec && rec.cr && hd.cr != null) {
-      const ratio = Math.max(0, Math.min(1, hd.cr / rec.cr));
-      side.appendChild(h("div", { class: "ffh-rec" },
-        h("div", { class: "ffh-rec-h" }, h("span", null, "رکورد CR"), h("b", null, pct(rec.cr, 2))),
-        h("div", { class: "ffh-rec-bar", "aria-hidden": "true" }, h("i", { style: { width: (ratio * 100).toFixed(1) + "%" } })),
-        h("span", { class: "ffh-rec-s" }, `${signedPt((hd.cr - rec.cr) * 100)} تا رکورد · ${jalali(rec.date)}`)));
+    const recBox = (label, value, ratio, sub) => h("div", { class: "ffh-rec" },
+      h("div", { class: "ffh-rec-h" }, h("span", null, label), h("b", null, value)),
+      h("div", { class: "ffh-rec-bar", "aria-hidden": "true" }, h("i", { style: { "--w": (Math.max(0, Math.min(1, ratio)) * 100).toFixed(1) + "%" } })),
+      h("span", { class: "ffh-rec-s" }, sub));
+    const recs = h("div", { class: "ffh-recs" });
+    if (rec && rec.cr && hd.cr != null)
+      recs.appendChild(recBox("رکورد Net CR", pct(rec.cr, 2), hd.cr / rec.cr, `${signedPt((hd.cr - rec.cr) * 100, 2)} تا رکورد · ${jalali(rec.date)}`));
+    const netO = hd.net_orders != null ? hd.net_orders : hd.orders;
+    if (rec && rec.orders && netO != null)
+      recs.appendChild(recBox("رکورد سفارش خالص", iso(compact(rec.orders)), netO / rec.orders, `${signedK(netO - rec.orders)} تا رکورد · ${jalali(rec.orders_date || rec.date)}`));
+    if (recs.children.length) side.appendChild(recs);
+    /* روز کمپین */
+    const cp = hd.campaign;
+    if (cp && (cp.ratio || cp.entry_point)) {
+      const ep = cp.entry_point ? T(cp.entry_point) : null;
+      side.appendChild(h("div", { class: "ffh-camp" },
+        h("span", { class: "ffh-camp-k" }, "روز کمپین"),
+        h("b", null, cp.ratio ? `سشن ${iso(fa(Number(cp.ratio).toFixed(2)) + "×")} معمول` : "ترافیک کمپین"),
+        h("span", { class: "ffh-camp-s" }, [ep ? `بیشتر از ${ep}` : null, cp.extra_sessions ? `${iso("+" + compact(cp.extra_sessions))} سشن اضافه` : null].filter(Boolean).join(" · ")),
+        h("span", { class: "ffh-camp-n" }, "نرخ تبدیلِ پایین‌ترِ روز کمپین از رقیق شدن ترافیک است، نه لزوماً سفارشِ ازدست‌رفته.")));
     }
 
     body.appendChild(main);
@@ -3387,6 +3696,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
   }
 
   /* ------------------------------------------------ ۴) پیدا کردن جای کارت در هر نقش */
+  const LEAD = /^[\u2066-\u2069]*(Conversion (?:is|fell|rose|dropped|grew)\b|نرخ تبدیل)/;
   function targets() {
     const out = [];
     // CEO: ردیف وضعیت + تیتر (بالای صفحه) و پاراگراف علت زیرش
@@ -3397,13 +3707,27 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const host = row.parentElement;
       out.push({ host, before: row, hide: [...host.children].filter((c) => !c.classList.contains("ffh")), variant: "ceo" });
     });
+    // CEO (چیدمان جدید فالکون): کارت قابل‌کلیک با نشان «اقدام/زیر نظر/سالم» و تیتر «Conversion is …»
+    document.querySelectorAll("main span.rounded-full, [role=dialog] span.rounded-full").forEach((badge) => {
+      if (badge.closest(".ffh, .fft, [data-ff-owned]")) return;
+      const row = badge.parentElement;
+      if (!row || row.firstElementChild !== badge || !/flex-wrap/.test(row.className) || /xl:flex-nowrap/.test(row.className)) return;
+      const lead = row.querySelector(":scope > div");
+      if (!lead || !LEAD.test(lead.textContent.trim())) return;
+      const block = row.parentElement, host = block && block.parentElement;
+      if (!host || host.closest(".ffh")) return;
+      const inDlg = !!host.closest('[role="dialog"]');
+      out.push({ host, before: block, hide: [block], variant: inDlg ? "modal" : "ceo" });
+    });
     // CPO / CRO / پنجره‌ی جمع‌بندی: جایی که جمله‌ی کامل حکم آمده
     document.querySelectorAll("[data-ff-verdict-host]").forEach((p) => {
       const host = p.parentElement; if (!host) return;
       if (p.closest('[role="dialog"]')) {
         const hide = [p];
-        const nx = p.nextElementSibling;
-        if (nx && nx.tagName === "P" && /رکورد|record/i.test(nx.textContent)) hide.push(nx);
+        // جمله‌های بعدی (علت، «اول اینجا را ببین»، رکوردها) در خود کارت آمده‌اند؛ تا «این عدد چطور…» و فهرست بخش‌ها پنهان شوند
+        for (let nx = p.nextElementSibling; nx && nx.tagName !== "A" && !/cursor-help/.test(nx.className) && !nx.classList.contains("ffh"); nx = nx.nextElementSibling) {
+          if (/رکورد|record|Largest|بیشترین|اول اینجا|Look first|Compared|شکاف/i.test(nx.textContent)) hide.push(nx);
+        }
         out.push({ host, before: p, hide, variant: "modal" });
       } else if (p.closest(".ck-hero")) {
         out.push({ host, before: host.firstElementChild, hide: [...host.children].filter((c) => !c.classList.contains("ffh")), variant: "cro" });
@@ -3435,7 +3759,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       let hero = [...t.host.children].find((c) => c.classList.contains(cls));
       if (!hero || hero.dataset.sig !== sig) {
         const fresh = isToday ? buildToday(data, t.variant) : build(data, t.variant); fresh.dataset.sig = sig;
-        if (hero) hero.replaceWith(fresh); else t.host.insertBefore(fresh, t.before && t.before.parentElement === t.host ? t.before : t.host.firstChild);
+        if (hero) { fresh.setAttribute("data-ff-calm", ""); hero.replaceWith(fresh); } else t.host.insertBefore(fresh, t.before && t.before.parentElement === t.host ? t.before : t.host.firstChild);
       }
       if (!t.host.hasAttribute("data-ff-hero-host")) t.host.setAttribute("data-ff-hero-host", t.variant);
       for (const e of t.hide) if (!e.hasAttribute("data-ff-hide")) e.setAttribute("data-ff-hide", "");
@@ -3448,4 +3772,158 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
   if (document.body) start(); else document.addEventListener("DOMContentLoaded", start, { once: true });
   setInterval(schedule, 1500);
   window.__ffHero = { refresh: () => { data = null; fallbackAt = 0; schedule(); }, data: () => data };
+})();
+
+/* فالکون · پوسته‌ی فارسی — لایه‌ی حرکت (v2.8)
+   ایده‌ها از Farsify (counter، spotlight-card / border-glow، rubber-segment، lattice-loader، status-mark)،
+   بازنویسی‌شده با JS/CSS ساده برای افزونه. همه‌چیز فقط روی عناصر خود پوسته ([data-ff-owned]) کار می‌کند
+   و با prefers-reduced-motion کاملاً خاموش می‌شود. */
+(() => {
+  if (window.__ffMotionLoaded) return;
+  window.__ffMotionLoaded = true;
+  const core = window.__ffCore;
+  if (!core) return;
+  const S = () => core.settings() || {};
+  const RM = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+  const calm = () => RM.matches || !S().enabled;
+  const FA = "۰۱۲۳۴۵۶۷۸۹";
+
+  /* ------------------------------------------------ ۱) شمارنده‌ی کیلومترشماری (Farsify · counter)
+     هر رقم فارسی ستونی از ۰ تا ۹ است که تا رقم تازه می‌غلتد؛ بار اول از صفر، بعد فقط رقم‌های عوض‌شده.
+     پس از پایان، دوباره متن ساده می‌شود تا انتخاب متن، کپی و صفحه‌خوان دست‌نخورده بمانند. */
+  const ODO = ".ffd-stat-v, .ffh-kpi-v, .ffh-rec-h b, .fft-kpi-v, .ffh-camp b, .ffw-num";
+  const RUN = /[+−-]?[۰-۹][۰-۹٬٫]*/g;
+  const memo = new Map();
+  const keyOf = (el) => {
+    const card = el.closest(".ffd-stat, .ffh-kpi, .ffh-rec, .fft-kpi, .ffh-camp, .ffd-card");
+    const lab = card && card.querySelector(".ffd-stat-l, .ffh-kpi-l, .ffh-rec-h span, .fft-kpi-l, .ffh-camp-k, .ffd-card-h");
+    return [location.pathname, el.className, lab ? lab.textContent.trim() : ""].join("|");
+  };
+  const runs = (s) => (s.match(RUN) || []);
+  function column(ch, from, delay) {
+    const d = document.createElement("span"); d.className = "ffo-d";
+    const g = document.createElement("span"); g.className = "ffo-g"; g.textContent = ch; d.appendChild(g);
+    const strip = document.createElement("span"); strip.className = "ffo-s";
+    for (let i = 0; i < 10; i++) { const x = document.createElement("span"); x.textContent = FA[i]; strip.appendChild(x); }
+    strip.style.setProperty("--n", String(from));
+    strip.style.setProperty("--dl", delay + "ms");
+    d.appendChild(strip);
+    return [d, strip, FA.indexOf(ch)];
+  }
+  function roll(el) {
+    if (el.__ffOdo) return;
+    el.__ffOdo = 1;
+    const text = el.textContent, key = keyOf(el), prev = memo.get(key);
+    memo.set(key, text);
+    if (calm() || prev === text || !/[۰-۹]/.test(text)) return;
+    const prevRuns = prev ? runs(prev) : [];
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = []; let n; while ((n = walker.nextNode())) if (/[۰-۹]/.test(n.nodeValue)) nodes.push(n);
+    const todo = [], wraps = [];
+    let ri = 0;
+    for (const tn of nodes) {
+      const s = tn.nodeValue, frag = document.createDocumentFragment();
+      let last = 0;
+      s.replace(RUN, (m, off) => {
+        frag.appendChild(document.createTextNode(s.slice(last, off)));
+        last = off + m.length;
+        const pr = (prevRuns[ri++] || "").replace(/[^۰-۹]/g, "");
+        if (prev && pr && pr === m.replace(/[^۰-۹]/g, "")) { frag.appendChild(document.createTextNode(m)); return m; }
+        const w = document.createElement("span"); w.className = "ffo"; w.dataset.v = m;
+        const sr = document.createElement("span"); sr.className = "ffo-sr"; sr.textContent = m; w.appendChild(sr);
+        const vis = document.createElement("span"); vis.className = "ffo-v"; vis.setAttribute("aria-hidden", "true");
+        const digits = [...m].filter((c) => FA.includes(c)).length; let k = 0;
+        for (const c of m) {
+          if (!FA.includes(c)) { const p = document.createElement("span"); p.className = "ffo-p"; p.textContent = c; vis.appendChild(p); continue; }
+          const fromIdx = digits - k - 1; k++;
+          const pd = pr ? pr[pr.length - 1 - fromIdx] : null;
+          const from = pd ? FA.indexOf(pd) : 0;
+          const [d, strip, to] = column(c, from, fromIdx * 45);
+          vis.appendChild(d);
+          if (from !== to) todo.push([strip, to]);
+        }
+        w.appendChild(vis); wraps.push(w); frag.appendChild(w);
+        return m;
+      });
+      frag.appendChild(document.createTextNode(s.slice(last)));
+      tn.replaceWith(frag);
+    }
+    if (!wraps.length) return;
+    requestAnimationFrame(() => requestAnimationFrame(() => { for (const [strip, to] of todo) strip.style.setProperty("--n", String(to)); }));
+    setTimeout(() => { for (const w of wraps) if (w.isConnected) w.replaceWith(document.createTextNode(w.dataset.v)); if (el.normalize) el.normalize(); }, 1700);
+  }
+  const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => {
+    for (const e of es) { if (!e.isIntersecting) continue; io.unobserve(e.target); roll(e.target); }
+  }, { rootMargin: "0px 0px -8% 0px" }) : null;
+  function scanOdo(root) {
+    const list = root.matches && root.matches(ODO) ? [root] : root.querySelectorAll ? root.querySelectorAll(ODO) : [];
+    for (const el of list) { if (el.__ffOdo || el.__ffOdoQ) continue; el.__ffOdoQ = 1; if (io) io.observe(el); else roll(el); }
+  }
+
+  /* ------------------------------------------------ ۲) نور زیر نشانگر (spotlight-card + border-glow)
+     یک شنونده‌ی pointermove برای همه‌ی کارت‌ها؛ فقط دو متغیر CSS را جابه‌جا می‌کند. */
+  const GLOW = ".ffd-card, .ffh, .fft, .ffd-stat, .ffw-card";
+  let glowEl = null, glowRaf = 0, gx = 0, gy = 0;
+  const finePointer = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (finePointer) {
+    document.addEventListener("pointermove", (e) => {
+      if (calm()) return;
+      const t = e.target && e.target.closest && e.target.closest(GLOW);
+      if (t !== glowEl) { if (glowEl) glowEl.removeAttribute("data-ff-glow"); glowEl = t; if (t) t.setAttribute("data-ff-glow", ""); }
+      if (!t) return;
+      gx = e.clientX; gy = e.clientY;
+      if (glowRaf) return;
+      glowRaf = requestAnimationFrame(() => {
+        glowRaf = 0; if (!glowEl) return;
+        const r = glowEl.getBoundingClientRect();
+        glowEl.style.setProperty("--ff-mx", (gx - r.left).toFixed(0) + "px");
+        glowEl.style.setProperty("--ff-my", (gy - r.top).toFixed(0) + "px");
+      });
+    }, { passive: true });
+    document.addEventListener("pointerleave", () => { if (glowEl) glowEl.removeAttribute("data-ff-glow"); glowEl = null; }, { passive: true });
+  }
+
+  /* ------------------------------------------------ ۳) زبانه‌ها با جوهر لغزان (rubber-segment / discrete-tabs)
+     یک نوار واحد زیر زبانه‌ی فعال که با فنر کمی کش می‌آید و جا می‌افتد. */
+  function tabs(nav) {
+    if (!nav) return;
+    let ink = nav.querySelector(":scope > .ffd-tab-ink");
+    if (!ink) { ink = document.createElement("span"); ink.className = "ffd-tab-ink"; ink.setAttribute("aria-hidden", "true"); ink.setAttribute("data-ff-owned", ""); nav.appendChild(ink); nav.classList.add("has-ink"); }
+    const on = nav.querySelector(".ffd-tab.is-on");
+    if (!on) { ink.style.opacity = "0"; return; }
+    const x = on.offsetLeft + 10, w = Math.max(12, on.offsetWidth - 20);
+    const first = !ink.dataset.ready;
+    if (first) ink.style.transition = "none";
+    ink.style.opacity = "1";
+    ink.style.setProperty("--x", x + "px");
+    ink.style.setProperty("--w", w + "px");
+    if (first) { ink.dataset.ready = "1"; void ink.offsetWidth; ink.style.transition = ""; }
+    else if (!calm()) { ink.classList.remove("is-stretch"); void ink.offsetWidth; ink.classList.add("is-stretch"); }
+    try { on.scrollIntoView({ block: "nearest", inline: "nearest", behavior: calm() ? "auto" : "smooth" }); } catch (e) { /* */ }
+  }
+
+  /* ------------------------------------------------ ۴) بارگذار شبکه‌ای (lattice-loader) */
+  const PATTERN = [0, 1, 2, 5, 8, 7, 6, 3, 4];
+  function lattice(label) {
+    const w = document.createElement("div"); w.className = "ffl"; w.setAttribute("role", "status"); w.setAttribute("data-ff-owned", "");
+    const g = document.createElement("span"); g.className = "ffl-grid"; g.setAttribute("aria-hidden", "true");
+    for (let i = 0; i < 9; i++) { const c = document.createElement("i"); c.style.setProperty("--o", String(PATTERN.indexOf(i))); g.appendChild(c); }
+    w.appendChild(g);
+    const t = document.createElement("span"); t.className = "ffl-t"; t.textContent = label || "در حال آماده‌سازی…"; w.appendChild(t);
+    return w;
+  }
+
+  /* ------------------------------------------------ چرخه */
+  const mo = new MutationObserver((ms) => {
+    for (const m of ms) for (const a of m.addedNodes) {
+      if (a.nodeType !== 1) continue;
+      if (a.closest && !a.closest("[data-ff-owned]") && !(a.matches && a.matches("[data-ff-owned]"))) continue;
+      scanOdo(a);
+    }
+  });
+  const start = () => { mo.observe(document.body, { childList: true, subtree: true }); scanOdo(document.body); };
+  if (document.body) start(); else document.addEventListener("DOMContentLoaded", start, { once: true });
+  window.addEventListener("resize", () => document.querySelectorAll(".ffd-tabs.has-ink").forEach(tabs), { passive: true });
+
+  window.__ffMotion = { tabs, lattice, roll, calm };
 })();

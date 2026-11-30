@@ -1,4 +1,4 @@
-/* falcon-farsi core v2.7.0 */
+/* falcon-farsi core v2.8.0 */
 /* ==================================================================
    فالکون · پوسته‌ی فارسی v2
    زبان طراحی «شاهین»: کاغذ گرم و مرکب لاجوردی در روز، شب عمیق در تاریکی.
@@ -1172,6 +1172,10 @@ html[data-ff] [data-ff-hero-host="modal"] > .ffh { margin-bottom: 8px !important
 html[data-ff] [data-ff-hero-host="modal"] > a { min-height: 58px; border-radius: 12px !important; background: var(--ff-surface-2) !important; }
 @media (max-width: 760px) { html[data-ff] [data-ff-hero-host="modal"]:not(#ff-x):not(#ff-y) { grid-template-columns: minmax(0, 1fr); } }
 /* کارت CEO: پس‌زمینه‌ی وضعیت روی خود کارت */
+html[data-ff] div.group:has(> [data-ff-hero-host="ceo"] > .ffh[data-status="bad"]) { background: linear-gradient(255deg, color-mix(in srgb, var(--ff-red) 9%, var(--ff-surface)), var(--ff-surface) 58%) !important; }
+html[data-ff] div.group:has(> [data-ff-hero-host="ceo"] > .ffh[data-status="warn"]) { background: linear-gradient(255deg, color-mix(in srgb, var(--ff-saffron-2) 12%, var(--ff-surface)), var(--ff-surface) 58%) !important; }
+html[data-ff] div.group:has(> [data-ff-hero-host="ceo"] > .ffh[data-status="good"]) { background: linear-gradient(255deg, color-mix(in srgb, var(--ff-turq) 9%, var(--ff-surface)), var(--ff-surface) 58%) !important; }
+html[data-ff] div.group > [data-ff-hero-host="ceo"] { cursor: pointer; }
 html[data-ff] .shadow-card:has(> div > [data-ff-hero-host="ceo"] > .ffh[data-status="bad"]),
 html[data-ff] .ck-hero:has(.ffh[data-status="bad"]) { background: linear-gradient(255deg, color-mix(in srgb, var(--ff-red) 9%, var(--ff-surface)), var(--ff-surface) 58%) !important; }
 html[data-ff] .shadow-card:has(> div > [data-ff-hero-host="ceo"] > .ffh[data-status="warn"]),
@@ -1258,6 +1262,14 @@ html[data-ff] .ffh-rec-h b { font-size: 16px; font-weight: 800; color: var(--ff-
 html[data-ff] .ffh-rec-bar { height: 6px; border-radius: 999px; background: var(--ff-line); overflow: hidden; }
 html[data-ff] .ffh-rec-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(to left, var(--ff-saffron-2), var(--ff-pri)); }
 html[data-ff] .ffh-rec-s { font-size: 12px; color: var(--ff-ink-2); }
+html[data-ff] .ffh-recs { display: grid; gap: 8px; }
+@container (min-width: 520px) and (max-width: 819px) { html[data-ff] .ffh-recs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* روز کمپین */
+html[data-ff] .ffh-camp { display: grid; gap: 3px; padding: 12px 14px; border-radius: 12px; border: 1px dashed color-mix(in srgb, var(--ff-saffron-2) 55%, var(--ff-line)); background: color-mix(in srgb, var(--ff-saffron-2) 7%, var(--ff-surface)); }
+html[data-ff] .ffh-camp-k { font-size: 12px; font-weight: 800; color: var(--ff-saffron-ink, var(--ff-ink-2)); }
+html[data-ff] .ffh-camp b { font-size: 15px; font-weight: 800; color: var(--ff-ink); }
+html[data-ff] .ffh-camp-s { font-size: 12px; color: var(--ff-ink-2); line-height: 1.6; }
+html[data-ff] .ffh-camp-n { font-size: 11.5px; color: var(--ff-ink-3); line-height: 1.7; }
 /* CRO: ستون باریک؛ کنار به زیر می‌رود و ساده‌تر می‌شود */
 html[data-ff] .ffh[data-variant="cro"] .ffh-title { font-size: 21px !important; }
 html[data-ff] .ffh[data-variant="cro"] .ffh-side { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
@@ -1329,4 +1341,100 @@ html[data-ff] .fft .is-up { color: var(--ff-turq); }
   html[data-ff] .fft-plat-bar { grid-column: 1 / -1; order: 3; }
   html[data-ff] .fft-plat-o { display: none; }
   html[data-ff] .fft-fresh { margin-inline-start: 0; }
+}
+/* همه‌ی نقش‌ها: کارت فشرده — ستون کنار به ردیفی زیر علت تبدیل می‌شود تا فضای خالی نماند */
+html[data-ff] .ffh .ffh-body { grid-template-columns: minmax(0, 1fr) !important; }
+html[data-ff] .ffh .ffh-side { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); align-items: stretch; }
+html[data-ff] .ffh .ffh-recs { display: contents; }
+
+/* ------------------------------------------------------------------ لایه‌ی حرکت (v2.8) — الهام از Farsify */
+html[data-ff] { --ff-spring: cubic-bezier(.34, 1.36, .5, 1); --ff-ease-out: cubic-bezier(.2, .8, .2, 1); }
+
+/* ۱) شمارنده‌ی کیلومترشماری — عدد همیشه LTR و ایزوله تا ترتیب رقم‌ها در متن راست‌به‌چپ به هم نریزد */
+html[data-ff] .ffo { display: inline-block; direction: ltr; unicode-bidi: isolate; font-variant-numeric: tabular-nums; white-space: nowrap; }
+html[data-ff] .ffo-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html[data-ff] .ffo-v { display: inline-flex; align-items: baseline; }
+html[data-ff] .ffo-d { position: relative; display: inline-block; clip-path: inset(0 -2px); }
+html[data-ff] .ffo-g { visibility: hidden; }
+html[data-ff] .ffo-s {
+  position: absolute; inset-inline: 0; top: 0; display: flex; flex-direction: column; align-items: center;
+  transform: translateY(calc(var(--n, 0) * -1lh)); transition: transform 1050ms var(--ff-ease-out) var(--dl, 0ms); will-change: transform;
+}
+html[data-ff] .ffo-s > span { display: block; height: 1lh; }
+
+/* ۲) نور زیر نشانگر + لبه‌ی درخشان */
+html[data-ff] :is(.ffd-card, .ffh, .fft, .ffd-stat, .ffw-card) { --ff-mx: 50%; --ff-my: 0px; }
+html[data-ff] :is(.ffd-card, .ffd-stat, .ffw-card) { isolation: isolate; }
+html[data-ff] :is(.ffd-card, .ffd-stat, .ffw-card)::after,
+html[data-ff] :is(.ffh, .fft)::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 0;
+  background: radial-gradient(380px circle at var(--ff-mx) var(--ff-my), color-mix(in srgb, var(--ff-pri) 7%, transparent), transparent 62%);
+  opacity: 0; transition: opacity 260ms ease;
+}
+html[data-ff] :is(.ffd-card, .ffd-stat, .ffw-card)::before {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none; z-index: 1;
+  background: radial-gradient(260px circle at var(--ff-mx) var(--ff-my), color-mix(in srgb, var(--ff-saffron-2) 70%, var(--ff-pri)), transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0; transition: opacity 260ms ease;
+}
+html[data-ff] [data-ff-glow]::after, html[data-ff] [data-ff-glow]::before { opacity: 1; }
+html[data-ff] .ffd-stat, html[data-ff] .ffw-card { position: relative; }
+html[data-ff] :is(.ffh, .fft) { position: relative; }
+html[data-ff] :is(.ffh, .fft) > * { position: relative; z-index: 1; }
+
+/* ۳) زبانه‌ها: یک جوهر لغزان به‌جای خط زیر هر زبانه */
+html[data-ff] .ffd-tabs.has-ink { position: relative; }
+html[data-ff] .ffd-tabs.has-ink .ffd-tab.is-on::after { display: none; }
+html[data-ff] .ffd-tab-ink {
+  position: absolute; left: 0; bottom: 0; height: 3px; width: var(--w, 0); border-radius: 3px 3px 0 0; pointer-events: none;
+  transform: translateX(var(--x, 0)); background: linear-gradient(to left, var(--ff-pri), var(--ff-saffron-2));
+  transition: transform 520ms var(--ff-spring), width 520ms var(--ff-spring), opacity 200ms;
+}
+html[data-ff] .ffd-tab-ink.is-stretch { animation: ff-ink-squash 520ms var(--ff-ease-out); }
+@keyframes ff-ink-squash { 35% { height: 5px; border-radius: 4px 4px 0 0; } 100% { height: 3px; } }
+html[data-ff] .ffd-tab { transition: color 200ms, background-color 160ms, transform 160ms var(--ff-spring); }
+html[data-ff] .ffd-tab:active { transform: scale(.96); }
+
+/* ۴) بارگذار شبکه‌ای */
+html[data-ff] .ffd-skel:has(.ffl) { display: grid; place-items: center; }
+html[data-ff] .ffd-loading:has(.ffl) .ffd-wait::before { display: none; }
+html[data-ff] .ffl { display: inline-flex; align-items: center; gap: 12px; color: var(--ff-ink-3); font-size: 13px; font-weight: 600; line-height: 1.6; }
+html[data-ff] .ffl-grid { display: grid; grid-template-columns: repeat(3, 7px); gap: 3px; }
+html[data-ff] .ffl-grid i { width: 7px; height: 7px; border-radius: 2px; background: var(--ff-pri); opacity: .18; animation: ffl-step 1.35s var(--ff-ease-out) infinite; animation-delay: calc(var(--o) * 110ms); }
+@keyframes ffl-step { 0%, 100% { opacity: .18; transform: scale(.8); } 25% { opacity: 1; transform: scale(1.08); background: var(--ff-saffron-2); } 55% { opacity: .55; transform: scale(1); } }
+
+/* ۵) کارت حکم و «امروز»: ورود پله‌ای فقط بار اول؛ به‌روزرسانی‌های بعدی آرام (data-ff-calm) */
+html[data-ff] .ffh:not([data-ff-calm]) > *, html[data-ff] .fft:not([data-ff-calm]) > * { animation: ff-rise 560ms var(--ff-ease-out) both; }
+html[data-ff] :is(.ffh, .fft):not([data-ff-calm]) > :nth-child(2) { animation-delay: 70ms; }
+html[data-ff] :is(.ffh, .fft):not([data-ff-calm]) > :nth-child(3) { animation-delay: 140ms; }
+html[data-ff] :is(.ffh, .fft):not([data-ff-calm]) > :nth-child(4) { animation-delay: 210ms; }
+html[data-ff] :is(.ffh, .fft):not([data-ff-calm]) > :nth-child(n+5) { animation-delay: 260ms; }
+html[data-ff] .ffh:not([data-ff-calm]) :is(.ffh-kpi, .ffh-why-row, .ffh-rec, .ffh-look, .ffh-camp) { animation: ff-rise 520ms var(--ff-ease-out) both; }
+html[data-ff] .ffh:not([data-ff-calm]) .ffh-why-row:nth-child(2) { animation-delay: 90ms; }
+html[data-ff] .ffh:not([data-ff-calm]) .ffh-why-row:nth-child(3) { animation-delay: 180ms; }
+html[data-ff] .ffh:not([data-ff-calm]) :is(.ffh-kpi:nth-child(2), .ffh-rec:nth-child(2)) { animation-delay: 80ms; }
+html[data-ff] .ffh:not([data-ff-calm]) .ffh-kpi:nth-child(3) { animation-delay: 160ms; }
+html[data-ff] .ffh:not([data-ff-calm]) .ffh-kpi:nth-child(4) { animation-delay: 240ms; }
+@keyframes ff-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* نوارها از راست پر می‌شوند */
+html[data-ff] .ffh-rec-bar i { width: var(--w, 0) !important; transform-origin: right center; }
+html[data-ff] .ffh:not([data-ff-calm]) :is(.ffh-rec-bar i, .ffh-why-bar i) { animation: ff-fill 1100ms var(--ff-ease-out) 300ms both; transform-origin: right center; }
+@keyframes ff-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* نشان وضعیت «اقدام»: یک موج کوتاه (status-mark) */
+html[data-ff] .ffh-pill i { position: relative; }
+html[data-ff] .ffh[data-status="bad"]:not([data-ff-calm]) .ffh-pill i::after,
+html[data-ff] .ffh[data-status="warn"]:not([data-ff-calm]) .ffh-pill i::after {
+  content: ""; position: absolute; inset: -5px; border-radius: 50%; border: 2px solid var(--tone); opacity: 0;
+  animation: ff-ping 1.6s var(--ff-ease-out) 600ms 2;
+}
+@keyframes ff-ping { 0% { opacity: .7; transform: scale(.4); } 100% { opacity: 0; transform: scale(1.8); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-ff] .ffo-s, html[data-ff] .ffd-tab-ink, html[data-ff] .ffd-tab { transition: none !important; }
+  html[data-ff] :is(.ffh, .fft) *, html[data-ff] .ffl-grid i, html[data-ff] .ffd-tab-ink { animation: none !important; }
+  html[data-ff] .ffl-grid i { opacity: .6; }
+  html[data-ff] [data-ff-glow]::after, html[data-ff] [data-ff-glow]::before { opacity: 0; }
 }
