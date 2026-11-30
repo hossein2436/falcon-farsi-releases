@@ -1,4 +1,4 @@
-/* falcon-farsi core v3.0.0 */
+/* falcon-farsi core v3.0.1 */
 /* ==================================================================
    فالکون · پوسته‌ی فارسی v2
    زبان طراحی «شاهین»: کاغذ گرم و مرکب لاجوردی در روز، شب عمیق در تاریکی.
@@ -1549,7 +1549,7 @@ html[data-ff] .ffh-look { border-inline-start: 3px solid var(--ff-pri) !importan
 html[data-ff] .ffh-look .ffh-card-k { color: var(--ff-pri-ink) !important; }
 html[data-ff] .ffh-look-t { font-size: 15px; font-weight: 800; color: var(--ff-ink); line-height: 1.65; }
 html[data-ff] .ffh-look-m { font-size: 12px; color: var(--ff-ink-3); }
-html[data-ff] .ffh-recs { gap: 10px; }
+html[data-ff] .ffh .ffh-card.ffh-recs { display: grid !important; gap: 10px; }
 html[data-ff] .ffh-recs .ffh-rec { display: grid; gap: 4px; padding: 0 !important; border: 0 !important; background: none !important; border-radius: 0 !important; }
 html[data-ff] .ffh-recs .ffh-rec + .ffh-rec { padding-top: 10px !important; border-top: 1px dashed var(--ff-line) !important; }
 html[data-ff] .ffh-recs .ffh-rec-h { font-size: 12.5px; }
@@ -1582,3 +1582,7 @@ html[data-ff] svg stop[stop-color="#8b5cf6" i] { stop-color: color-mix(in srgb, 
 
 /* ------------------------------------------------------------------ ۱۱) صفحه‌ی ورود: دکمه با جوهر و حلقه‌ی تمرکز روشن */
 html[data-ff] form button[type="submit"] { border-radius: var(--v3-r) !important; font-weight: 700 !important; letter-spacing: 0 !important; }
+
+/* ------------------------------------------------------------------ ۱۲) داشبورد CEO: خانه‌ی بی‌مقایسه خالی و شبیه خرابی نباشد */
+html[data-ff] main td > div.h-7.rounded-md:empty { background: transparent !important; border: 1px dashed var(--ff-line) !important; }
+html[data-ff] main td > div.h-7.rounded-md:empty::after { content: "—"; color: var(--ff-ink-3); font-weight: 400; }

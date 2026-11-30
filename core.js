@@ -1,4 +1,4 @@
-/* falcon-farsi core v3.0.0 · compat-marker: __fxLoaded */
+/* falcon-farsi core v3.0.1 · compat-marker: __fxLoaded */
 /* فالکون · پوسته‌ی فارسی — فرهنگ واژه‌ها (v2)
    کلید: متن انگلیسی با حروف کوچک و فاصله‌ی یکسان. اصطلاحات جاافتاده (CR، Close Cart، Supertype، Gem، Off-Box،
    Meal For One، Retention، Funnel، RCA، pp/pt، نام پلتفرم‌ها و رویدادها) عمداً انگلیسی می‌مانند. */
@@ -1532,6 +1532,17 @@ window.FF_DICT = {
   "login": "ورود",
   "password": "رمز عبور",
   "email address": "نشانی ایمیل",
+  "latest day": "آخرین روز",
+  "showing": "نمایش",
+  "(the newest complete day, the same day as entry channels)": "(تازه‌ترین روزِ کامل؛ همان روزِ کانال‌های ورود)",
+  "sessions credited to this funnel (last entry click before add to cart)": "سشن‌های نسبت‌داده‌شده به این قیف (آخرین کلیک ورود پیش از افزودن به سبد)",
+  "gross": "ناخالص",
+  "net": "خالص",
+  "no service moved more than its usual swing against the same weekday last week.": "هیچ سرویسی بیش از نوسان معمولش نسبت به همین روزِ هفته‌ی قبل جابه‌جا نشد.",
+  "some services lack a verified full-day snapshot.": "برخی سرویس‌ها تصویر کاملِ تأییدشده‌ی روز را ندارند.",
+  "the difference below includes their orders and revenue.": "اختلاف زیر سفارش و درآمدِ آن‌ها را هم شامل می‌شود.",
+  "n/a": "بدون داده",
+  "measure": "شاخص",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1825,6 +1836,9 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     // v3: قالب قیف‌های کلان
     const FSTEP = (x) => PARTS[norm(x)] || (T(x) === x ? tr(x) : T(x));
     r(/^Net ÷ (Entered|First click|.+?) · Gross (.+)$/i, (m, b, g) => `خالص ÷ ${FSTEP(b)} · ناخالص ${g}`);
+    r(/^vs (\d{4}-\d{2}-\d{2})$/i, (m, a) => `در برابر ${a}`);
+    r(/^(\d{4}-\d{2}-\d{2}): (.+?), comparison unavailable$/i, (m, dt, v) => `${dt}: ${/^n\/a$/i.test(v) ? "بدون داده" : v}، مقایسه در دسترس نیست`);
+    r(/^(\d{4}-\d{2}-\d{2}): (.+?), (.+?) vs (?:the )?same weekday(?: a week earlier| last week)?$/i, (m, dt, v, c) => `${dt}: ${/^n\/a$/i.test(v) ? "بدون داده" : v}، ${c} نسبت به همین روزِ هفته‌ی قبل`);
     r(/^Net ÷ ([\d.,]+[KMB]?) platform valid sessions$/i, (m, a) => `خالص ÷ ${a} سشن معتبر پلتفرم`);
     r(/^([\d.,]+ ?%) of platform valid sessions$/i, (m, a) => `${a} از سشن‌های معتبر پلتفرم`);
     r(/^([\d.,]+ ?%) of platform Net orders$/i, (m, a) => `${a} از سفارش‌های خالص پلتفرم`);
@@ -2105,7 +2119,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       [/\bdust (\d+) µg\/m³/gi, "گردوغبار $1 µg/m³"],
     ];
 
-    const SPLIT = /(?<=(?<!\b(?:Est|vs|approx|e\.g|i\.e))[.!?])\s+(?=[A-Z0-9“"(⁦])/;
+    const SPLIT = /(?<=(?<!\b(?:Est|vs|approx|e\.g|i\.e))[.!?])\s+(?=[A-Z0-9“"(⁦]|[−+-]\d)/;
     function rule(s) {
       for (const [re, fn] of R) {
         const m = s.match(re);
