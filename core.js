@@ -3392,7 +3392,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const risk = toman(hd.revenue_at_risk_toman);
       const tile = (label, value, sub, tone) => h("div", { class: "ffh-kpi" + (tone ? " is-" + tone : "") }, h("span", { class: "ffh-kpi-l" }, label), h("b", { class: "ffh-kpi-v" }, value), sub ? h("span", { class: "ffh-kpi-s" }, sub) : null);
       main.appendChild(h("div", { class: "ffh-kpis" },
-        tile("CR (Close Cart)", pct(hd.cr, 1), h("span", null, `معمول ${pct(hd.baseline, 1)} · `, h("em", { class: down ? "is-down" : "is-up" }, signedPt(hd.delta_pt))), null),
+        tile(hd.net_orders != null ? "Net CR" : "CR (Close Cart)", pct(hd.cr, 1), h("span", null, `معمول ${pct(hd.baseline, 1)} · `, h("em", { class: down ? "is-down" : "is-up" }, signedPt(hd.delta_pt))), null),
         tile("سفارش", num(hd.orders), hd.expected_orders ? `انتظار ${compact(hd.expected_orders)} · بازه ${compact(hd.expected_low)} تا ${compact(hd.expected_high)}` : null),
         tile("فاصله با انتظار", gap == null ? "—" : `${signedK(gap)} سفارش`, risk ? `حدود ${risk} در خطر` : "داخل بازه‌ی عادی", gap != null && hd.orders_at_risk > 0 ? "bad" : null),
         tile("انحراف از معمول (z)", hd.z != null ? iso(`${hd.z < 0 ? "−" : hd.z > 0 ? "+" : ""}${fa(Math.abs(hd.z).toFixed(2))}`) : "—", [Math.abs(hd.z) >= 2 ? "بیرون از نوسان روزمره" : "داخل نوسان روزمره", hd.baseline_days ? `مبنا ${fa(hd.baseline_days)} روز هم‌نام` : null].filter(Boolean).join(" · "), Math.abs(hd.z) >= 2 ? (hd.z < 0 ? "bad" : null) : null)));

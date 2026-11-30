@@ -1342,10 +1342,10 @@ html[data-ff] .fft .is-up { color: var(--ff-turq); }
   html[data-ff] .fft-plat-o { display: none; }
   html[data-ff] .fft-fresh { margin-inline-start: 0; }
 }
-/* CEO: کارت فشرده — ستون کنار به ردیفی زیر علت تبدیل می‌شود تا فضای خالی نماند */
-html[data-ff] .ffh[data-variant="ceo"] .ffh-body { grid-template-columns: minmax(0, 1fr) !important; }
-html[data-ff] .ffh[data-variant="ceo"] .ffh-side { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); align-items: stretch; }
-html[data-ff] .ffh[data-variant="ceo"] .ffh-recs { display: contents; }
+/* همه‌ی نقش‌ها: کارت فشرده — ستون کنار به ردیفی زیر علت تبدیل می‌شود تا فضای خالی نماند */
+html[data-ff] .ffh .ffh-body { grid-template-columns: minmax(0, 1fr) !important; }
+html[data-ff] .ffh .ffh-side { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); align-items: stretch; }
+html[data-ff] .ffh .ffh-recs { display: contents; }
 
 /* ------------------------------------------------------------------ لایه‌ی حرکت (v2.8) — الهام از Farsify */
 html[data-ff] { --ff-spring: cubic-bezier(.34, 1.36, .5, 1); --ff-ease-out: cubic-bezier(.2, .8, .2, 1); }
