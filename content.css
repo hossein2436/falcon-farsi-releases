@@ -1595,16 +1595,16 @@ html[data-ffd-open] .fda-island { top: auto !important; bottom: 20px !important;
 /* ------------------------------------------------------------------ ۱۴) «اثر کسب‌وکاری» و «چشم‌انداز پایان روز» (v3.2)
    کارت‌ها: data-ff-card="impact|outlook" — پنجره‌ها: [role=dialog][data-ff-pop] (در JS برچسب می‌خورند) */
 /* کارت اثر: چیپ‌ها کامل و خوانا، نه بریده در ۴۴px */
-html[data-ff] [data-ff-card="impact"] ul { max-height: none !important; overflow: visible !important; gap: 6px !important; margin-top: 8px !important; }
-html[data-ff] [data-ff-card="impact"] ul > li { padding: 3px 10px !important; border-radius: 999px !important; font-size: 11.5px !important; line-height: 1.6 !important; white-space: nowrap; max-width: 100%; background: var(--ff-surface-2) !important; color: var(--ff-ink-2) !important; gap: 6px !important; align-items: center !important; }
+html[data-ff] [data-ff-card="impact"] ul { max-height: none !important; overflow: visible !important; gap: 4px !important; margin-top: 8px !important; }
+html[data-ff] [data-ff-card="impact"] ul > li { border: 1px solid var(--ff-line) !important; padding: 1px 8px !important; border-radius: 999px !important; font-size: 10.5px !important; line-height: 1.7 !important; white-space: nowrap; max-width: 100%; background: var(--ff-surface-2) !important; color: var(--ff-ink-2) !important; gap: 6px !important; align-items: center !important; }
 html[data-ff] [data-ff-card="impact"] ul > li > span:first-child { flex: none; }
 html[data-ff] [data-ff-card="impact"] p[class*="text-[32px]"] { letter-spacing: -0.02em; line-height: 1.1 !important; font-variant-numeric: tabular-nums; }
 html[data-ff] [data-ff-card="impact"] p[class*="text-[32px]"] + p { color: var(--ff-ink-2) !important; line-height: 1.7 !important; }
-html[data-ff] [data-ff-card="impact"] dl { gap: 12px !important; padding-top: 12px !important; margin-top: 12px !important; }
+html[data-ff] [data-ff-card="impact"] dl { gap: 10px !important; padding-top: 10px !important; margin-top: 10px !important; }
 html[data-ff] [data-ff-card="impact"] dl dt { font-size: 11.5px !important; color: var(--ff-ink-3) !important; line-height: 1.6 !important; margin-bottom: 2px; }
 html[data-ff] [data-ff-card="impact"] dl dd { font-size: 14px !important; font-weight: 700 !important; color: var(--ff-ink) !important; line-height: 1.5 !important; font-variant-numeric: tabular-nums; display: flex !important; flex-direction: column; align-items: flex-start; gap: 1px; }
 html[data-ff] [data-ff-card="impact"] dl dd > span { font-size: 11px !important; font-weight: 500 !important; color: var(--ff-ink-3) !important; }
-html[data-ff] [data-ff-card="impact"] p.line-clamp-2 { line-height: 1.75 !important; color: var(--ff-ink-3) !important; margin-top: 10px !important; }
+html[data-ff] [data-ff-card="impact"] p.line-clamp-2 { line-height: 1.7 !important; color: var(--ff-ink-3) !important; margin-top: 8px !important; }
 /* کارت چشم‌انداز: برچسب‌ها کامل (نه «سفارش پیش‌...») و عددها هم‌قد */
 html[data-ff] [data-ff-card="outlook"] .grid-cols-3 { gap: 12px !important; }
 html[data-ff] [data-ff-card="outlook"] .grid-cols-3 > .min-w-0 > p { overflow: visible !important; text-overflow: clip !important; white-space: normal !important; }
