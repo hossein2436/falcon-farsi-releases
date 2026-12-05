@@ -1,4 +1,4 @@
-/* falcon-farsi core v3.0.1 · compat-marker: __fxLoaded */
+/* falcon-farsi core v3.1.0 · compat-marker: __fxLoaded */
 /* فالکون · پوسته‌ی فارسی — فرهنگ واژه‌ها (v2)
    کلید: متن انگلیسی با حروف کوچک و فاصله‌ی یکسان. اصطلاحات جاافتاده (CR، Close Cart، Supertype، Gem، Off-Box،
    Meal For One، Retention، Funnel، RCA، pp/pt، نام پلتفرم‌ها و رویدادها) عمداً انگلیسی می‌مانند. */
@@ -1543,6 +1543,117 @@ window.FF_DICT = {
   "the difference below includes their orders and revenue.": "اختلاف زیر سفارش و درآمدِ آن‌ها را هم شامل می‌شود.",
   "n/a": "بدون داده",
   "measure": "شاخص",
+  "last seven complete days · vs the same weekday a week earlier (italic: vs the newest complete day before, when that one is incomplete) · green up, red down": "هفت روزِ کاملِ اخیر · در برابر همان روزِ هفته‌ی قبل (کج: در برابر تازه‌ترین روزِ کاملِ پیش از آن، وقتی آن روز ناقص است) · سبز رشد، قرمز افت",
+  /* ── v3.1: مرکز کنترل (پیش‌بینی پایان روز، رکوردها)، Supertype Heatmap، Signal Lab، تعریف مرحله‌های قیف ── */
+  "checking session…": "در حال بررسی نشست…",
+  "business day (tehran)": "روز کاری (تهران)",
+  "data through": "داده تا",
+  "net orders so far": "سفارش خالص تا این لحظه",
+  "expected net orders": "سفارش خالص مورد انتظار",
+  "replayed days": "روزهای بازپخش‌شده",
+  "orders and conversion": "سفارش و نرخ تبدیل",
+  "🔔 sound on": "🔔 صدا روشن",
+  "sound on": "صدا روشن",
+  "latest half-hour": "آخرین نیم‌ساعت",
+  "orders · net orders": "سفارش · سفارش خالص",
+  "conversion · net orders / valid sessions": "نرخ تبدیل · سفارش خالص / سشن معتبر",
+  "supertype heatmap": "هیت‌مپ Supertype",
+  "signal lab": "آزمایشگاه سیگنال",
+  "estimated conversion shortfall": "کمبود برآوردی نرخ تبدیل",
+  "performance decline · investigate": "افت عملکرد · بررسی کنید",
+  "incident on this day": "رخداد در این روز",
+  "orders vs. usual": "سفارش نسبت به معمول",
+  "conversion gap": "شکاف نرخ تبدیل",
+  "vs usual": "نسبت به معمول",
+  "net cr record": "رکورد Net CR",
+  ". net orders record": ". رکورد سفارش خالص",
+  "net orders record": "رکورد سفارش خالص",
+  "compared with": "در مقایسه با",
+  ". the one-year window has": ". بازه‌ی یک‌ساله",
+  "verified days, from": "روزِ تأییدشده دارد، از",
+  "bad gateway": "خطای دروازه (Bad Gateway)",
+  "share of net revenue": "سهم از درآمد خالص",
+  "no abnormal decline detected": "افت غیرعادی دیده نشد",
+  "inside the range of comparable past days: an order-equivalent, not confirmed missed orders.": "داخل بازه‌ی روزهای مشابه گذشته: معادل سفارش است، نه سفارشِ ازدست‌رفته‌ی قطعی.",
+  "how often each super-type tile on home is tapped, and how many of those taps end in an order": "هر کاشی Supertype در خانه چند بار زده می‌شود و چند تا از این کلیک‌ها به سفارش می‌رسد",
+  "most clicks": "بیشترین کلیک",
+  "least clicks": "کمترین کلیک",
+  "biggest rise": "بیشترین رشد",
+  "unknown city": "شهر نامشخص",
+  "super-type clicks": "کلیک‌های Supertype",
+  "net orders (supertype tiles)": "سفارش خالص (کاشی‌های Supertype)",
+  "net orders (tiles)": "سفارش خالص (کاشی‌ها)",
+  "click → order": "کلیک → سفارش",
+  "entry session → order": "سشن ورودی → سفارش",
+  "session → order": "سشن → سفارش",
+  "not fully loaded:": "کامل بارگذاری نشده:",
+  "tiles by clicks": "کاشی‌ها به ترتیب کلیک",
+  "· leaves funnel": "· از قیف بیرون می‌رود",
+  "moreitem": "موارد بیشتر",
+  "daily heatmap": "هیت‌مپ روزانه",
+  "clicks per tile; colour = change vs the same weekday a week earlier (green up, red down).": "کلیک هر کاشی؛ رنگ = تغییر نسبت به همان روزِ هفته‌ی قبل (سبز رشد، قرمز افت).",
+  "the last rows are all supertype tiles together: no stored table splits orders per tile.": "ردیف‌های آخر همه‌ی کاشی‌های Supertype با هم‌اند: هیچ جدول ذخیره‌شده‌ای سفارش را به تفکیک کاشی ندارد.",
+  "super type": "Supertype",
+  "* partial period (today so far, or a week cut by the range). ! a day in it is not fully loaded.": "* دوره‌ی ناقص (امروز تا این لحظه، یا هفته‌ای که بازه آن را بریده). ! یکی از روزهایش کامل بارگذاری نشده.",
+  "tiles without a known name show their super_type_id.": "کاشی‌های بی‌نام با super_type_id نشان داده می‌شوند.",
+  "fully loaded days only.": "فقط روزهای کامل‌بارگذاری‌شده.",
+  "colour = session → order vs the overall rate.": "رنگ = سشن → سفارش در برابر نرخ کل.",
+  "click a row to filter by it.": "روی هر ردیف بزنید تا بر اساس آن فیلتر شود.",
+  "by city": "به تفکیک شهر",
+  "supertype entry sessions and their net orders.": "سشن‌های ورودی Supertype و سفارش خالصشان.",
+  "all distinct sessions on the platform that day": "همه‌ی سشن‌های یکتای پلتفرم در آن روز",
+  "sessions with qualifying activity (page/menu view, order placed, …)": "سشن‌های دارای فعالیت معتبر (بازدید صفحه/منو، ثبت سفارش، …)",
+  "biggest leak of the funnel": "بزرگ‌ترین نشتِ قیف",
+  "sessions with a close_cart event (a funnel step: one session can place several orders, so this is not the order count)": "سشن‌های دارای رویداد close_cart (یک مرحله‌ی قیف؛ یک سشن می‌تواند چند سفارش ثبت کند، پس این تعداد سفارش نیست)",
+  "sessions that continued the purchase (checkout continuation)": "سشن‌هایی که خرید را ادامه دادند (ادامه‌ی پرداخت)",
+  "successfully placed orders before cancellations/adjustments": "سفارش‌های ثبت‌شده پیش از لغو/اصلاح",
+  "completed orders after cancellations/refunds/failures": "سفارش‌های تکمیل‌شده پس از لغو/بازپرداخت/خطا",
+  "cr of clickers (net ÷ first click)": "CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک)",
+  "h: official holiday": "H: تعطیل رسمی",
+  "both arms see them, so the comparison holds, but the size of the effect may not carry over.": "هر دو گروه آن‌ها را می‌بینند، پس مقایسه برقرار است، اما اندازه‌ی اثر ممکن است به روزهای دیگر تعمیم پیدا نکند.",
+  "the share of traffic in each arm changes from day to day more than chance allows.": "سهم ترافیک هر گروه روزبه‌روز بیش از حدِ تصادف تغییر می‌کند.",
+  "check for a ramp or a targeting change inside the window.": "افزایش تدریجی یا تغییر هدف‌گیری در این بازه را بررسی کنید.",
+  "the split is not stable from day to day (p": "تقسیم ترافیک روزبه‌روز پایدار نیست (p",
+  "statistical intelligence for conversion performance": "هوش آماری برای عملکرد نرخ تبدیل",
+  "read-only · complete tehran days": "فقط‌خواندنی · روزهای کاملِ تهران",
+  "1st click rate": "نرخ اولین کلیک",
+  "default": "پیش‌فرض",
+  "granularity": "دانه‌بندی",
+  "segment": "بخش",
+  "period": "دوره",
+  "last day": "آخرین روز",
+  "week before": "هفته‌ی قبل",
+  "previous period": "دوره‌ی قبل",
+  "end day": "روز پایان",
+  "up to date": "به‌روز",
+  "statistical foundations": "مبانی آماری",
+  "weighted average": "میانگین وزنی",
+  "variance & standard deviation": "واریانس و انحراف معیار",
+  "simpson’s paradox": "پارادوکس سیمپسون",
+  "simpson's paradox": "پارادوکس سیمپسون",
+  "kitagawa decomposition": "تجزیه‌ی کیتاگاوا",
+  "confidence interval": "بازه‌ی اطمینان",
+  "monitoring & diagnosis": "پایش و تشخیص",
+  "stl / mstl decomposition": "تجزیه‌ی STL / MSTL",
+  "shapley decomposition": "تجزیه‌ی Shapley",
+  "latest complete day": "آخرین روز کامل",
+  "latest day vs expected": "آخرین روز در برابر انتظار",
+  "how unusual (z)": "چقدر غیرعادی (z)",
+  "past-only baseline": "خط پایه فقط از گذشته",
+  "persistent shift (cusum)": "جابه‌جایی پایدار (CUSUM)",
+  "change vs comparison": "تغییر نسبت به مقایسه",
+  "flagged days": "روزهای علامت‌خورده",
+  "data errors, campaigns": "خطای داده، کمپین‌ها",
+  "z score": "امتیاز z",
+  "timeline": "خط زمانی",
+  "cusum down signal": "سیگنال پایینِ CUSUM",
+  "cusum up signal": "سیگنال بالای CUSUM",
+  "signals from several methods on the same days are one piece of evidence, not separate losses.": "سیگنال چند روش در یک روز یک شاهد است، نه چند زیانِ جدا.",
+  "left out of baselines:": "کنار گذاشته از خط پایه:",
+  "statistical allocation and detection, not proof of cause.": "تخصیص و تشخیص آماری است، نه اثبات علت.",
+  "computed": "محاسبه‌شده",
+  "; data loaded through": "؛ داده تا",
+  "falcon, intelligent monitoring system": "فالکون، سامانه‌ی پایش هوشمند",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1861,6 +1972,43 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Read from platform_marts every (\d+) minutes(?: \(the latest (\d+) days again\))?(?:; (.+))?$/i, (m, n, d2, rest) => `هر ${n} دقیقه از platform_marts خوانده می‌شود` + (d2 ? ` (${d2} روز آخر دوباره)` : "") + (rest ? `؛ ${rest.replace(/the numbers follow the marts' definitions \(one attribution per order, real money from vw_orders\)/i, "عددها تعریف‌های marts را دنبال می‌کنند (یک انتساب برای هر سفارش، مبلغ واقعی از vw_orders)")}` : ""));
     r(/^Calendar Pulse: today's occasion and Tehran's current weather([\s\S]*)$/i, (m, rest) => `تقویم: مناسبت امروز و هوای فعلی تهران${rest}`);
     r(/^Try: “(.+?)” or “(.+?)”$/i, (m, a, b) => `مثلاً بپرسید: «${a}» یا «${b}»`);
+    // v3.1: پیش‌بینی پایان روز، Supertype Heatmap، Signal Lab، تعریف مرحله‌ها
+    r(/^Projected net orders by (\d{1,2}:\d{2})$/i, (m, t) => `سفارش خالص پیش‌بینی‌شده تا ${t}`);
+    r(/^Interval \((\d+) ?%\)$/i, (m, n) => `بازه (${n}%)`);
+    r(/^(.+?) \(weighted mean of (\d+) earlier (Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*\)$/i, (m, a, n, d2) => `${a} (میانگین وزنی ${n} ${day(d2)}ِ گذشته)`);
+    r(/^(\d+) average error (.+)$/i, (m, n, x) => `${n} روز، خطای میانگین ${x}`);
+    r(/^Limited baseline, (\d+) days?$/i, (m, n) => `خط پایه‌ی محدود، ${n} روز`);
+    r(/^Buyer rate vs control, (\d+) days$/i, (m, n) => `نرخ خریدار در برابر کنترل، ${n} روز`);
+    r(/^(\d+) tiles$/i, (m, n) => `${n} کاشی`);
+    r(/^Gross ([\d.,]+[KMB]?), (fn_\w+)$/i, (m, a, b) => `ناخالص ${a}، ${b}`);
+    r(/^Net orders \/ ([\d.,]+[KMB]?) clicks \(without Supermarket, Shop, Off-Box\)$/i, (m, a) => `سفارش خالص / ${a} کلیک (بدون سوپرمارکت، فروشگاه و Off-Box)`);
+    r(/^Net orders \/ ([\d.,]+[KMB]?) sessions that entered by a tile$/i, (m, a) => `سفارش خالص / ${a} سشنی که با یک کاشی وارد شده`);
+    r(/^\.? ?Their clicks or orders are under (.+?) of a usual day, so they are shown \(marked !\) but not coloured, compared or used in click → order$/i,
+      (m, p) => `. کلیک یا سفارششان کمتر از ${p} یک روز معمول است؛ پس نشان داده می‌شوند (با علامت !) اما رنگ نمی‌گیرند، مقایسه نمی‌شوند و در «کلیک → سفارش» به کار نمی‌روند`);
+    r(/^Green up, red down: clicks vs (.+?) to (.+?) \(the same number of days before\)$/i, (m, a, b) => `سبز رشد، قرمز افت: کلیک‌ها در برابر ${a} تا ${b} (همین تعداد روزِ قبل)`);
+    r(/^Super type (\d+)$/i, (m, n) => `Supertype ${n}`);
+    r(/^Click → order leaves out (.+): they leave the Supertype funnel$/i, (m, a) => `«کلیک → سفارش» این‌ها را کنار می‌گذارد: ${a.replace(/Supermarket/g, "سوپرمارکت").replace(/\bShop\b/g, "فروشگاه").replace(/ and /g, " و ")}؛ چون از قیف Supertype بیرون می‌روند`);
+    r(/^Colour = session → order vs all cities \((.+?)\)$/i, (m, a) => `رنگ = سشن → سفارش در برابر همه‌ی شهرها (${a})`);
+    r(/^Show all (\d+) cities$/i, (m, n) => `نمایش همه‌ی ${n} شهر`);
+    r(/^Sessions with ≥ ?(\d+) valid click \(vendor\/product\/deal\/reorder\)$/i, (m, n) => `سشن‌های دارای دست‌کم ${n} کلیک معتبر (فروشنده/محصول/پیشنهاد/سفارش دوباره)`);
+    r(/^Sessions that added ≥ ?(\d+) item to the cart$/i, (m, n) => `سشن‌هایی که دست‌کم ${n} قلم به سبد افزوده‌اند`);
+    r(/^(\d+) official holiday\(s\) fall inside the window$/i, (m, n) => `${n} تعطیل رسمی داخل این بازه است`);
+    r(/^Caution: (.+)$/i, (m, a) => `هشدار: ${T(a)}`);
+    r(/^Half-hour \(≤ ?(\d+) days\)$/i, (m, n) => `نیم‌ساعتی (حداکثر ${n} روز)`);
+    r(/^Last (\d+) days$/i, (m, n) => `${n} روز اخیر`);
+    r(/^(\d+) weeks before$/i, (m, n) => `${n} هفته قبل`);
+    r(/^expected ([−+-]?[\d.,]+ ?[KMB%]?)$/i, (m, a) => `انتظار ${a}`);
+    r(/^h = (\d+); (\d+) signal\(s\)$/i, (m, h2, n) => `h = ${h2}؛ ${n} سیگنال`);
+    r(/^mix (.+?), rate (.+)$/i, (m, a, b) => `ترکیب ${a}، نرخ ${b}`);
+    r(/^The latest day \((.+?)\) scored z = (.+?) \((.+?) vs expected (.+?)\)$/i, (m, d2, z, a, b) => `آخرین روز (${d2}) امتیاز z = ${z} گرفت (${a} در برابر انتظارِ ${b})`);
+    r(/^(\d+) signal\(s\) in the window; the latest (down|up) at (.+)$/i, (m, n, k, d2) => `${n} سیگنال در این بازه؛ آخرینش ${k.toLowerCase() === "down" ? "رو به پایین" : "رو به بالا"} در ${d2}`);
+    r(/^Current state: upper (.+?), lower (.+?) \(h = (.+?)\)$/i, (m, a, b, c) => `وضعیت فعلی: بالا ${a}، پایین ${b} (h = ${c})`);
+    r(/^(\d+) change point\(s\) at penalty (.+?): (.+)$/i, (m, n, p, l) => `${n} نقطه‌ی تغییر با جریمه‌ی ${p}: ${l.replace(/; /g, "؛ ")}`);
+    r(/^Of the (.+?) change, (.+?) is allocated to the platform mix and (.+?) to rates within each platform \(residual (.+?)\)$/i,
+      (m, a, b, c, d2) => `از تغییرِ ${a}، سهم ${b} به ترکیب پلتفرم‌ها و ${c} به نرخ‌های درون هر پلتفرم می‌رسد (باقیمانده ${d2})`);
+    r(/^(.+?) → (.+?) accounts for (.+?) under the funnel Shapley decomposition$/i, (m, a, b, c) => `${T(a)} → ${T(b)} سهمِ ${c} را در تجزیه‌ی Shapley قیف دارد`);
+    r(/^Regime change \((.+?) SD of residual\)$/i, (m, a) => `تغییر رژیم (${a} انحراف معیارِ باقیمانده)`);
+    r(/^(\S+) \(campaign \(Change Log\)\)$/i, (m, d2) => `${d2} (کمپین، از تاریخچه‌ی تغییرات)`);
     r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
     r(/^valid ([\d.,]+[KMB]?)$/i, (m, a) => `معتبر ${a}`);
     r(/^gross ([\d.,]+[KMB]?)$/i, (m, a) => `ناخالص ${a}`);
@@ -2117,6 +2265,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       [/\busual = (\d+) days\b/gi, "معمول = $1 روز"],
       [/\b(\d+)-week median\b/gi, "میانه‌ی $1 هفته‌ای"],
       [/\bdust (\d+) µg\/m³/gi, "گردوغبار $1 µg/m³"],
+      [/\bminus (\d[\d,]*)/gi, "−$1"],
+      [/\(today so far, updated every (\d+) minutes\)/gi, "(امروز تا این لحظه، هر $1 دقیقه به‌روز می‌شود)"],
     ];
 
     const SPLIT = /(?<=(?<!\b(?:Est|vs|approx|e\.g|i\.e))[.!?])\s+(?=[A-Z0-9“"(⁦]|[−+-]\d)/;
@@ -3960,7 +4110,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
      هر رقم فارسی ستونی از ۰ تا ۹ است که تا رقم تازه می‌غلتد؛ بار اول از صفر، بعد فقط رقم‌های عوض‌شده.
      پس از پایان، دوباره متن ساده می‌شود تا انتخاب متن، کپی و صفحه‌خوان دست‌نخورده بمانند. */
   const ODO = ".ffd-stat-v, .ffh-kpi-v, .ffh-rec-v, .fft-kpi-v, .ffw-num";
-  const RUN = /[+−-]?[۰-۹][۰-۹٬٫]*/g;
+  const RUN = /[+−-]?[۰-۹][۰-۹٬٫]*[KMB٪%]?/g;   // پسوند K/٪ داخل همان قاب LTR تا ترتیب در RTL نپرد
   const memo = new Map();
   const keyOf = (el) => {
     const card = el.closest(".ffd-stat, .ffh-kpi, .ffh-rec, .fft-kpi, .ffh-camp, .ffd-card");
