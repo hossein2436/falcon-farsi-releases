@@ -2437,8 +2437,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         if (frac) out += "٫" + frac.slice(1).replace(/\d/g, (x) => FA[x]);
         if (u) out += u.trim() === "%" ? "٪" : u;
         return sign || (u && u.trim() !== "%") ? LRI + out + PDI : out;
-      }).replace(/([۰-۹٪][\u2069]?) → (?=[\u2066]?[+−-]?[۰-۹])/g, "$1 ← ");   // «۷۸٫۱٪ → ۷۷٫۹٪» در متن راست‌به‌چپ
-      
+      });
+
     }
     /* «·» کنار رقم فارسی با «۰» اشتباه گرفته می‌شود؛ کنار عدد به «،» تبدیل می‌شود (بقیه‌ی «·»ها مثل «کارت فروشنده · جست‌وجو» می‌مانند) */
     function sepFix(s) {
@@ -2469,6 +2469,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       }
       if (S.digits && /\d/.test(core)) core = faNum(core);
       if (S.digits && core.includes("·")) core = sepFix(core);
+      if (S.rtl && core.includes(" → ") && !inSvg) core = core.replace(/([۰-۹٪][\u2069]?) → (?=[\u2066]?[+−-]?[۰-۹])/g, "$1 ← ");   // «۷۸٫۱٪ → ۷۷٫۹٪» در متن راست‌به‌چپ
       if (inSvg !== "title" && !inSvg && S.rtl && /[A-Za-z]/.test(core) && !/[؀-ۿ]/.test(core) && /[\s.,:;()?!→·-]/.test(core) && !core.startsWith(LRI)) core = LRI + core + PDI;
       return lead + core + trail;
     }

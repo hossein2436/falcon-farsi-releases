@@ -1638,11 +1638,14 @@ html[data-ff] [data-ff-pop] ul:not([role]) > li { position: relative; padding-in
 html[data-ff] [data-ff-pop] ul:not([role]) > li::before { content: ""; position: absolute; inset-inline-start: 2px; top: .75em; width: 6px; height: 6px; border-radius: 50%; background: var(--ff-saffron); }
 /* جدول تفکیک پلتفرم */
 html[data-ff] [data-ff-pop] table { border-collapse: separate !important; border-spacing: 0; width: 100%; border: 1px solid var(--ff-line); border-radius: var(--v3-r); overflow: hidden; font-variant-numeric: tabular-nums; }
-html[data-ff] [data-ff-pop] th { background: var(--ff-surface-2) !important; color: var(--ff-ink-3) !important; font-size: 11.5px !important; font-weight: 700 !important; padding: 10px 12px !important; white-space: nowrap; border-bottom: 1px solid var(--ff-line) !important; }
+html[data-ff] [data-ff-pop] thead th { background: var(--ff-surface-2) !important; color: var(--ff-ink-3) !important; font-size: 11.5px !important; font-weight: 700 !important; padding: 10px 12px !important; white-space: nowrap; border-bottom: 1px solid var(--ff-line) !important; }
 html[data-ff] [data-ff-pop] td { padding: 9px 12px !important; font-size: 12.5px !important; border-bottom: 1px solid var(--ff-line) !important; color: var(--ff-ink) !important; white-space: nowrap; }
-html[data-ff] [data-ff-pop] tr:last-child td { border-bottom: 0 !important; }
+html[data-ff] [data-ff-pop] tbody tr:last-child td { border-bottom: 0 !important; }
 html[data-ff] [data-ff-pop] tbody tr:hover td { background: var(--ff-surface-2); }
 html[data-ff] [data-ff-pop] td:first-child, html[data-ff] [data-ff-pop] th:first-child { font-weight: 700; text-align: start !important; }
+html[data-ff] [data-ff-pop] tbody th { color: var(--ff-ink) !important; font-size: 12px !important; padding: 9px 12px !important; border-bottom: 1px solid var(--ff-line) !important; background: transparent !important; white-space: nowrap; }
+html[data-ff] [data-ff-pop] tbody tr:hover th { background: var(--ff-surface-2) !important; }
+html[data-ff] [data-ff-pop] tbody tr:last-child th { border-bottom: 0 !important; }
 html[data-ff] [data-ff-pop] td:not(:first-child), html[data-ff] [data-ff-pop] th:not(:first-child) { text-align: end !important; }
 /* روش‌شناسی */
 html[data-ff] [data-ff-pop] details { border: 1px solid var(--ff-line) !important; border-radius: var(--v3-r) !important; background: var(--ff-surface-2) !important; margin-top: 24px !important; }
