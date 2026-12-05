@@ -2460,6 +2460,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       if (!core) return src;
       if (S.translate && /[A-Za-z]/.test(core)) {
         if (S.rtl && core === "«") core = "»"; else if (S.rtl && core === "»") core = "«";
+        if (/^\u2066[^\u2066-\u2069]*\u2069$/.test(core) && !/[؀-ۿ]/.test(core)) core = core.slice(1, -1);   // ایزوله‌ی قبلی (مثلاً از نسخه‌ی پیشین) مانع ترجمه نشود
         // فالکون حالا گاهی خودش رقم فارسی می‌گذارد (تاریخ شمسی)؛ برای تطبیق قانون‌ها موقتاً لاتین می‌شود
         const lat = /[۰-۹،]/.test(core) ? core.replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%").replace(/،(?=\s)/g, ",") : core;
         const t1 = T(lat);
