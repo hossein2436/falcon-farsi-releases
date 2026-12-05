@@ -2558,7 +2558,6 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       else if (rec) { recs.delete(node); touched.delete(node); }
       if (/[A-Za-z]{3}/.test(out) && !p.closest("svg,title") && p.offsetParent !== null) noteMissing(out);
       if (/^\s*day in progress\s*$/i.test(cur) || (rec && /^\s*day in progress\s*$/i.test(rec.src))) markLive(p);
-      if (p.tagName === "H2") { const k = /^\s*Business Impact\s*$/i.test(cur) ? "impact" : /^\s*End-of-Day Outlook\s*$/i.test(cur) ? "outlook" : null; if (k) { const dl = p.closest("[role=dialog]"); if (dl) dl.setAttribute("data-ff-pop", k); else { const c = p.closest("div.group, .rounded-lg, .rounded-xl, .rounded-2xl"); if (c) c.setAttribute("data-ff-card", k); } } }
     }
     function processAttrs(el) {
       if (!S.translate && !S.digits) return;
@@ -2663,7 +2662,20 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       mo && mo.disconnect();
       for (const n of queue) if (n.isConnected) processTree(n);
       queue.clear();
+      tagCards();
       observe();
+    }
+    /* کارت‌ها و پنجره‌های «اثر کسب‌وکاری» / «چشم‌انداز پایان روز» برای استایل v3.2 برچسب می‌خورند */
+    const CARDK = [[/^(?:Business Impact|اثر کسب‌وکاری)$/i, "impact"], [/^(?:End-of-Day Outlook|چشم‌انداز پایان روز)$/i, "outlook"]];
+    function tagCards() {
+      document.querySelectorAll("main h2, [role=dialog] h2").forEach((h) => {
+        const t = (h.textContent || "").replace(/[\u2066-\u2069]/g, "").trim(); const hit = CARDK.find(([re]) => re.test(t));
+        if (!hit) return;
+        const dl = h.closest("[role=dialog]");
+        const host = dl || h.closest("div.group") || h.closest(".rounded-xl, .rounded-2xl, .rounded-lg");
+        const attr = dl ? "data-ff-pop" : "data-ff-card";
+        if (host && host.getAttribute(attr) !== hit[1]) host.setAttribute(attr, hit[1]);
+      });
     }
     function schedule(n) { queue.add(n); if (!raf) raf = requestAnimationFrame(flush); }
     function observe() {
