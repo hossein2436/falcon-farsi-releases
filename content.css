@@ -1,4 +1,4 @@
-/* falcon-farsi core v3.0.1 */
+/* falcon-farsi core v3.1.0 */
 /* ==================================================================
    فالکون · پوسته‌ی فارسی v2
    زبان طراحی «شاهین»: کاغذ گرم و مرکب لاجوردی در روز، شب عمیق در تاریکی.
@@ -229,20 +229,7 @@ html[data-ff] aside:has(nav) > div:first-child > div > a {
   gap: 12px !important;
   padding-block: 16px !important;
 }
-html[data-ff] aside:has(nav) > div:first-child > div > a > img { display: none !important; }
-html[data-ff] aside:has(nav) > div:first-child > div > a::before {
-  content: "";
-  flex: none;
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='a-bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F0565F'/%3E%3Cstop offset='.55' stop-color='%23D81B60'/%3E%3Cstop offset='1' stop-color='%238E0F45'/%3E%3C/linearGradient%3E%3CradialGradient id='a-glow' cx='.9' cy='.05' r='.75'%3E%3Cstop offset='0' stop-color='%23F7B84B' stop-opacity='.8'/%3E%3Cstop offset='1' stop-color='%23F7B84B' stop-opacity='0'/%3E%3C/radialGradient%3E%3CclipPath id='a-tile'%3E%3Crect width='512' height='512' rx='116'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23a-tile)'%3E%3Crect width='512' height='512' fill='url(%23a-bg)'/%3E%3Crect width='512' height='512' fill='url(%23a-glow)'/%3E%3Cpath d='M-20 560 L-20 420 C40 380 70 330 76 270 C84 150 170 70 280 66 C350 64 398 100 412 142 C436 144 460 160 464 192 C468 220 460 252 444 276 C442 262 436 254 426 252 C418 260 408 266 398 268 C402 294 396 318 384 340 C372 400 392 470 432 560 Z' fill='%23FFF6EA'/%3E%3Cpath d='M-20 560 L-20 420 C40 380 70 330 76 270 C84 150 170 70 280 66 C350 64 398 100 412 142 C410 170 404 196 394 214 C384 232 372 246 366 262 C366 300 356 340 334 372 C318 336 310 300 312 266 C280 262 236 282 206 330 C180 372 172 450 176 560 Z' fill='%23141A33'/%3E%3Cpath d='M412 142 C436 144 460 160 464 192 C468 220 460 252 444 276 C442 262 436 254 426 252 C418 260 408 266 398 268 C398 250 398 232 398 214 C404 196 410 170 412 142 Z' fill='%234A5784'/%3E%3Cpath d='M412 142 C420 143 427 145 433 148 C426 166 422 186 421 206 L398 214 C404 196 410 170 412 142 Z' fill='%23F7B84B'/%3E%3Ccircle cx='344' cy='202' r='30' fill='%23F7B84B'/%3E%3Ccircle cx='347' cy='203' r='19' fill='%23141A33'/%3E%3Ccircle cx='354' cy='195' r='6.5' fill='%23FFF6EA'/%3E%3Cpath d='M298 178 C324 164 364 164 396 178 L392 190 C362 180 328 182 302 192 Z' fill='%23141A33'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat;
-  box-shadow: 0 6px 16px -8px rgba(216, 27, 96, 0.55);
-  transition: transform 420ms cubic-bezier(.34, 1.56, .64, 1);
-}
-html[data-ff-rtl] aside > div:first-child > div > a::before { transform: scaleX(-1); }
-html[data-ff] aside:has(nav) > div:first-child > div > a:hover::before { transform: rotate(-6deg) scale(1.04); }
-html[data-ff-rtl] aside > div:first-child > div > a:hover::before { transform: scaleX(-1) rotate(-6deg) scale(1.04); }
+/* v3.1: لوگوی رسمی تازه‌ی فالکون (/brand/falcon_logo*.svg) خودش نمایش داده می‌شود؛ کاشی قدیمی شاهین حذف شد */
 html[data-ff] aside:has(nav) > div:first-child > div > a > span > span:first-child {
   font-size: 19px !important;
   font-weight: 900 !important;
@@ -1351,13 +1338,13 @@ html[data-ff] { --ff-spring: cubic-bezier(.34, 1.36, .5, 1); --ff-ease-out: cubi
 html[data-ff] .ffo { display: inline-block; direction: ltr; unicode-bidi: isolate; font-variant-numeric: tabular-nums; white-space: nowrap; }
 html[data-ff] .ffo-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 html[data-ff] .ffo-v { display: inline-flex; align-items: baseline; }
-html[data-ff] .ffo-d { position: relative; display: inline-block; clip-path: inset(0 -2px); }
+html[data-ff] .ffo-d { position: relative; display: inline-block; clip-path: inset(-.08em -2px); }
 html[data-ff] .ffo-g { visibility: hidden; }
 html[data-ff] .ffo-s {
   position: absolute; inset-inline: 0; top: 0; display: flex; flex-direction: column; align-items: center;
-  transform: translateY(calc(var(--n, 0) * -1lh)); transition: transform 1050ms var(--ff-ease-out) var(--dl, 0ms); will-change: transform;
+  transform: translateY(calc(var(--n, 0) * -1 * (1lh + .7em))); transition: transform 1050ms var(--ff-ease-out) var(--dl, 0ms); will-change: transform;
 }
-html[data-ff] .ffo-s > span { display: block; height: 1lh; }
+html[data-ff] .ffo-s > span { display: block; height: 1lh; margin-bottom: .7em; }   /* فاصله تا رقم‌های همسایه بیرون قاب بمانند */
 
 /* ۲) نور زیر نشانگر + لبه‌ی درخشان */
 html[data-ff] :is(.ffd-card, .ffh, .fft, .ffd-stat, .ffw-card) { --ff-mx: 50%; --ff-my: 0px; }
@@ -1463,12 +1450,9 @@ html[data-ff] .ffd-tab[role="tab"]:not([aria-selected="true"]) { color: var(--ff
 html[data-ff] .ffd-tab-ink { background: var(--ff-ink) !important; height: 2px; }
 html[data-ff] .ffd-tab-ink::after { content: ""; position: absolute; inset-inline: 30%; inset-block: 0; background: var(--ff-pri); border-radius: 2px; }
 
-/* ------------------------------------------------------------------ ۲) سربرگ: نشان تقویم */
-html[data-ff] span[title^="Calendar Pulse"] > span:last-child,
-html[data-ff] span[title^="تقویم"] > span:last-child {
-  display: inline-grid; place-items: center; min-width: 22px; height: 18px; padding: 0 6px; border-radius: 999px;
-  background: var(--ff-surface); border: 1px solid var(--ff-line); color: var(--ff-ink-2) !important; font-size: 10.5px; font-weight: 700;
-}
+/* ------------------------------------------------------------------ ۲) سربرگ: چیپ تقویم/هوا در یک خط */
+html[data-ff] span[title^="Calendar Pulse"], html[data-ff] span[title^="تقویم"] { white-space: nowrap; flex-wrap: nowrap !important; }
+html[data-ff] span[title^="Calendar Pulse"] *, html[data-ff] span[title^="تقویم"] * { white-space: nowrap; }
 
 /* ------------------------------------------------------------------ ۳) جزیره‌ی «مشکل داده» (fda-island): تیره در هر دو تم، جمع‌وجور */
 html[data-ff] .fda-island {
@@ -1586,3 +1570,24 @@ html[data-ff] form button[type="submit"] { border-radius: var(--v3-r) !important
 /* ------------------------------------------------------------------ ۱۲) داشبورد CEO: خانه‌ی بی‌مقایسه خالی و شبیه خرابی نباشد */
 html[data-ff] main td > div.h-7.rounded-md:empty { background: transparent !important; border: 1px dashed var(--ff-line) !important; }
 html[data-ff] main td > div.h-7.rounded-md:empty::after { content: "—"; color: var(--ff-ink-3); font-weight: 400; }
+
+/* ------------------------------------------------------------------ ۱۳) لوگوی تازه‌ی فالکون (v3.1) */
+html[data-ff] { --ff-logo: #E20074; --ff-logo-mark: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 738 830%22 fill=%22none%22%3E%3Cpath d=%22M297 588C329 607 351 637 371 687C375 697 379 705 379 705C379 705 383 697 386 687C401 640 422 610 453 590C458 587 462 585 462 585C464 585 481 600 494 612C532 647 559 694 564 736C546 752 525 766 504 779C504 779 481 792 481 792C453 806 424 818 393 827C377 831 361 831 345 827C324 821 303 813 283 804L249 787C254 777 243 796 249 787C228 776 207 762 188 747C189 720 198 691 215 662C231 634 257 607 284 588L290 584L297 588Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M282 564C285 564 287 564 287 565C286 565 280 570 273 576C257 587 231 613 221 626C200 655 185 685 178 715C176 720 175 729 174 737C171 734 168 732 166 730C163 705 169 674 184 644C206 598 241 569 282 564Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M468 564C469 564 475 565 481 567C522 577 558 614 577 666C583 684 587 701 587 716C584 719 581 722 577 725C574 709 568 691 560 675C542 639 522 614 475 572C470 567 467 564 468 564Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M188 412C194 408 196 408 199 408C202 409 204 409 204 409C204 410 203 412 201 415C194 427 191 438 191 452C191 469 198 486 210 499C224 512 235 517 255 518L269 518L262 523C244 534 221 554 205 573C184 600 166 635 158 666C157 671 155 683 153 692L151 709L148 699C142 682 141 672 141 647C141 625 143 612 147 598L148 595L145 598C135 609 121 634 118 647L117 652L115 648C115 646 114 636 114 625C114 608 115 602 117 590C123 557 137 522 152 504C155 501 157 499 157 498C157 497 139 504 130 508C126 511 118 515 114 518C109 521 106 523 106 522C106 522 107 518 108 514C122 473 153 433 188 412Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M626 507C627 507 638 525 643 536C647 545 651 560 651 564C651 565 651 565 649 563C636 554 615 541 615 543C615 543 618 549 622 556C632 576 638 599 640 626C641 635 641 645 641 650L640 658C640 658 640 659 640 659L634 648C627 634 615 618 613 618C613 618 613 620 613 624C615 633 615 659 613 669C612 679 610 687 607 696C605 699 603 701 600 703C598 682 592 658 586 640C577 616 561 588 546 570L539 562L545 561C562 559 580 552 594 542C604 534 616 522 621 513C623 510 625 507 626 507Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M370 449C379 448 387 449 397 453C406 458 423 475 434 492C448 513 465 550 462 552C461 553 458 554 455 556C440 564 418 584 407 600C399 612 388 631 383 644C380 649 378 653 378 653C378 653 375 648 371 641C352 602 328 574 302 558C297 555 292 552 291 552C290 552 297 532 305 516C315 496 325 481 338 468C350 456 358 451 370 449ZM352 495C351 492 347 491 344 491C336 493 329 509 333 516C336 520 346 517 351 509C353 506 354 497 352 495ZM409 491C405 491 401 496 401 500C401 505 406 512 411 515C416 518 421 519 422 516C424 512 423 503 421 499C418 495 412 491 409 491Z%22 fill=%22%23000%22 fill-rule=%22evenodd%22 clip-rule=%22evenodd%22/%3E%3Cpath d=%22M194 100C194 100 198 103 203 107C250 149 301 169 402 186C439 192 457 197 479 208C535 235 581 287 606 350C609 357 611 363 611 364C611 364 607 361 602 358C572 336 535 332 499 346C475 355 453 374 439 398C432 411 428 415 421 420C405 430 389 429 377 417L372 412L368 418C366 421 361 426 358 428C350 435 344 436 330 436C315 436 305 433 276 418C236 397 229 393 213 388C192 381 174 378 156 379C149 379 143 379 143 379C144 376 156 368 163 364C181 356 204 352 227 354C241 355 258 359 270 363C273 364 277 365 277 365C277 365 274 362 270 360C224 331 176 330 124 357C116 361 110 364 109 364C109 363 122 344 128 336C142 318 157 304 176 292C197 278 217 269 245 262C252 260 258 258 259 258C260 257 257 257 252 256C247 256 232 254 219 253C142 244 123 237 97 212L87 202V213C87 226 89 235 94 246C102 262 116 275 134 284L145 290L130 304C107 328 92 349 78 377C71 393 63 410 65 410C65 410 69 408 73 405C84 396 109 382 110 384C110 384 109 386 106 389C88 409 71 438 65 458C63 468 62 475 62 475C63 475 66 471 70 466C78 454 93 440 105 433C114 427 126 421 133 420L136 419L132 424C112 447 97 473 87 506C80 526 77 540 75 559C73 580 74 580 80 571C86 562 103 545 104 546C104 546 103 551 102 556C92 586 89 619 93 651C34 573 3e-6 478 0 380V180C7e-5 157 18 137 42 135C85 131 127 123 166 109C170 124 178 139 190 152C201 163 221 175 240 181C250 184 259 186 259 185C259 185 255 182 249 177C228 161 214 146 204 127C200 118 194 103 194 100ZM120 127C106 160 123 201 157 219C173 227 193 233 215 236C233 238 276 237 309 234C324 232 336 231 336 230C336 230 335 229 332 228C295 219 220 196 206 191C169 177 146 160 129 134L122 123L120 127Z%22 fill=%22%23000%22 fill-rule=%22evenodd%22 clip-rule=%22evenodd%22/%3E%3Cpath d=%22M340 11C356-4 382-4 398 11C480 81 583 126 696 135C720 137 738 157 738 180V380C738 470 709 556 660 630C660 630 660 630 660 630C659 611 659 604 657 596C656 591 655 587 655 586C656 586 666 599 669 604L672 608L673 605C673 603 674 597 674 592C674 566 666 533 653 507C650 502 648 497 648 497C648 497 651 496 654 496C659 496 661 496 665 493C675 486 675 484 676 454C676 424 676 420 670 414C665 408 659 406 650 406H643L641 394C634 352 619 315 596 280C568 238 531 205 488 185C460 171 443 166 389 157C348 151 326 146 305 139C282 132 269 127 255 119C239 111 225 101 213 91C259 70 302 43 340 11Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M496 401C506 393 520 389 528 390C531 391 531 392 527 397C525 400 521 402 516 404C506 408 497 414 490 423C487 426 484 429 484 429C482 431 479 430 478 429C476 424 486 408 496 401Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M500 362C514 357 524 355 538 356C554 356 561 358 574 364C591 373 604 386 614 405C621 420 624 430 624 448C624 465 621 477 616 490C603 518 575 540 547 546C538 547 521 547 512 545C496 542 482 534 468 521C449 502 438 479 438 452C438 431 443 416 454 399C465 383 483 368 500 362ZM536 371C522 371 518 372 509 375C483 384 465 403 456 430C453 442 452 461 456 473C465 502 486 522 513 529C525 532 541 531 553 527C580 518 600 496 607 468C610 455 609 435 605 423C597 400 581 383 559 374C552 372 548 371 536 371Z%22 fill=%22%23000%22 fill-rule=%22evenodd%22 clip-rule=%22evenodd%22/%3E%3Cpath d=%22M241 424L238 430C235 436 234 437 235 445C235 459 241 468 253 474C261 478 273 478 281 474C289 470 296 463 298 456C299 453 300 451 300 451C300 450 303 451 305 453C310 455 310 455 309 460C307 476 293 491 276 496C263 500 248 498 235 490C229 487 221 478 218 472C211 458 210 441 216 429C218 425 221 421 223 419L225 417L241 424Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M636 423C637 422 652 423 655 424C658 425 659 430 659 452C659 473 659 474 657 476C655 477 653 479 651 479C650 479 646 479 643 479C641 479 638 479 637 479C636 479 637 475 638 469C639 457 639 437 636 429C635 426 635 423 636 423Z%22 fill=%22%23000%22/%3E%3Cpath d=%22M255 428C259 428 263 432 264 436C265 440 262 445 258 447C256 448 254 448 254 448C252 448 248 445 247 442C244 436 249 428 255 428Z%22 fill=%22%23000%22/%3E%3C/svg%3E"); }
+html[data-ff][data-ff-theme="dark"] { --ff-logo: #EC489D; }
+/* سایدبار: نسخه‌ی روشن/تیره‌ی لوگو بر اساس تمِ پوسته (نه فقط تم فالکون) */
+html[data-ff][data-ff-theme="dark"] aside .falcon-logo-light { display: none !important; }
+html[data-ff][data-ff-theme="dark"] aside .falcon-logo-dark { display: block !important; }
+html[data-ff][data-ff-theme="light"] aside .falcon-logo-dark { display: none !important; }
+html[data-ff][data-ff-theme="light"] aside .falcon-logo-light { display: block !important; }
+html[data-ff] aside:has(nav) > div:first-child > div > a:has(.falcon-logo-light) { padding-block: 10px !important; justify-content: flex-start; }
+html[data-ff] aside:has(nav) > div:first-child > div > a:has(.falcon-logo-light)::before { content: none !important; display: none !important; }
+html[data-ff] aside .falcon-logo-light, html[data-ff] aside .falcon-logo-dark { transition: transform 420ms var(--ff-spring, ease); transform-origin: center; }
+html[data-ff] aside:has(nav) > div:first-child > div > a:hover :is(.falcon-logo-light, .falcon-logo-dark) { transform: scale(1.03); }
+/* نشانِ داشبوردهای فارسی: سرِ شاهینِ لوگوی تازه */
+html[data-ff] .ffd-kicker::before {
+  width: 15px !important; height: 17px !important; border-radius: 0 !important; transform: none !important; box-shadow: none !important;
+  background: var(--ff-logo) !important;
+  -webkit-mask: var(--ff-logo-mark) center / contain no-repeat; mask: var(--ff-logo-mark) center / contain no-repeat;
+}
+/* وقتی داشبورد فارسی باز است، جزیره‌ی «مشکل داده» پایین صفحه بنشیند تا روی سربرگ پنل نیفتد */
+html[data-ffd-open] .fda-island { top: auto !important; bottom: 20px !important; }
