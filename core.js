@@ -1265,7 +1265,7 @@ window.FF_DICT = {
   "conversion gap and estimated order opportunity.": "شکاف نرخ تبدیل و فرصت برآوردی سفارش.",
   "not counted": "شمرده نمی‌شود",
   "end-of-day outlook": "چشم‌انداز پایان روز",
-  "projected orders": "سفارش پیش‌بینی‌شده",
+  "projected orders": "پیش‌بینی",
   "mapped cities by province.": "شهرهای روی نقشه به تفکیک استان.",
   "conversion is net orders per session.": "نرخ تبدیل = سفارش خالص به ازای هر سشن.",
   "sharp drop": "افت شدید",
@@ -1559,7 +1559,7 @@ window.FF_DICT = {
   "conversion · net orders / valid sessions": "نرخ تبدیل · سفارش خالص / سشن معتبر",
   "supertype heatmap": "هیت‌مپ Supertype",
   "signal lab": "آزمایشگاه سیگنال",
-  "estimated conversion shortfall": "کمبود برآوردی نرخ تبدیل",
+  "estimated conversion shortfall": "سفارشِ کم‌شده‌ی برآوردی از افت نرخ تبدیل",
   "performance decline · investigate": "افت عملکرد · بررسی کنید",
   "incident on this day": "رخداد در این روز",
   "orders vs. usual": "سفارش نسبت به معمول",
@@ -1654,6 +1654,93 @@ window.FF_DICT = {
   "computed": "محاسبه‌شده",
   "; data loaded through": "؛ داده تا",
   "falcon, intelligent monitoring system": "فالکون، سامانه‌ی پایش هوشمند",
+  // v3.2 — پنجره‌های اثر کسب‌وکاری و چشم‌انداز
+  "abnormal decline": "افت غیرعادی",
+  "abnormal decline detected": "افت غیرعادی دیده شد",
+  "the gaps below compare the day with a historical benchmark at the day's own traffic": "شکاف‌های زیر، امروز را با یک معیار تاریخی در همان ترافیکِ خودِ روز مقایسه می‌کنند",
+  "they are order-equivalents, not confirmed missed orders": "این اعداد «معادل سفارش» هستند، نه سفارش‌های ازدست‌رفته‌ی قطعی",
+  "whether a gap is unusual is judged separately, against the same comparison replayed on earlier days": "غیرعادی بودنِ یک شکاف جداگانه سنجیده می‌شود: با تکرار همین مقایسه روی روزهای قبل",
+  "business day": "روز کاری",
+  "conversion (net orders / valid sessions)": "نرخ تبدیل (سفارش خالص ÷ سشن معتبر)",
+  "net orders / valid sessions": "سفارش خالص ÷ سشن معتبر",
+  "volume against comparable days": "حجم سفارش در برابر روزهای مشابه",
+  "recency-weighted mean of the comparable days' net orders (today's traffic not used)": "میانگین سفارش خالص روزهای مشابه، با وزن بیشتر برای روزهای نزدیک‌تر (ترافیک امروز در آن نیست)",
+  "raw conversion benchmark": "معیار خام نرخ تبدیل",
+  "usual conversion": "نرخ تبدیل معمول",
+  "conversion difference": "اختلاف نرخ تبدیل",
+  "net orders at usual conversion": "سفارش خالص با نرخ تبدیل معمول",
+  "raw gap (actual − benchmark)": "شکاف خام (واقعی − معیار)",
+  "valid sessions × usual conversion": "سشن‌های معتبر × نرخ تبدیل معمول",
+  "does not separate a change in who visited from a change in how they converted": "تغییرِ ترکیبِ بازدیدکنندگان را از تغییرِ رفتارِ تبدیلِ آن‌ها جدا نمی‌کند",
+  "platform-mix-adjusted benchmark": "معیار تعدیل‌شده با ترکیب پلتفرم‌ها",
+  "full day": "کل روز",
+  "coverage (sessions / orders)": "پوشش (سشن / سفارش)",
+  "benchmark conversion at today's mix": "نرخ تبدیل معیار با ترکیب امروز",
+  "net orders at usual platform conversion": "سفارش خالص با نرخ تبدیل معمولِ هر پلتفرم",
+  "adjusted gap (actual − benchmark)": "شکاف تعدیل‌شده (واقعی − معیار)",
+  "decomposition by platform": "تجزیه به تفکیک پلتفرم",
+  "total conversion change": "تغییر کل نرخ تبدیل",
+  "mix / performance, current weights": "ترکیب / عملکرد، با وزن‌های فعلی",
+  "mix / performance, symmetric (kitagawa)": "ترکیب / عملکرد، متقارن (کیتاگاوا)",
+  "platform shares, conversion and order gap against each platform's usual conversion": "سهم پلتفرم‌ها، نرخ تبدیل و شکاف سفارش در برابر نرخ تبدیل معمولِ هر پلتفرم",
+  "per-platform columns use current weights; segment shares add up to one, so one platform's mix effect is only meaningful next to the others": "ستون‌های هر پلتفرم با وزن‌های فعلی حساب شده‌اند؛ مجموع سهم بخش‌ها یک است، پس اثر ترکیبِ یک پلتفرم فقط در کنار بقیه معنا دارد",
+  "positive and negative contributions are kept signed and can offset": "سهم‌های مثبت و منفی با علامتِ خود نگه داشته می‌شوند و می‌توانند همدیگر را خنثی کنند",
+  "adjusted for the platform mix only. fn_all_30m has no verified campaign-membership field, so campaign and other traffic inside one platform are not separated: a campaign that brings lower-intent visitors on the same platforms shows up as a performance effect here": "فقط ترکیب پلتفرم‌ها تعدیل شده است. ⁦fn_all_30m⁩ فیلد تأییدشده‌ای برای عضویت در کمپین ندارد، پس ترافیک کمپین و غیرکمپین داخل یک پلتفرم از هم جدا نمی‌شود: کمپینی که بازدیدکننده‌ی کم‌انگیزه‌تر روی همان پلتفرم‌ها بیاورد، این‌جا به‌صورت اثر عملکرد دیده می‌شود",
+  "adjusted for the platform mix only": "فقط ترکیب پلتفرم‌ها تعدیل شده است",
+  "statistical evidence": "شواهد آماری",
+  "signal": "سیگنال",
+  "robust score (threshold)": "امتیاز مقاوم (آستانه)",
+  "share of replayed days this low or lower": "سهم روزهای بازآزمایی‌شده با همین مقدار یا کمتر",
+  "replayed past days": "روزهای گذشته‌ی بازآزمایی‌شده",
+  "prediction range": "بازه‌ی پیش‌بینی",
+  "model": "مدل",
+  "the range is a prediction range for the day's orders at its own sessions, not a confidence interval of an effect": "این بازه، بازه‌ی پیش‌بینیِ سفارش‌های روز با سشن‌های خودِ همان روز است، نه فاصله‌ی اطمینانِ یک اثر",
+  "thresholds are provisional until the business approves them": "آستانه‌ها تا تأیید کسب‌وکار موقت‌اند",
+  "campaign context": "زمینه‌ی کمپین",
+  "no campaign is logged or detected (this does not prove there was none)": "هیچ کمپینی ثبت یا شناسایی نشده است (این ثابت نمی‌کند که کمپینی نبوده)",
+  "incidents overlapping the day": "رخدادهای هم‌زمان با این روز",
+  "(degraded)": "(اختلال)",
+  "degraded": "اختلال",
+  "(major)": "(عمده)",
+  "(minor)": "(جزئی)",
+  "minor": "جزئی",
+  "(critical)": "(بحرانی)",
+  "data quality and assessment": "کیفیت داده و ارزیابی",
+  "excluded comparable days": "روزهای مشابهِ کنارگذاشته‌شده",
+  "assessment": "ارزیابی",
+  "estimated": "برآوردی",
+  "descriptive only": "فقط توصیفی",
+  "investigation priority": "اولویت بررسی",
+  "review": "بررسی",
+  "the gap is inside the range of comparable past days": "شکاف داخل بازه‌ی روزهای مشابهِ گذشته است",
+  "the gap is outside the range of comparable past days": "شکاف خارج از بازه‌ی روزهای مشابهِ گذشته است",
+  "fewer comparable days than the policy's minimum for a well-supported baseline": "تعداد روزهای مشابه کمتر از حداقلِ لازم برای یک خط پایه‌ی قابل‌اتکاست",
+  "a critical incident overlaps the day": "یک رخداد بحرانی با این روز هم‌زمان است",
+  "flagged city stories": "شهرهای علامت‌خورده",
+  "each city is compared with its own usual rate (needs attention)": "هر شهر با نرخ معمولِ خودش مقایسه می‌شود (نیازمند توجه)",
+  "these are separate signals; their sum need not equal any company figure above": "این‌ها سیگنال‌های جداگانه‌اند؛ لزومی ندارد جمعشان با عددهای کلِ شرکت در بالا برابر باشد",
+  "day boundaries in asia/tehran": "مرز روزها به وقت تهران",
+  "raw gap = valid sessions × usual conversion − net orders": "شکاف خام = سشن‌های معتبر × نرخ تبدیل معمول − سفارش خالص",
+  "volume difference = net orders − usual daily net orders": "اختلاف حجم = سفارش خالص − سفارش خالص روزانه‌ی معمول",
+  "the two use different counterfactuals and are never added together": "این دو بر دو سناریوی خلافِ واقعِ متفاوت تکیه دارند و هرگز با هم جمع نمی‌شوند",
+  "both add up to the total change; they split the interaction differently": "هر دو روش جمعاً برابر تغییر کل‌اند؛ فقط اثر متقابل را متفاوت تقسیم می‌کنند",
+  "conversion is net orders per valid session; a session can hold more than one order, so it is a ratio, not a probability": "نرخ تبدیل یعنی سفارش خالص به ازای هر سشن معتبر؛ یک سشن می‌تواند بیش از یک سفارش داشته باشد، پس این یک نسبت است، نه احتمال",
+  "no complete day to compare yet": "هنوز روز کاملی برای مقایسه نیست",
+  "the impact assessment is not available for this day": "ارزیابی اثر برای این روز در دسترس نیست",
+  "how it works: the comparable complete days (the same weekday over the last four weeks, recent days weigh more) show what share of a day's net orders is usually in by this half hour": "روش کار: روزهای کاملِ مشابه (همان روزِ هفته در چهار هفته‌ی گذشته، با وزن بیشتر برای روزهای نزدیک‌تر) نشان می‌دهند معمولاً چه سهمی از سفارش خالص روز تا این نیم‌ساعت ثبت شده است",
+  "projected = net orders so far ÷ that share": "پیش‌بینی = سفارش خالص تا این لحظه ÷ همان سهم",
+  "expected is the weighted average of the same comparable days": "«مورد انتظار» میانگین وزنیِ همان روزهای مشابه است",
+  "it is a statistical projection, not a target": "این یک برآورد آماری است، نه هدف",
+  "no comparable earlier weekday at this time": "در این ساعت روزِ مشابهی از هفته‌های قبل وجود ندارد",
+  "no projection yet": "هنوز پیش‌بینی‌ای نیست",
+  "no end-of-day projection for this half hour": "برای این نیم‌ساعت پیش‌بینی پایان روز نداریم",
+  "no end-of-day projection yet": "هنوز پیش‌بینی پایان روز نداریم",
+  "the day is over: this is what happened": "روز تمام شده است: این همان چیزی است که اتفاق افتاد",
+  "point forecast; no interval for this half hour": "پیش‌بینی نقطه‌ای؛ برای این نیم‌ساعت بازه‌ای نداریم",
+  "projected minus expected full-day net orders": "پیش‌بینی منهای سفارش خالص مورد انتظار کل روز",
+  "not enough replayed days": "روزهای بازآزمایی‌شده کافی نیست",
+  "not available yet": "هنوز در دسترس نیست",
+  "replayed days": "روزهای بازآزمایی‌شده",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -1975,9 +2062,9 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     // v3.1: پیش‌بینی پایان روز، Supertype Heatmap، Signal Lab، تعریف مرحله‌ها
     r(/^Projected net orders by (\d{1,2}:\d{2})$/i, (m, t) => `سفارش خالص پیش‌بینی‌شده تا ${t}`);
     r(/^Interval \((\d+) ?%\)$/i, (m, n) => `بازه (${n}%)`);
-    r(/^(.+?) \(weighted mean of (\d+) earlier (Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*\)$/i, (m, a, n, d2) => `${a} (میانگین وزنی ${n} ${day(d2)}ِ گذشته)`);
+    r(/^(.+?) \(weighted mean of (\d+) earlier (Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*\)$/i, (m, a, n, d2) => `${a} (میانگین وزنی ${n} ${day(d2)}‌ی گذشته)`);
     r(/^(\d+) average error (.+)$/i, (m, n, x) => `${n} روز، خطای میانگین ${x}`);
-    r(/^Limited baseline, (\d+) days?$/i, (m, n) => `خط پایه‌ی محدود، ${n} روز`);
+    r(/^Limited baseline\s*[,،·]\s*(\d+) days?$/i, (m, n) => `خط پایه‌ی محدود، ${n} روز`);
     r(/^Buyer rate vs control, (\d+) days$/i, (m, n) => `نرخ خریدار در برابر کنترل، ${n} روز`);
     r(/^(\d+) tiles$/i, (m, n) => `${n} کاشی`);
     r(/^Gross ([\d.,]+[KMB]?), (fn_\w+)$/i, (m, a, b) => `ناخالص ${a}، ${b}`);
@@ -2010,6 +2097,42 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Computed (.+?); data loaded through (.+?)$/i, (m, a, b) => `محاسبه در ${a}؛ داده تا ${b}`);
     r(/^Regime change \((.+?) SD of residual\)$/i, (m, a) => `تغییر رژیم (${a} انحراف معیارِ باقیمانده)`);
     r(/^(\S+) \(campaign \(Change Log\)\)$/i, (m, d2) => `${d2} (کمپین، از تاریخچه‌ی تغییرات)`);
+    /* v3.2 — پنجره‌های «اثر کسب‌وکاری» و «چشم‌انداز پایان روز» */
+    const QUAL = (x) => ({ limited: "محدود", adequate: "کافی", good: "خوب", strong: "قوی", insufficient: "ناکافی", poor: "ضعیف", none: "هیچ" }[x.toLowerCase()] || x);
+    r(/^(\d{4}-\d{2}-\d{2}) \(Asia\/Tehran\) · (complete|partial|in progress|live)$/i, (m, a, b) => `${a} (به وقت تهران) · ${({ complete: "کامل", partial: "ناقص", "in progress": "در جریان", live: "زنده" })[b.toLowerCase()]}`);
+    r(/^Usual daily Net orders \((\d+) comparable days?\)$/i, (m, n) => `سفارش خالص روزانه‌ی معمول (${n} روز مشابه)`);
+    r(/^Same weekday last week \((\d{4}-\d{2}-\d{2})\), a single day$/i, (m, a) => `همان روزِ هفته‌ی قبل (${a})، فقط یک روز`);
+    r(/^([−+-]?[\d.]+ ?pt) \(([−+-]?[\d.]+%) relative\)$/i, (m, a, b) => `${a} (${b} نسبی)`);
+    r(/^Partial: supported platforms only \((\d+) without a benchmark\)$/i, (m, n) => `ناقص: فقط پلتفرم‌های پشتیبانی‌شده (${n} پلتفرم بدون معیار)`);
+    r(/^(Share|CR) usual → (?:day|today)$/i, (m, a) => `${a.toLowerCase() === "share" ? "سهم" : "CR"}: معمول ← امروز`);
+    r(/^Mix pt$/i, () => "اثر ترکیب (pt)");
+    r(/^Perf\.? pt$/i, () => "اثر عملکرد (pt)");
+    r(/^(.+?) \((adjusted|raw) basis\)$/i, (m, a, b) => `${tr(a)} (مبنای ${b.toLowerCase() === "raw" ? "خام" : "تعدیل‌شده"})`);
+    r(/^Backtested (\d+)% prediction range \(orders\)$/i, (m, n) => `بازه‌ی پیش‌بینی ${n}٪ (سفارش، بک‌تست‌شده)`);
+    r(/^Each earlier day of the last (\d+) is re-scored with only the days before it; the score is \(gap [−-] median\) ÷ \(([\d.]+) × MAD\) of those out-of-sample gaps$/i,
+      (m, n, k) => `هر یک از ${n} روزِ گذشته فقط با روزهای پیش از خودش دوباره امتیاز می‌گیرد؛ امتیاز = (شکاف − میانه) ÷ (${k} × MAD) روی همان شکاف‌های خارج از نمونه`);
+    r(/^Orders [−-](\d+)%, sessions [−-](\d+)% \(all platforms\) \((\w+)\)$/i, (m, a, b, c) => `سفارش −${a}٪، سشن −${b}٪ (همه‌ی پلتفرم‌ها) (${tr("(" + c + ")").replace(/^\(|\)$/g, "")})`);
+    r(/^Payment: only (\d+)% of submitted orders placed \(all platforms\)(?: \((\w+)\))?$/i, (m, a, c) => `پرداخت: فقط ${a}٪ از سفارش‌های ارسال‌شده نهایی شد (همه‌ی پلتفرم‌ها)` + (c ? ` (${tr("(" + c + ")").replace(/^\(|\)$/g, "")})` : ""));
+    r(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2})?Z? → (\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2})?Z?$/, (m, d1, t1, d2, t2) => d1 === d2 ? `${d1} · ${t1} تا ${t2}` : `${d1} ${t1} تا ${d2} ${t2}`);
+    r(/^(Limited|Adequate|Good|Strong|Insufficient|Poor), (\d+) days?: (.+)$/i, (m, q, n, ds) => `${QUAL(q)}، ${n} روز: ${ds.split(/,\s*/).join("، ")}`);
+    r(/^(Limited|Adequate|Good|Strong|Insufficient|Poor), (\d+) days?$/i, (m, q, n) => `${QUAL(q)}، ${n} روز`);
+    r(/^pooled net orders \/ valid sessions over the comparable days, recency-weighted \(half-life (\d+) days?\); comparable days = the same weekday in the last (\d+) days$/i,
+      (m, a, b) => `نسبتِ مجموع سفارش خالص به مجموع سشن‌های معتبرِ روزهای مشابه، با وزن بیشتر برای روزهای نزدیک‌تر (نیمه‌عمر ${a} روز)؛ روزهای مشابه = همان روزِ هفته در ${b} روز گذشته`);
+    r(/^Source: (\S+) complete days \(all (\d+) half-hours\)$/i, (m, a, n) => `منبع: روزهای کامل ${LRI}${a}${PDI} (هر ${n} نیم‌ساعت)`);
+    r(/^Adjusted benchmark = Σ today's platform sessions × that platform's usual conversion \(pooled with the same day weights\)$/i,
+      () => "معیار تعدیل‌شده = Σ سشن‌های امروزِ هر پلتفرم × نرخ تبدیل معمولِ همان پلتفرم (با همان وزن‌دهی روزها)");
+    r(/^Σ \(today's platform sessions × that platform's usual conversion\)$/i, () => "Σ (سشن‌های امروزِ هر پلتفرم × نرخ تبدیل معمولِ همان پلتفرم)");
+    r(/^Platforms below (\S+) baseline or (\S+) current sessions are pooled as Other$/i, (m, a, b) => `پلتفرم‌هایی که کمتر از ${a} سشن در خط پایه یا ${b} سشن امروز دارند، در «سایر» ادغام می‌شوند`);
+    r(/^Current-weight effects: mix = (.+?), performance = (.+?); the adjusted gap equals −sessions × performance$/i,
+      (m, a, b) => `اثرها با وزن فعلی: ترکیب = ${LRI}${a}${PDI}، عملکرد = ${LRI}${b}${PDI}؛ شکاف تعدیل‌شده = −سشن‌ها × عملکرد`);
+    r(/^Symmetric Kitagawa: mix = (.+?), performance = (.+?)$/i, (m, a, b) => `روش متقارن کیتاگاوا: ترکیب = ${LRI}${a}${PDI}، عملکرد = ${LRI}${b}${PDI}`);
+    r(/^Priority: High needs an abnormal decline on the adjusted basis with a score ≤ ?([−-]?[\d.]+) and at least (\S+) orders; Review needs an abnormal decline of at least (\S+) orders, or a critical incident on the day$/i,
+      (m, a, b, c) => `اولویت: «زیاد» یعنی افت غیرعادی روی مبنای تعدیل‌شده با امتیاز ≤ ${a} و دست‌کم ${b} سفارش؛ «بررسی» یعنی افت غیرعادیِ دست‌کم ${c} سفارش، یا یک رخداد بحرانی در همان روز`);
+    r(/^Generated (\d{4}-\d{2}-\d{2}) (\d{1,2}:\d{2}) UTC$/i, (m, a, b) => `تولیدشده در ${a} ساعت ${b} (UTC)`);
+    r(/^The interval comes from running the same forecast at the same time on each of the last (\d+) complete days and taking the (\d+)th and (\d+)th percentiles of its error$/i,
+      (m, n, a, b) => `بازه از اجرای همین پیش‌بینی در همین ساعت روی هر یک از ${n} روز کامل گذشته و گرفتن صدک‌های ${a} و ${b} خطای آن به دست می‌آید`);
+    r(/^(\d+), average error ([\d.]+%)$/i, (m, n, e) => `${n} روز، میانگین خطا ${e}`);
+    r(/^Day progress: (.+)$/i, (m, a) => `پیشرفت روز: ${tr(a)}`);
     r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
     r(/^valid ([\d.,]+[KMB]?)$/i, (m, a) => `معتبر ${a}`);
     r(/^gross ([\d.,]+[KMB]?)$/i, (m, a) => `ناخالص ${a}`);
@@ -2300,7 +2423,9 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     }
 
     function faNum(s) {
+      s = s.replace(/\b(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2}(?:\.\d+)?)?Z?/g, (m, a, b) => LRI + (a + " " + b).replace(/\d/g, (x) => FA[x]) + PDI);
       s = s.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, (m) => LRI + m.replace(/\d/g, (x) => FA[x]) + PDI);
+      s = s.replace(/(^|[^\d:\w])(\d{1,2}):(\d{2})(?![\d:])/g, (m, pre, a, b) => pre + LRI + (a + ":" + b).replace(/\d/g, (x) => FA[x]) + PDI);   // ساعت: ۱۱:۳۰
       return s.replace(/([+\-−▲▼]\s?)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(\s?(?:%|pp|pt|[KMBk]|x)(?![A-Za-z]))?/g, (m, sign, int, frac, u, off, str) => {
         const prev = str[off - 1] || "";
         if (/[A-Za-z_\/#@:-]/.test(prev) && !(prev === "-" && sign)) return m;   // meal41، v1، w/c، 2026-11-01
@@ -2311,7 +2436,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         if (frac) out += "٫" + frac.slice(1).replace(/\d/g, (x) => FA[x]);
         if (u) out += u.trim() === "%" ? "٪" : u;
         return sign || (u && u.trim() !== "%") ? LRI + out + PDI : out;
-      });
+      }).replace(/([۰-۹٪][\u2069]?) → (?=[\u2066]?[+−-]?[۰-۹])/g, "$1 ← ");   // «۷۸٫۱٪ → ۷۷٫۹٪» در متن راست‌به‌چپ
+      
     }
     /* «·» کنار رقم فارسی با «۰» اشتباه گرفته می‌شود؛ کنار عدد به «،» تبدیل می‌شود (بقیه‌ی «·»ها مثل «کارت فروشنده · جست‌وجو» می‌مانند) */
     function sepFix(s) {
@@ -2432,6 +2558,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       else if (rec) { recs.delete(node); touched.delete(node); }
       if (/[A-Za-z]{3}/.test(out) && !p.closest("svg,title") && p.offsetParent !== null) noteMissing(out);
       if (/^\s*day in progress\s*$/i.test(cur) || (rec && /^\s*day in progress\s*$/i.test(rec.src))) markLive(p);
+      if (p.tagName === "H2") { const k = /^\s*Business Impact\s*$/i.test(cur) ? "impact" : /^\s*End-of-Day Outlook\s*$/i.test(cur) ? "outlook" : null; if (k) { const dl = p.closest("[role=dialog]"); if (dl) dl.setAttribute("data-ff-pop", k); else { const c = p.closest("div.group, .rounded-lg, .rounded-xl, .rounded-2xl"); if (c) c.setAttribute("data-ff-card", k); } } }
     }
     function processAttrs(el) {
       if (!S.translate && !S.digits) return;
