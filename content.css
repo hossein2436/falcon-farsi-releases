@@ -1658,3 +1658,4 @@ html[data-ff] [data-ff-pop] details > :not(summary) { padding-inline: 16px; }
 html[data-ff] [data-ff-pop] details > p { margin: 0 0 10px !important; font-size: 12.5px !important; color: var(--ff-ink-2) !important; }
 html[data-ff] [data-ff-pop] details > p:last-child { padding-bottom: 14px; }
 @media (prefers-reduced-motion: reduce) { html[data-ff] [data-ff-pop] summary::before, html[data-ff] [data-ff-pop] dl > div { transition: none; } }
+html[data-ff]:has([data-ff-pop]) .fda-island { top: auto !important; bottom: 20px !important; }
