@@ -1648,9 +1648,9 @@ html[data-ff] [data-ff-pop] td:not(:first-child), html[data-ff] [data-ff-pop] th
 html[data-ff] [data-ff-pop] details { border: 1px solid var(--ff-line) !important; border-radius: var(--v3-r) !important; background: var(--ff-surface-2) !important; margin-top: 24px !important; }
 html[data-ff] [data-ff-pop] summary { cursor: pointer; padding: 12px 16px !important; font-size: 13px !important; font-weight: 700 !important; color: var(--ff-ink) !important; list-style: none; display: flex; align-items: center; gap: 8px; }
 html[data-ff] [data-ff-pop] summary::-webkit-details-marker { display: none; }
-html[data-ff] [data-ff-pop] summary::before { content: ""; width: 7px; height: 7px; border-inline-end: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .2s ease; margin-top: -3px; }
-html[data-ff-rtl] [data-ff-pop] summary::before { transform: rotate(135deg); }
-html[data-ff] [data-ff-pop] details[open] summary::before { transform: rotate(45deg) !important; margin-top: -4px; }
+html[data-ff] [data-ff-pop] summary::before { content: ""; flex: none; width: 7px; height: 7px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-135deg); transition: transform .2s ease; }
+html[data-ff-rtl] [data-ff-pop] summary::before { transform: rotate(45deg); }
+html[data-ff] [data-ff-pop] details[open] > summary::before { transform: rotate(-45deg) translate(2px, -2px); }
 html[data-ff] [data-ff-pop] details > :not(summary) { padding-inline: 16px; }
 html[data-ff] [data-ff-pop] details > p { margin: 0 0 10px !important; font-size: 12.5px !important; color: var(--ff-ink-2) !important; }
 html[data-ff] [data-ff-pop] details > p:last-child { padding-bottom: 14px; }
