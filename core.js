@@ -2425,6 +2425,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     function faNum(s) {
       s = s.replace(/\b(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2}(?:\.\d+)?)?Z?/g, (m, a, b) => LRI + (a + " " + b).replace(/\d/g, (x) => FA[x]) + PDI);
       s = s.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, (m) => LRI + m.replace(/\d/g, (x) => FA[x]) + PDI);
+      s = s.replace(/([۰-۹]{1,2}):(\d{2})(?![\d:])/g, (m, a, b) => a + ":" + b.replace(/\d/g, (x) => FA[x]));   // «۲۴:00» نیمه‌فارسی
       s = s.replace(/(^|[^\d:\w])(\d{1,2}):(\d{2})(?![\d:])/g, (m, pre, a, b) => pre + LRI + (a + ":" + b).replace(/\d/g, (x) => FA[x]) + PDI);   // ساعت: ۱۱:۳۰
       return s.replace(/([+\-−▲▼]\s?)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(\s?(?:%|pp|pt|[KMBk]|x)(?![A-Za-z]))?/g, (m, sign, int, frac, u, off, str) => {
         const prev = str[off - 1] || "";
