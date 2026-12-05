@@ -1999,7 +1999,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^(\d+) weeks before$/i, (m, n) => `${n} هفته قبل`);
     r(/^expected ([−+-]?[\d.,]+ ?[KMB%]?)$/i, (m, a) => `انتظار ${a}`);
     r(/^h = (\d+); (\d+) signal\(s\)$/i, (m, h2, n) => `h = ${h2}؛ ${n} سیگنال`);
-    r(/^mix (.+?), rate (.+)$/i, (m, a, b) => `ترکیب ${a}، نرخ ${b}`);
+    r(/^mix (.+?)[,،] rate (.+)$/i, (m, a, b) => `ترکیب ${a}، نرخ ${b}`);
     r(/^The latest day \((.+?)\) scored z = (.+?) \((.+?) vs expected (.+?)\)$/i, (m, d2, z, a, b) => `آخرین روز (${d2}) امتیاز z = ${z} گرفت (${a} در برابر انتظارِ ${b})`);
     r(/^(\d+) signal\(s\) in the window; the latest (down|up) at (.+)$/i, (m, n, k, d2) => `${n} سیگنال در این بازه؛ آخرینش ${k.toLowerCase() === "down" ? "رو به پایین" : "رو به بالا"} در ${d2}`);
     r(/^Current state: upper (.+?), lower (.+?) \(h = (.+?)\)$/i, (m, a, b, c) => `وضعیت فعلی: بالا ${a}، پایین ${b} (h = ${c})`);
@@ -2007,6 +2007,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Of the (.+?) change, (.+?) is allocated to the platform mix and (.+?) to rates within each platform \(residual (.+?)\)$/i,
       (m, a, b, c, d2) => `از تغییرِ ${a}، سهم ${b} به ترکیب پلتفرم‌ها و ${c} به نرخ‌های درون هر پلتفرم می‌رسد (باقیمانده ${d2})`);
     r(/^(.+?) → (.+?) accounts for (.+?) under the funnel Shapley decomposition$/i, (m, a, b, c) => `${T(a)} → ${T(b)} سهمِ ${c} را در تجزیه‌ی Shapley قیف دارد`);
+    r(/^Computed (.+?); data loaded through (.+?)$/i, (m, a, b) => `محاسبه در ${a}؛ داده تا ${b}`);
     r(/^Regime change \((.+?) SD of residual\)$/i, (m, a) => `تغییر رژیم (${a} انحراف معیارِ باقیمانده)`);
     r(/^(\S+) \(campaign \(Change Log\)\)$/i, (m, d2) => `${d2} (کمپین، از تاریخچه‌ی تغییرات)`);
     r(/^Sessions or orders are at least (.+?) below yesterday at the same half-hour$/i, (m, a) => `سشن‌ها یا سفارش‌ها دست‌کم ${a} پایین‌تر از همین نیم‌ساعتِ دیروزند`);
@@ -2333,7 +2334,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       if (S.translate && /[A-Za-z]/.test(core)) {
         if (S.rtl && core === "«") core = "»"; else if (S.rtl && core === "»") core = "«";
         // فالکون حالا گاهی خودش رقم فارسی می‌گذارد (تاریخ شمسی)؛ برای تطبیق قانون‌ها موقتاً لاتین می‌شود
-        const lat = /[۰-۹]/.test(core) ? core.replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%") : core;
+        const lat = /[۰-۹،]/.test(core) ? core.replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%").replace(/،(?=\s)/g, ",") : core;
         const t1 = T(lat);
         core = t1 === lat ? core : t1;
         core = punct(core);
