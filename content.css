@@ -1619,8 +1619,8 @@ html[data-ff] [data-ff-pop] > div:first-child h2::before { content: ""; width: 4
 html[data-ff] [data-ff-pop] > div:first-child button { border-radius: 999px !important; padding: 5px 14px !important; font-size: 12.5px !important; border: 1px solid var(--ff-line-2) !important; background: var(--ff-surface-2) !important; color: var(--ff-ink-2) !important; transition: background-color .15s ease, color .15s ease; }
 html[data-ff] [data-ff-pop] > div:first-child button:hover { background: var(--ff-ink) !important; color: var(--ff-surface) !important; }
 /* پاراگراف آغازین: کادر توضیح */
-html[data-ff] [data-ff-pop] > div:first-child + p { background: var(--ff-surface-2); border-inline-start: 3px solid var(--ff-saffron); border-radius: 0 var(--v3-r) var(--v3-r) 0; padding: 12px 16px !important; font-size: 13px !important; line-height: 1.95 !important; color: var(--ff-ink-2) !important; text-align: start !important; margin-bottom: 8px !important; }
-html[data-ff-rtl] [data-ff-pop] > div:first-child + p { border-radius: var(--v3-r) 0 0 var(--v3-r); }
+html[data-ff] [data-ff-pop] > div:first-child + p, html[data-ff] [data-ff-pop] > div:first-child + div > p:first-child { background: var(--ff-surface-2); border-inline-start: 3px solid var(--ff-saffron); border-radius: 0 var(--v3-r) var(--v3-r) 0; padding: 12px 16px !important; font-size: 13px !important; line-height: 1.95 !important; color: var(--ff-ink-2) !important; text-align: start !important; margin-bottom: 8px !important; }
+html[data-ff-rtl] [data-ff-pop] > div:first-child + p, html[data-ff-rtl] [data-ff-pop] > div:first-child + div > p:first-child { border-radius: var(--v3-r) 0 0 var(--v3-r); }
 /* سرفصل بخش‌ها */
 html[data-ff] [data-ff-pop] h3 { font-size: 13px !important; font-weight: 800 !important; color: var(--ff-ink) !important; letter-spacing: 0 !important; text-transform: none !important; margin: 26px 0 10px !important; display: flex; align-items: center; gap: 8px; text-align: start !important; justify-content: flex-start !important; }
 html[data-ff] [data-ff-pop] h3::after { content: ""; flex: 1; height: 1px; background: var(--ff-line); }

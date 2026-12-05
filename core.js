@@ -2114,8 +2114,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Orders [−-](\d+)%, sessions [−-](\d+)% \(all platforms\) \((\w+)\)$/i, (m, a, b, c) => `سفارش −${a}٪، سشن −${b}٪ (همه‌ی پلتفرم‌ها) (${tr("(" + c + ")").replace(/^\(|\)$/g, "")})`);
     r(/^Payment: only (\d+)% of submitted orders placed \(all platforms\)(?: \((\w+)\))?$/i, (m, a, c) => `پرداخت: فقط ${a}٪ از سفارش‌های ارسال‌شده نهایی شد (همه‌ی پلتفرم‌ها)` + (c ? ` (${tr("(" + c + ")").replace(/^\(|\)$/g, "")})` : ""));
     r(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2})?Z? → (\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2})?Z?$/, (m, d1, t1, d2, t2) => d1 === d2 ? `${d1} · ${t1} تا ${t2}` : `${d1} ${t1} تا ${d2} ${t2}`);
-    r(/^(Limited|Adequate|Good|Strong|Insufficient|Poor), (\d+) days?: (.+)$/i, (m, q, n, ds) => `${QUAL(q)}، ${n} روز: ${ds.split(/,\s*/).join("، ")}`);
-    r(/^(Limited|Adequate|Good|Strong|Insufficient|Poor), (\d+) days?$/i, (m, q, n) => `${QUAL(q)}، ${n} روز`);
+    r(/^(Limited|Adequate|Good|Strong|Insufficient|Poor)\s*[,·]\s*(\d+) days?: (.+)$/i, (m, q, n, ds) => `${QUAL(q)}، ${n} روز: ${ds.split(/,\s*/).join("، ")}`);
+    r(/^(Limited|Adequate|Good|Strong|Insufficient|Poor)\s*[,·]\s*(\d+) days?$/i, (m, q, n) => `${QUAL(q)}، ${n} روز`);
     r(/^pooled net orders \/ valid sessions over the comparable days, recency-weighted \(half-life (\d+) days?\); comparable days = the same weekday in the last (\d+) days$/i,
       (m, a, b) => `نسبتِ مجموع سفارش خالص به مجموع سشن‌های معتبرِ روزهای مشابه، با وزن بیشتر برای روزهای نزدیک‌تر (نیمه‌عمر ${a} روز)؛ روزهای مشابه = همان روزِ هفته در ${b} روز گذشته`);
     r(/^Source: (\S+) complete days \(all (\d+) half-hours\)$/i, (m, a, n) => `منبع: روزهای کامل ${LRI}${a}${PDI} (هر ${n} نیم‌ساعت)`);
