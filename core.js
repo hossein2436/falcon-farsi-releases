@@ -2662,16 +2662,21 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     /* v3.3 — صفحه‌های تازه: هوش رشد، هوش عرضه، RCA شهرها، قیف پروموشن‌ها، … */
     const GMO = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\w*";
     const gm = (mo, y) => `${month(mo)} ${y}`;
+    r(new RegExp(`^${GMO} (\\d{4})$`, "i"), (m, mo, y) => gm(mo, y));
+    r(/^(\d+)d$/, (m, n) => `${n} روز`);
+    r(/^vs$/i, () => "در برابر");
+    r(/^([\d.,]+[KMB]?) of ([\d.,]+[KMB]?)$/i, (m, a, b) => `${a} از ${b}`);
+    r(/^(Retained|Inactive|Newly active|Churned) ([\d,]+) \((.+)\)$/i, (m, a, n, x) => `${tr(a)} ${n} (${tr(x)})`);
     r(new RegExp(`^${GMO} (\\d{4}) vs month before$`, "i"), (m, mo, y) => `${gm(mo, y)} در برابر ماه قبل`);
     r(new RegExp(`^${GMO} (\\d{4}) against the month before$`, "i"), (m, mo, y) => `${gm(mo, y)} در برابر ماه قبل`);
     r(new RegExp(`^${GMO} (\\d{4}) \\(complete\\)$`, "i"), (m, mo, y) => `${gm(mo, y)} (کامل)`);
-    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،]\\s*(\\d+)\\/(\\d+) days(, still rising)?$`, "i"), (m, mo, y, a, b, s) => `${gm(mo, y)}، ${a} از ${b} روز` + (s ? "، هنوز رو به افزایش" : ""));
-    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،]\\s*buyers \\/ MAU \\(descriptive\\)$`, "i"), (m, mo, y) => `${gm(mo, y)}، خریداران ÷ MAU (توصیفی)`);
-    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،]\\s*union of daily sketches$`, "i"), (m, mo, y) => `${gm(mo, y)}، اجتماع اسکچ‌های روزانه`);
-    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،]\\s*([\\d.]+%) of active users$`, "i"), (m, mo, y, p) => `${gm(mo, y)}، ${p} از کاربران فعال`);
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*(\\d+)\\/(\\d+) days(, still rising)?$`, "i"), (m, mo, y, a, b, s) => `${gm(mo, y)}، ${a} از ${b} روز` + (s ? "، هنوز رو به افزایش" : ""));
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*buyers \\/ MAU \\(descriptive\\)$`, "i"), (m, mo, y) => `${gm(mo, y)}، خریداران ÷ MAU (توصیفی)`);
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*union of daily sketches$`, "i"), (m, mo, y) => `${gm(mo, y)}، اجتماع اسکچ‌های روزانه`);
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*([\\d.]+%) of active users$`, "i"), (m, mo, y, p) => `${gm(mo, y)}، ${p} از کاربران فعال`);
     r(new RegExp(`^new in ${GMO} (\\d{4}), seen in ${GMO} (\\d{4})$`, "i"), (m, a, b, c, d) => `جدید در ${gm(a, b)}، دیده‌شده در ${gm(c, d)}`);
-    r(/^(\d{4}\/\d{2}\/\d{2})\s*[,،]\s*vs same weekday last week$/i, (m, d) => `${d}، در برابر همان روزِ هفته‌ی قبل`);
-    r(/^(\d+) days to (\d{4}\/\d{2}\/\d{2})\s*[,،]\s*vs the (\d+) days before$/i, (m, n, d, k) => `${n} روز تا ${d}، در برابر ${k} روزِ پیش از آن`);
+    r(/^(\d{4}\/\d{2}\/\d{2})\s*[,،·]\s*vs same weekday last week$/i, (m, d) => `${d}، در برابر همان روزِ هفته‌ی قبل`);
+    r(/^(\d+) days to (\d{4}\/\d{2}\/\d{2})\s*[,،·]\s*vs the (\d+) days before$/i, (m, n, d, k) => `${n} روز تا ${d}، در برابر ${k} روزِ پیش از آن`);
     r(new RegExp(`^([\\d.]+[KMB]?) users active in ${GMO} (\\d{4}) were not active the month before \\(([\\d.]+%) of MAU\\)$`, "i"), (m, n, mo, y, p) => `${n} کاربرِ فعال در ${gm(mo, y)} ماه قبل فعال نبودند (${p} از MAU)`);
     r(new RegExp(`^([\\d.]+[KMB]?) monthly active users in ${GMO} (\\d{4}), ([−+-]?[\\d.]+%) against ${GMO} (\\d{4}) — inside the estimate's error$`, "i"), (m, n, mo, y, p, mo2, y2) => `${n} کاربر فعال ماهانه در ${gm(mo, y)}، ${p} نسبت به ${gm(mo2, y2)} — داخل خطای برآورد`);
     r(new RegExp(`^MAU ([−+-]?[\\d.]+%) in ${GMO} (\\d{4}) against the complete month before, inside the estimate's error$`, "i"), (m, p, mo, y) => `MAU در ${gm(mo, y)} نسبت به ماه کامل قبل ${p}، داخل خطای برآورد`);
@@ -2694,7 +2699,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^·?\s*([\d.]+%) lost before net$/i, (m, a) => `· ${a} پیش از خالص از دست رفت`);
     r(/^All (\d+) half hours measured$/i, (m, n) => `هر ${n} نیم‌ساعت اندازه‌گیری شد`);
     r(/^([\d,]+) (offline|not open)$/i, (m, n, s) => `${n} ${s.toLowerCase() === "offline" ? "آفلاین" : "بسته"}`);
-    r(/^Verified\s*[,،]\s*(\d+)\/(\d+) half hours · orders provisional$/i, (m, a, b) => `تأییدشده، ${a} از ${b} نیم‌ساعت · سفارش‌ها موقت`);
+    r(/^Verified\s*[,،·]\s*(\d+)\/(\d+) half hours · orders provisional$/i, (m, a, b) => `تأییدشده، ${a} از ${b} نیم‌ساعت · سفارش‌ها موقت`);
     r(/^Mean of (\d+) measured days?$/i, (m, n) => `میانگین ${n} روزِ اندازه‌گیری‌شده`);
     r(/^Without the (\d+) excluded statuses$/i, (m, n) => `بدون ${n} وضعیتِ کنارگذاشته`);
     // RCA شهرها
@@ -2704,14 +2709,14 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Most of those orders were lost at (.+)$/i, (m, a) => `بیشتر این سفارش‌ها در ${a.replace(/“([^”]+)”/g, (x, s) => "«" + tr(s) + "»").replace(/ and /g, " و ")} از دست رفتند`);
     r(/^Rain or snow goes with it: (\d+) of (\d+) wet cities fell abnormally, against (\d+) of (\d+) dry ones$/i, (m, a, b, c, d) => `باران یا برف هم‌راهش است: ${a} از ${b} شهرِ بارانی افت غیرعادی داشتند، در برابر ${c} از ${d} شهرِ خشک`);
     r(/^usually ([\d.]+%)$/i, (m, a) => `معمولاً ${a}`);
-    r(/^([\d,]+) (?:orders?|سفارش) lost there\s*[,،]\s*(\d+) abnormal rises?$/i, (m, a, b) => `${a} سفارش آن‌جا از دست رفت، ${b} رشد غیرعادی`);
+    r(/^([\d,]+) (?:orders?|سفارش) lost there\s*[,،·]\s*(\d+) abnormal rises?$/i, (m, a, b) => `${a} سفارش آن‌جا از دست رفت، ${b} رشد غیرعادی`);
     r(/^Hours with under (\d+) usual orders stay grey$/i, (m, n) => `ساعت‌هایی که معمولاً کمتر از ${n} سفارش دارند خاکستری می‌مانند`);
     r(/^Bars: Net orders, line: Gross, dashed: mean Net per day \(([\d,]+)\)$/i, (m, a) => `میله: سفارش خالص، خط: ناخالص، خط‌چین: میانگین خالص روزانه (${a})`);
     r(/^, without (\d{4}\/\d{2}\/\d{2}) itself$/i, (m, d) => `، بدون خودِ ${d}`);
     { const CAUSE = { "rain or snow": "باران یا برف", "add to cart": "افزودن به سبد", "paid, not completed": "پرداخت‌شده ولی تکمیل‌نشده", "basket to payment": "سبد تا پرداخت", "fewer vendors": "فروشنده‌ی کمتر", "fewer sessions": "سشن کمتر" };
       r(/^(?:(?:Rain or snow|Add to cart|Paid, not completed|Basket to payment)(?:, |$))+$/i, (m) => m.match(/Rain or snow|Add to cart|Paid, not completed|Basket to payment/gi).map((x) => CAUSE[x.toLowerCase()]).join("، ")); }
     // پرومو، هیت‌مپ، میل فور وان، بقیه
-    r(/^Gross ([\d.]+[KMB]?)\s*[,،]\s*(\S+)$/i, (m, a, b) => `ناخالص ${a}، ${LRI}${b}${PDI}`);
+    r(/^Gross ([\d.]+[KMB]?)\s*[,،·]\s*(\S+)$/i, (m, a, b) => `ناخالص ${a}، ${LRI}${b}${PDI}`);
     r(/^Net orders \/ ([\d.]+[KMB]?) (?:sessions|سشن) that entered by a tile$/i, (m, a) => `سفارش خالص ÷ ${a} سشن که از یک کاشی وارد شدند`);
     r(/^CR of clickers \(Net ÷ First click\) (fell|rose) ([\d.]+%) (?:vs the period before|نسبت به دوره‌ی قبل)$/i, (m, a, b) => `CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک) ${b} ${a.toLowerCase() === "fell" ? "افت" : "رشد"} کرد نسبت به دوره‌ی قبل`);
     r(/^CR of clickers \(Net ÷ First click\) is ([\d.]+%) \(([\d.]+%) previously\)$/i, (m, a, b) => `CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک) ${a} است (قبلاً ${b})`);
@@ -2721,7 +2726,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Step (\d+) of (\d+)$/i, (m, a, b) => `مرحله‌ی ${a} از ${b}`);
     r(/^(\d+) users active the month before,$/i, (m, a) => `${a} کاربرِ فعال در ماه قبل،`);
     r(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w* [’'](\d{2})$/i, (m, mo, y) => `${month(mo)} ‎’${y}`);
-    r(/^Had at least (\d+) net orders?\s*[,،]\s*([\d.]+) (?:orders?|سفارش) each on average$/i, (m, a, b) => `دست‌کم ${a} سفارش خالص داشتند، به‌طور میانگین ${b} سفارش برای هرکدام`);
+    r(/^Had at least (\d+) net orders?\s*[,،·]\s*([\d.]+) (?:orders?|سفارش) each on average$/i, (m, a, b) => `دست‌کم ${a} سفارش خالص داشتند، به‌طور میانگین ${b} سفارش برای هرکدام`);
     r(/^(\d+)\+ orders$/i, (m, a) => `${a}+ سفارش`);
     r(/^A city is abnormal when its Net orders are at least (\d+%) away from both last week and the (\d+)-week mean, by more than chance, with ([\d,]+) (?:orders|سفارش) or more$/i, (m, a, b, c) => `شهری غیرعادی است که سفارش خالصش دست‌کم ${a} با هفته‌ی قبل و با میانگین ${b} هفته فاصله داشته باشد، بیش از حدِ شانس، و ${c} سفارش یا بیشتر داشته باشد`);
     r(/^City is the city of the session; vendors are counted by their own location, online vendors against (\S+), and neither follows the platform filter$/i, (m, a) => `شهر یعنی شهرِ سشن؛ فروشنده‌ها با مکانِ خودشان شمرده می‌شوند، فروشنده‌های آنلاین در برابر ${a}، و هیچ‌کدام از فیلتر پلتفرم پیروی نمی‌کنند`);
@@ -2738,7 +2743,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Significance: two-proportion z-test against the pooled baseline days, Benjamini-Hochberg per table; a status needs q < ([\d.]+), at least ([\d.]+) pp and (\d+) (?:orders|سفارش)$/i, (m, a, b, c) => `معناداری: آزمون z دو نسبت در برابر روزهای تجمیع‌شده‌ی خط پایه، Benjamini-Hochberg برای هر جدول؛ هر وضعیت q < ${a}، دست‌کم ${b} واحد درصد و ${c} سفارش لازم دارد`);
     r(/^All platforms · (.+)$/i, (m, a) => `همه‌ی پلتفرم‌ها · ${tr(a)}`);
     r(/^(.+?) on all platforms$/i, (m, a) => `${tr(a)} در همه‌ی پلتفرم‌ها`);
-    r(/^([−+-][\d,]+) (?:orders?|سفارش) a day\s*[,،]\s*(\d+) days before, (\d+) after · p ?<\s*([\d.]+)\s*[,،]\s*mostly at (.+)$/i, (m, a, b, c, p, s) => `${a} سفارش در روز، ${b} روز قبل و ${c} روز بعد · p < ${p}، بیشتر در ${tr(s)}`);
+    r(/^([−+-][\d,]+) (?:orders?|سفارش) a day\s*[,،·]\s*(\d+) days before, (\d+) after · p ?<\s*([\d.]+)\s*[,،·]\s*mostly at (.+)$/i, (m, a, b, c, p, s) => `${a} سفارش در روز، ${b} روز قبل و ${c} روز بعد · p < ${p}، بیشتر در ${tr(s)}`);
     r(/^(\S+) to (\S+) \(today so far, updated every (\d+) minutes\)$/i, (m, a, b, c) => `${a} تا ${b} (امروز تا این لحظه، هر ${c} دقیقه به‌روز می‌شود)`);
     r(/^Of ([\d.]+[KMB]?) entered sessions: the blue band is who continues, the red curls are who leave at each step$/i, (m, a) => `از ${a} سشنِ واردشده: نوار آبی ادامه‌دهندگان‌اند و پیچ‌های قرمز کسانی که در هر مرحله خارج می‌شوند`);
     r(/^Percent = share of Entered$/i, () => "درصد = سهم از واردشده‌ها");
@@ -3127,10 +3132,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         if (S.rtl && core === "«") core = "»"; else if (S.rtl && core === "»") core = "«";
         if (/^\u2066[^\u2066-\u2069]*\u2069$/.test(core) && !/[؀-ۿ]/.test(core)) core = core.slice(1, -1);   // ایزوله‌ی قبلی (مثلاً از نسخه‌ی پیشین) مانع ترجمه نشود
         // فالکون حالا گاهی خودش رقم فارسی می‌گذارد (تاریخ شمسی)؛ برای تطبیق قانون‌ها موقتاً لاتین می‌شود
-        const lat = /[۰-۹،]/.test(core) ? core.replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%").replace(/،(?=\s)/g, ",") : core;
+        const lat = /[۰-۹،\u2066-\u2069]/.test(core) ? core.replace(/[\u2066-\u2069]/g, "").replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%").replace(/،(?=\s)/g, ",") : core;
         const t1 = T(lat);
         core = t1 === lat ? core : t1;
         core = punct(core);
+        if (S.rtl && /[؀-ۿ]/.test(core)) core = core.replace(/\s→$/, " ←").replace(/^←\s/, "→ ");   // «… →» یعنی «بیشتر»؛ در راست‌به‌چپ رو به چپ
       }
       if (S.digits && /\d/.test(core)) core = faNum(core);
       if (S.digits && core.includes("·")) core = sepFix(core);
