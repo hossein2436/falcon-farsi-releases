@@ -2734,6 +2734,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     const gm = (mo, y) => `${month(mo)} ${y}`;
     r(new RegExp(`^${GMO} (\\d{4})$`, "i"), (m, mo, y) => gm(mo, y));
     r(/^(\d+)d$/, (m, n) => `${n} روز`);
+    r(/^([+−-][\d.,]+[KMB]?) against ([\d.,]+[KMB]?)$/i, (m, a, b) => `${a} در برابر ${b}`);
     r(/^against ([+−-]?[\d.,]+[KMB]?)$/i, (m, a) => `در برابر ${a}`);
     r(/^of ([\d.,]+[KMB]?)$/i, (m, a) => `از ${a}`);
     r(/^clicked ([\d.,]+[KMB]?)$/i, (m, a) => `${a} کلیک`);
