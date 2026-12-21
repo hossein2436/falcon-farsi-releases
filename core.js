@@ -2197,6 +2197,112 @@ window.FF_DICT = {
   "wait for the next code": "منتظر کد بعدی بمانید",
   "identity confirmed": "هویت تأیید شد",
   "opening falcon…": "در حال باز کردن فالکون…",
+  "validated": "اعتبارسنجی‌شده",
+  "acquisition": "جذب",
+  "latest complete": "آخرین کامل",
+  "· mtd": "· از ابتدای ماه",
+  "month before": "ماه قبل",
+  "stable": "ثابت",
+  "this period": "این دوره",
+  "inactive": "غیرفعال",
+  "all types": "همه‌ی نوع‌ها",
+  "off": "خاموش",
+  "participation": "مشارکت",
+  "auto": "خودکار",
+  "availability": "دسترس‌پذیری",
+  "heatmap": "هیت‌مپ",
+  "closed": "بسته",
+  "shown": "نمایش‌داده‌شده",
+  "vendors with orders change": "تغییر فروشنده‌های دارای سفارش",
+  "productivity": "بهره‌وری",
+  "transacting": "دارای تراکنش",
+  "falls": "افت‌ها",
+  "rises": "رشدها",
+  "open)": "باز)",
+  "any size": "هر اندازه",
+  "against": "در برابر",
+  "net / gross": "خالص / ناخالص",
+  "map": "نقشه",
+  "wet": "بارانی",
+  "dry": "خشک",
+  "fewer vendors, more traffic": "فروشنده‌ی کمتر، ترافیک بیشتر",
+  "supply and traffic up": "عرضه و ترافیک بالا",
+  "supply and traffic down": "عرضه و ترافیک پایین",
+  "more vendors, less traffic": "فروشنده‌ی بیشتر، ترافیک کمتر",
+  "down": "پایین",
+  "weather is the open-meteo model, not a station": "هوا از مدل Open-Meteo است، نه ایستگاه هواشناسی",
+  "the funnel says where orders were lost; weather and vendors are leads to check, not proof": "قیف می‌گوید سفارش‌ها کجا از دست رفتند؛ هوا و فروشنده‌ها سرنخ‌هایی برای بررسی‌اند، نه اثبات",
+  "carousels": "کاروسل‌ها",
+  "promotions": "پروموشن‌ها",
+  "promotion": "پروموشن",
+  "saw": "دیدند",
+  "ads": "تبلیغ‌ها",
+  "clicked": "کلیک کردند",
+  "depth": "عمق",
+  "single": "تکی",
+  "pairs": "دوتایی",
+  "triples": "سه‌تایی",
+  "four": "چهارتایی",
+  "tested": "آزموده‌شده",
+  "significant": "معنادار",
+  "drops": "افت‌ها",
+  "by dimension": "به تفکیک بُعد",
+  "lost / gained orders": "سفارش ازدست‌رفته / به‌دست‌آمده",
+  "shift": "شیفت",
+  "afternoon": "بعدازظهر",
+  "breakfast": "صبحانه",
+  "night": "شب",
+  "unknown": "نامعلوم",
+  "how to read this": "این را چطور بخوانیم",
+  "lost orders": "سفارش ازدست‌رفته",
+  "kept": "نگه داشته شد",
+  "(baseline conversion - conversion) x the day's sessions of the combination; negative = gained": "(نرخ تبدیل خط پایه − نرخ تبدیل) × سشن‌های آن ترکیب در روز؛ منفی = به‌دست‌آمده",
+  "shifts (tehran time):": "شیفت‌ها (به وقت تهران):",
+  "every finding is a hypothesis to check (a release, an outage, a logging change), not a proven cause": "هر یافته فرضیه‌ای برای بررسی است (یک انتشار، یک قطعی، یک تغییر در لاگ)، نه علتِ اثبات‌شده",
+  "all journeys together": "همه‌ی مسیرها با هم",
+  "the conversion change split over the five steps with shapley values, in orders on the day's traffic; the parts add up to the total": "تغییر نرخ تبدیل با مقادیر Shapley بین پنج مرحله تقسیم شده، بر حسب سفارش روی ترافیک همان روز؛ جمع اجزا برابر کل است",
+  "step split: the conversion is the product of the five step rates, so its change splits exactly over them (shapley values)": "تفکیک مرحله‌ها: نرخ تبدیل حاصل‌ضرب پنج نرخ مرحله است، پس تغییرش دقیقاً بین آن‌ها تقسیم می‌شود (مقادیر Shapley)",
+  "· logged by": "· ثبت‌شده توسط",
+  "conversion fell": "نرخ تبدیل افتاد",
+  "conversion rose": "نرخ تبدیل بالا رفت",
+  "session flow (sankey)": "جریان سشن‌ها (Sankey)",
+  "left": "خارج شدند",
+  "why net orders changed (waterfall)": "چرا سفارش خالص تغییر کرد (آبشاری)",
+  "before": "قبل",
+  "→ add to cart": "← افزودن به سبد",
+  "→ basket": "← سبد",
+  "→ checkout": "← پرداخت",
+  "→ close cart": "← Close Cart",
+  "→ gross orders": "← سفارش ناخالص",
+  "→ net orders": "← سفارش خالص",
+  "overall": "کلی",
+  "analysis": "تحلیل",
+  "all micro funnels": "همه‌ی ریزقیف‌ها",
+  "whole range": "کل بازه",
+  "changes are against the same days a week earlier": "تغییرها نسبت به همان روزها در هفته‌ی قبل‌اند",
+  "two conversion rates on this page, on purpose:": "این صفحه عمداً دو نرخ تبدیل دارد:",
+  "cr of clickers (below)": "CR کلیک‌کننده‌ها (پایین)",
+  "positive": "مثبت",
+  "opportunity score = traffic share × conversion gap × confidence": "امتیاز فرصت = سهم ترافیک × شکاف نرخ تبدیل × اطمینان",
+  "orders dropped during the incident and did not recover": "سفارش‌ها در جریان رخداد افتادند و برنگشتند",
+  "not back within the window": "در این بازه برنگشت",
+  "earlier weekdays": "روزهای مشابهِ هفته‌های قبل",
+  "checkout steps normal": "مرحله‌های پرداخت عادی‌اند",
+  "reached checkout": "به پرداخت رسیدند",
+  "submitted": "ارسال‌شده",
+  "submit → placed": "ارسال ← ثبت",
+  "time to submit (p90)": "زمان تا ارسال (p90)",
+  "time to place (p90)": "زمان تا ثبت (p90)",
+  "events reach rudderstack in batches a few seconds late, so a minute is the finest reliable grain": "رویدادها دسته‌ای و چند ثانیه دیرتر به RudderStack می‌رسند، پس یک دقیقه ریزترین دانه‌بندیِ قابل‌اتکاست",
+  "lost during": "ازدست‌رفته در جریان",
+  "recovered": "برگشته",
+  "net lost": "خالصِ ازدست‌رفته",
+  "fewer sessions started": "سشن‌های کمتری شروع شد",
+  "sessions that started converted less": "سشن‌هایی که شروع شدند کمتر تبدیل شدند",
+  "part of the loss did not come back": "بخشی از افت برنگشت",
+  "data complete": "داده کامل است",
+  "supertype": "Supertype",
+  "validated ·": "اعتبارسنجی‌شده ·",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -2614,6 +2720,48 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Open your authenticator app and type the 6-digit code for Falcon \((\S+)\)$/i, (m, a) => `اپ احراز هویت را باز کنید و کد ۶رقمیِ Falcon را وارد کنید (${LRI}${a}${PDI})`);
     r(/^Step (\d+) of (\d+)$/i, (m, a, b) => `مرحله‌ی ${a} از ${b}`);
     r(/^(\d+) users active the month before,$/i, (m, a) => `${a} کاربرِ فعال در ماه قبل،`);
+    r(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w* [’'](\d{2})$/i, (m, mo, y) => `${month(mo)} ‎’${y}`);
+    r(/^Had at least (\d+) net orders?\s*[,،]\s*([\d.]+) (?:orders?|سفارش) each on average$/i, (m, a, b) => `دست‌کم ${a} سفارش خالص داشتند، به‌طور میانگین ${b} سفارش برای هرکدام`);
+    r(/^(\d+)\+ orders$/i, (m, a) => `${a}+ سفارش`);
+    r(/^A city is abnormal when its Net orders are at least (\d+%) away from both last week and the (\d+)-week mean, by more than chance, with ([\d,]+) (?:orders|سفارش) or more$/i, (m, a, b, c) => `شهری غیرعادی است که سفارش خالصش دست‌کم ${a} با هفته‌ی قبل و با میانگین ${b} هفته فاصله داشته باشد، بیش از حدِ شانس، و ${c} سفارش یا بیشتر داشته باشد`);
+    r(/^City is the city of the session; vendors are counted by their own location, online vendors against (\S+), and neither follows the platform filter$/i, (m, a) => `شهر یعنی شهرِ سشن؛ فروشنده‌ها با مکانِ خودشان شمرده می‌شوند، فروشنده‌های آنلاین در برابر ${a}، و هیچ‌کدام از فیلتر پلتفرم پیروی نمی‌کنند`);
+    r(/^([\d,]+) small promotions hidden \(under ([\d,]+) (?:sessions|سشن)\)$/i, (m, a, b) => `${a} پروموشنِ کوچک پنهان شد (زیر ${b} سشن)`);
+    r(/^CR change \(pp\) · top (\d+) cities$/i, (m, a) => `تغییر CR (واحد درصد) · ${a} شهر برتر`);
+    r(/^a combination is shown only when it moves at least ([\d.]+)x the points of each flagged parent, so it says more than the broader finding$/i, (m, a) => `یک ترکیب فقط وقتی نشان داده می‌شود که دست‌کم ${a} برابرِ هر والدِ علامت‌خورده تغییر کند، تا چیزی بیش از یافته‌ی کلی‌تر بگوید`);
+    r(/^two-proportion z-test, Benjamini-Hochberg over every combination tested; q < ([\d.]+), at least ([\d.]+) pp, (\d+) (?:orders|سفارش) and (\d+) (?:sessions|سشن)$/i, (m, a, b, c, d) => `آزمون z دو نسبت، Benjamini-Hochberg روی همه‌ی ترکیب‌های آزموده؛ q < ${a}، دست‌کم ${b} واحد درصد، ${c} سفارش و ${d} سشن`);
+    r(/^Orders tab, from home \((.+)\)$/i, (m, a) => `تب سفارش‌ها، از خانه (${tr(a)})`);
+    r(/^(.+?) \((Best Value)\)$/i, (m, a, b) => `${a} (${b})`);
+    r(/^Source: fn_entry_30m \(the source of Entry Channels and the funnel pages\): each session once, credited to its last entry click before its first add to cart; complete days only$/i, () => `منبع: ${LRI}fn_entry_30m${PDI} (منبعِ «کانال‌های ورود» و صفحه‌های قیف): هر سشن یک بار، به نام آخرین کلیک ورودش پیش از اولین افزودن به سبد؛ فقط روزهای کامل`);
+    r(/^(?:Conversion|نرخ تبدیل): Net orders \/ entry sessions$/i, () => "نرخ تبدیل: سفارش خالص ÷ سشن‌های ورودی");
+    r(/^Steps: Entry → (.+)$/i, (m, a) => `مرحله‌ها: ورود ← ${a.split(/\s*→\s*/).map((x) => tr(x)).join(" ← ")}`);
+    r(/^(?:Baseline|خط پایه): the same weekday in the last four weeks, averaged \(pooled for the tests\)$/i, () => "خط پایه: همان روزِ هفته در چهار هفته‌ی گذشته، میانگین‌گیری‌شده (برای آزمون‌ها تجمیع‌شده)");
+    r(/^Significance: two-proportion z-test against the pooled baseline days, Benjamini-Hochberg per table; a status needs q < ([\d.]+), at least ([\d.]+) pp and (\d+) (?:orders|سفارش)$/i, (m, a, b, c) => `معناداری: آزمون z دو نسبت در برابر روزهای تجمیع‌شده‌ی خط پایه، Benjamini-Hochberg برای هر جدول؛ هر وضعیت q < ${a}، دست‌کم ${b} واحد درصد و ${c} سفارش لازم دارد`);
+    r(/^All platforms · (.+)$/i, (m, a) => `همه‌ی پلتفرم‌ها · ${tr(a)}`);
+    r(/^(.+?) on all platforms$/i, (m, a) => `${tr(a)} در همه‌ی پلتفرم‌ها`);
+    r(/^([−+-][\d,]+) (?:orders?|سفارش) a day\s*[,،]\s*(\d+) days before, (\d+) after · p ?<\s*([\d.]+)\s*[,،]\s*mostly at (.+)$/i, (m, a, b, c, p, s) => `${a} سفارش در روز، ${b} روز قبل و ${c} روز بعد · p < ${p}، بیشتر در ${tr(s)}`);
+    r(/^(\S+) to (\S+) \(today so far, updated every (\d+) minutes\)$/i, (m, a, b, c) => `${a} تا ${b} (امروز تا این لحظه، هر ${c} دقیقه به‌روز می‌شود)`);
+    r(/^Of ([\d.]+[KMB]?) entered sessions: the blue band is who continues, the red curls are who leave at each step$/i, (m, a) => `از ${a} سشنِ واردشده: نوار آبی ادامه‌دهندگان‌اند و پیچ‌های قرمز کسانی که در هر مرحله خارج می‌شوند`);
+    r(/^Percent = share of Entered$/i, () => "درصد = سهم از واردشده‌ها");
+    r(/^([\d.]+[KMB]?) → ([\d.]+[KMB]?) vs (\d{4}-\d{2}-\d{2})$/i, (m, a, b, d) => `${a} ← ${b} نسبت به ${d}`);
+    r(/^Each bar: what that step alone gained \(green\) or cost \(red\); the bars add up to the real change$/i, () => "هر میله: آنچه آن مرحله به‌تنهایی افزود (سبز) یا کم کرد (قرمز)؛ جمع میله‌ها برابر تغییر واقعی است");
+    r(/^(.+?) \(from Saturday\)$/i, (m, a) => `${tr(a)} (از شنبه)`);
+    r(/^\* a week with fewer than (\d+) counted days$/i, (m, a) => `* هفته‌ای با کمتر از ${a} روزِ شمرده‌شده`);
+    r(/^= Net orders ÷ sessions credited to (.+?) \(their last entry click before add to cart was a (.+?) click\)$/i, (m, a) => `= سفارش خالص ÷ سشن‌هایی که به نام ${a} ثبت شده‌اند (آخرین کلیک ورودشان پیش از افزودن به سبد، کلیک روی ${a} بوده)`);
+    r(/^The same numbers as Entry Channels$/i, () => "همان عددهای «کانال‌های ورود»");
+    r(/^= Net orders ÷ every session that clicked a (.+?) card at least once \(First click\), from the (.+?) carousel data$/i, (m, a) => `= سفارش خالص ÷ هر سشنی که دست‌کم یک بار روی کارت ${a} کلیک کرده (اولین کلیک)، از داده‌ی کاروسل ${a}`);
+    r(/^CR of clickers \(Net ÷ First click\) on (.+?) was ([\d.]+%) (below|above) its baseline \(z ?= ?([−+-]?[\d.]+)\)$/i, (m, d, p, b, z) => `CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک) در ${d} ${p} ${b.toLowerCase() === "below" ? "پایین‌تر" : "بالاتر"} از خط پایه‌اش بود (z=${z})`);
+    r(/^Upside is an estimate of extra Net orders if the segment reached the benchmark CR \(Net ÷ First click\) over this period$/i, () => "فرصت، برآوردِ سفارش خالصِ اضافه است اگر این بخش در این دوره به CR معیار (خالص ÷ اولین کلیک) می‌رسید");
+    r(/^(\d+) minutes$/i, (m, a) => `${a} دقیقه`);
+    r(/^About ([\d,]+) fewer orders than expected during the (\d+)-minute incident \((\d+%) under expected\)$/i, (m, a, b, c) => `حدود ${a} سفارش کمتر از انتظار در رخدادِ ${b} دقیقه‌ای (${c} کمتر از انتظار)`);
+    r(/^([\d,]+) came back in the (\d+) h after; about ([\d,]+) remain lost \(([\d,]+)–([\d,]+)\)$/i, (m, a, b, c, d, e) => `${a} سفارش در ${b} ساعت بعد برگشت؛ حدود ${c} هنوز ازدست‌رفته‌اند (${d} تا ${e})`);
+    r(/^(\d+%) under expected$/i, (m, a) => `${a} کمتر از انتظار`);
+    r(/^within (\d+) h after$/i, (m, a) => `تا ${a} ساعت بعد`);
+    r(/^continue_purchase → complete_checkout → close_cart, every minute, inside each session; against the same minute on$/i, () => `${LRI}continue_purchase → complete_checkout → close_cart${PDI}، هر دقیقه و درون هر سشن؛ در برابر همان دقیقه در`);
+    r(/^Each step is followed inside its own session \(the next complete_checkout after a continue_purchase, the next close_cart after a complete_checkout, within (\d+) minutes\)$/i, (m, a) => `هر مرحله درون سشنِ خودش دنبال می‌شود (اولین ${LRI}complete_checkout${PDI} بعد از ${LRI}continue_purchase${PDI} و اولین ${LRI}close_cart${PDI} بعد از ${LRI}complete_checkout${PDI}، تا ${a} دقیقه)`);
+    r(/^Conversion ([\d.]+%) against ([\d.]+%) expected$/i, (m, a, b) => `نرخ تبدیل ${a} در برابر ${b} مورد انتظار`);
+    r(/^([\d,]+) (?:sessions|سشن) started against ([\d,]+) expected \((\d+%) fewer\): users could not get in$/i, (m, a, b, c) => `${a} سشن شروع شد در برابر ${b} مورد انتظار (${c} کمتر): کاربران نتوانستند وارد شوند`);
+    r(/^Conversion by session start was ([\d.]+%) against ([\d.]+%) expected: users got in but could not order$/i, (m, a, b) => `نرخ تبدیل بر اساس شروع سشن ${a} بود در برابر ${b} مورد انتظار: کاربران وارد شدند ولی نتوانستند سفارش بدهند`);
+    r(/^([\d,]+) of ([\d,]+) (?:orders|سفارش) came back; about ([\d,]+) remain lost after (\d+) h$/i, (m, a, b, c, d) => `${a} از ${b} سفارش برگشت؛ حدود ${c} سفارش بعد از ${d} ساعت هنوز ازدست‌رفته‌اند`);
     /* v3.2 — پنجره‌های «اثر کسب‌وکاری» و «چشم‌انداز پایان روز» */
     const QUAL = (x) => ({ limited: "محدود", adequate: "کافی", good: "خوب", strong: "قوی", insufficient: "ناکافی", poor: "ضعیف", none: "هیچ" }[x.toLowerCase()] || x);
     r(/^(\d{4}-\d{2}-\d{2}) \(Asia\/Tehran\) · (complete|partial|in progress|live)$/i, (m, a, b) => `${a} (به وقت تهران) · ${({ complete: "کامل", partial: "ناقص", "in progress": "در جریان", live: "زنده" })[b.toLowerCase()]}`);
