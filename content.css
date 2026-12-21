@@ -1659,3 +1659,12 @@ html[data-ff] [data-ff-pop] details > p { margin: 0 0 10px !important; font-size
 html[data-ff] [data-ff-pop] details > p:last-child { padding-bottom: 14px; }
 @media (prefers-reduced-motion: reduce) { html[data-ff] [data-ff-pop] summary::before, html[data-ff] [data-ff-pop] dl > div { transition: none; } }
 html[data-ff]:has([data-ff-pop]) .fda-island { z-index: 40 !important; }   /* زیر پرده‌ی پنجره، نه روی آن */
+
+/* ------------------------------------------------------------------ ۱۵) صفحه‌های تازه (v3.3): هوش رشد، هوش عرضه، RCA شهرها، …
+   حباب‌های محوِ تزئینی و سایه‌های رنگی حذف می‌شوند تا کاشی‌ها مثل بقیه‌ی پوسته خنثی و آرام باشند؛ رنگ فقط برای داده می‌ماند. */
+html[data-ff] main .pointer-events-none.absolute.rounded-full[class*="blur-"] { display: none !important; }
+html[data-ff] main [class*="shadow-[0_10px_30px_-14px_rgba(10,132,255"] { box-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 1px 0 rgba(15, 23, 42, .02) !important; }
+html[data-ff] main [class*="hover:border-[#0A84FF]"]:hover { border-color: var(--ff-line-2) !important; box-shadow: 0 6px 18px -10px rgba(15, 23, 42, .25) !important; }
+html[data-ff] main [class*="rounded-[18px]"][class*="overflow-hidden"] [class*="text-[25px]"] { letter-spacing: -0.01em !important; }
+/* متن لاتینِ بریده (نام پلتفرم‌ها) در ستون راست‌به‌چپ از سمت درست سه‌نقطه بخورد */
+html[data-ff-rtl] main .truncate:not(:has(*)) { unicode-bidi: plaintext; }

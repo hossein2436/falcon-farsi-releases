@@ -3325,7 +3325,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       }
       if (S.rtl && /^\s*→\s*$/.test(cur) && !p.closest("svg")) {   // «۷۷٫۹٪» «→» «۷۸٫۱٪» در سه text node جدا
         const near = (n, dir) => { let x = n[dir]; while (x && !(x.textContent || "").trim()) x = x[dir]; return x ? (x.textContent || "").replace(/[\u2066-\u2069]/g, "").trim() : ""; };
-        if (/[\d۰-۹%٪]$/.test(near(node, "previousSibling")) && /^[+−\-]?[\d۰-۹]/.test(near(node, "nextSibling"))) { const o2 = cur.replace("→", "←"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
+        const isIn = (n, dir) => { let x = n[dir]; while (x && x.nodeType === 3 && !x.nodeValue.trim()) x = x[dir]; return !!(x && x.nodeType === 1 && (x.tagName === "INPUT" || x.querySelector && x.querySelector("input"))); };
+        if ((/[\d۰-۹%٪]$/.test(near(node, "previousSibling")) && /^[+−\-]?[\d۰-۹]/.test(near(node, "nextSibling"))) || (isIn(node, "previousSibling") && isIn(node, "nextSibling"))) { const o2 = cur.replace("→", "←"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
       }
       if (out !== cur) { recs.set(node, { src: cur, out }); touched.add(node); node.nodeValue = out; }
       else if (rec) { recs.delete(node); touched.delete(node); }
