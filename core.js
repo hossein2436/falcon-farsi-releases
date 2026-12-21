@@ -1996,7 +1996,7 @@ window.FF_DICT = {
   "of scheduled": "از برنامه‌دارها",
   "eligible but offline": "واجد شرایط اما آفلاین",
   "· today provisional": "· امروز موقت",
-  "net orders per active vendor": "سفارش خالص به ازای هر فروشنده‌ی فعال",
+  "net orders per active vendor": "سفارش خالص هر فروشنده‌ی فعال",
   "per vendor-hour ·": "به ازای هر فروشنده‌-ساعت ·",
   "covered half hours": "نیم‌ساعت پوشش‌داده‌شده",
   "transacting vendors": "فروشنده‌های دارای تراکنش",
@@ -2010,9 +2010,9 @@ window.FF_DICT = {
   "cities, average per half hour": "شهر، میانگین هر نیم‌ساعت",
   "fewest active vendors": "کمترین فروشنده‌ی فعال",
   "cities with at least one active vendor": "شهرهایی که دست‌کم یک فروشنده‌ی فعال دارند",
-  "most net orders per vendor": "بیشترین سفارش خالص به ازای هر فروشنده",
+  "most net orders per vendor": "بیشترین سفارش خالص هر فروشنده",
   "net orders ÷ active vendors (≥ 20 active)": "سفارش خالص ÷ فروشنده‌ی فعال (≥ ۲۰ فعال)",
-  "fewest net orders per vendor": "کمترین سفارش خالص به ازای هر فروشنده",
+  "fewest net orders per vendor": "کمترین سفارش خالص هر فروشنده",
   "lowest availability": "کمترین دسترس‌پذیری",
   "active ÷ eligible (≥ 20 active)": "فعال ÷ واجد شرایط (≥ ۲۰ فعال)",
   "active ÷ scheduled (≥ 20 active)": "فعال ÷ برنامه‌دار (≥ ۲۰ فعال)",
@@ -2371,6 +2371,8 @@ window.FF_DICT = {
   "checkout stalled": "پرداخت متوقف شده",
   "fewer users reached checkout": "کاربران کمتری به پرداخت رسیدند",
   "checkout events": "رویدادهای پرداخت",
+  "start date": "تاریخ شروع",
+  "end date": "تاریخ پایان",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -3326,7 +3328,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       if (S.rtl && /^\s*→\s*$/.test(cur) && !p.closest("svg")) {   // «۷۷٫۹٪» «→» «۷۸٫۱٪» در سه text node جدا
         const near = (n, dir) => { let x = n[dir]; while (x && !(x.textContent || "").trim()) x = x[dir]; return x ? (x.textContent || "").replace(/[\u2066-\u2069]/g, "").trim() : ""; };
         const isIn = (n, dir) => { let x = n[dir]; while (x && x.nodeType === 3 && !x.nodeValue.trim()) x = x[dir]; return !!(x && x.nodeType === 1 && (x.tagName === "INPUT" || x.querySelector && x.querySelector("input"))); };
-        if ((/[\d۰-۹%٪]$/.test(near(node, "previousSibling")) && /^[+−\-]?[\d۰-۹]/.test(near(node, "nextSibling"))) || (isIn(node, "previousSibling") && isIn(node, "nextSibling"))) { const o2 = cur.replace("→", "←"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
+        if ((/[\d۰-۹%٪]$/.test(near(node, "previousSibling")) && /^[+−\-]?[\d۰-۹]/.test(near(node, "nextSibling"))) || (isIn(node, "previousSibling") && isIn(node, "nextSibling")) || (!node.previousSibling && !node.nextSibling && isIn(p, "previousSibling") && isIn(p, "nextSibling"))) { const o2 = cur.replace("→", "←"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
       }
       if (out !== cur) { recs.set(node, { src: cur, out }); touched.add(node); node.nodeValue = out; }
       else if (rec) { recs.delete(node); touched.delete(node); }
