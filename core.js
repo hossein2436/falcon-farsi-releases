@@ -1,4 +1,4 @@
-/* falcon-farsi core v3.2.0 · compat-marker: __fxLoaded */
+/* falcon-farsi core v3.3.0 · compat-marker: __fxLoaded */
 /* فالکون · پوسته‌ی فارسی — فرهنگ واژه‌ها (v2)
    کلید: متن انگلیسی با حروف کوچک و فاصله‌ی یکسان. اصطلاحات جاافتاده (CR، Close Cart، Supertype، Gem، Off-Box،
    Meal For One، Retention، Funnel، RCA، pp/pt، نام پلتفرم‌ها و رویدادها) عمداً انگلیسی می‌مانند. */
@@ -1741,6 +1741,638 @@ window.FF_DICT = {
   "not enough replayed days": "روزهای بازآزمایی‌شده کافی نیست",
   "not available yet": "هنوز در دسترس نیست",
   "replayed days": "روزهای بازآزمایی‌شده",
+  // v3.3 — منوها و صفحه‌های تازه
+  "growth intelligence": "هوش رشد",
+  "supply intelligence": "هوش عرضه",
+  "city rca": "RCA شهرها",
+  "promotion funnel": "قیف پروموشن‌ها",
+  "multi-dimensional rca": "RCA چندبعدی",
+  "release impact": "اثر انتشار نسخه‌ها",
+  "some days have a data error": "برخی روزها خطای داده دارند",
+  "open data ingestion": "باز کردن دریافت داده",
+  "estimated conversion upside": "فرصت برآوردیِ نرخ تبدیل",
+  "conversion (net orders / valid sessions)": "نرخ تبدیل (سفارش خالص ÷ سشن معتبر)",
+  "is the active user base growing, why, and can the evidence be trusted?": "آیا پایه‌ی کاربران فعال رشد می‌کند، چرا، و آیا می‌شود به شواهد اعتماد کرد؟",
+  "data as of": "داده تا",
+  "(tehran day, closed)": "(روز تهران، بسته‌شده)",
+  "published pulse rows · hll estimates where marked": "ردیف‌های منتشرشده‌ی PULSE · هر جا علامت دارد، برآورد HLL",
+  "months are gregorian calendar months; days follow your calendar setting": "ماه‌ها میلادی‌اند؛ روزها از تنظیم تقویم شما پیروی می‌کنند",
+  "growth accounting": "حسابداری رشد",
+  "identity health": "سلامت هویت",
+  "user growth health": "سلامت رشد کاربران",
+  "insufficient evidence": "شواهد کافی نیست",
+  "no complete month published yet": "هنوز هیچ ماه کاملی منتشر نشده است",
+  "rolling 7 days": "۷ روز غلتان",
+  "of last month's users active again": "از کاربران ماه قبل دوباره فعال شدند",
+  "buyer ratio": "نسبت خریداران",
+  "monthly buyers / mau": "خریداران ماهانه ÷ MAU",
+  "so far:": "تا این‌جا:",
+  "active users over": "کاربر فعال در",
+  "a partial month is never compared with a full one": "ماهِ ناقص هرگز با ماه کامل مقایسه نمی‌شود",
+  "how many people use the app each day?": "روزانه چند نفر از اپ استفاده می‌کنند؟",
+  "daily active users and the 7-day mean · last 90 days · missing days are gaps": "کاربران فعال روزانه و میانگین ۷روزه · ۹۰ روز اخیر · روزهای بی‌داده خالی می‌مانند",
+  "where did users go?": "کاربران کجا رفتند؟",
+  "details →": "جزئیات ←",
+  "monthly active users": "کاربران فعال ماهانه",
+  "last 6 months · a partial month is outlined, never compared": "۶ ماه اخیر · ماهِ ناقص فقط با خط دور مشخص می‌شود و مقایسه نمی‌شود",
+  "what should i look at next?": "بعد از این به چه نگاه کنم؟",
+  "rules over the published numbers; descriptive, not causal": "قاعده‌هایی روی عددهای منتشرشده؛ توصیفی، نه علّی",
+  "users entering the active base": "کاربرانی که وارد پایه‌ی فعال می‌شوند",
+  "not the same as new registrations": "این با ثبت‌نام‌های جدید یکی نیست",
+  "data & identity health": "سلامت داده و هویت",
+  "can these numbers be trusted?": "می‌شود به این عددها اعتماد کرد؟",
+  "confirms without id": "تأییدهای بدون شناسه",
+  "days validated": "روزهای اعتبارسنجی‌شده",
+  "all pulse datasets": "همه‌ی دیتاست‌های PULSE",
+  "the active base is flat": "پایه‌ی فعال ثابت مانده است",
+  "registration confirmations without a user id": "تأییدهای ثبت‌نام بدون شناسه‌ی کاربر",
+  "an event signal, not lost registrations": "این یک سیگنال رویداد است، نه ثبت‌نامِ ازدست‌رفته",
+  "share of confirms without id, by platform": "سهم تأییدهای بدون شناسه، به تفکیک پلتفرم",
+  "what explains the change between two months?": "چه چیزی تغییرِ بین دو ماه را توضیح می‌دهد؟",
+  "every month's active users split three ways:": "کاربران فعال هر ماه سه دسته‌اند:",
+  "(active both months),": "(فعال در هر دو ماه)،",
+  "newly active": "تازه‌فعال",
+  "(active now, not the month before) and": "(الان فعال، ماه قبل نه) و",
+  "(active before, not now). newly active is not the same as newly registered": "(قبلاً فعال، الان نه). «تازه‌فعال» با «تازه‌ثبت‌نام‌شده» یکی نیست",
+  "(active before, not now)": "(قبلاً فعال، الان نه)",
+  "newly active is not the same as newly registered": "«تازه‌فعال» با «تازه‌ثبت‌نام‌شده» یکی نیست",
+  "retained": "ماندگار",
+  "churned": "ریزش‌کرده",
+  "prior active": "فعالِ ماه قبل",
+  "the month before": "ماه قبل",
+  "current active": "فعالِ این ماه",
+  "net change": "تغییر خالص",
+  "where did last month's users go, and where did this month's come from?": "کاربران ماه قبل کجا رفتند و کاربران این ماه از کجا آمدند؟",
+  "users active the month before,": "کاربرِ فعال در ماه قبل،",
+  "were active again and": "دوباره فعال شدند و",
+  "were not": "نشدند",
+  "of this month's users were not active the month before": "از کاربران این ماه، ماه قبل فعال نبودند",
+  "prior − inactive + newly active = current": "ماه قبل − غیرفعال‌شده + تازه‌فعال = این ماه",
+  "activity inside the month": "فعالیت درون ماه",
+  "days 1–7, 8–14, 15–21, 22–28, 29–end · not rolling wau, not iso weeks": "روزهای ۱–۷، ۸–۱۴، ۱۵–۲۱، ۲۲–۲۸، ۲۹–آخر · نه WAU غلتان، نه هفته‌های ISO",
+  "what if retention or inflow were higher?": "اگر ماندگاری یا ورودی بیشتر بود چه می‌شد؟",
+  "sensitivity analysis on a complete month · not a forecast, not causal": "تحلیل حساسیت روی یک ماه کامل · نه پیش‌بینی، نه علّی",
+  "retention lift": "افزایش ماندگاری",
+  "newly-active inflow lift": "افزایش ورودیِ تازه‌فعال‌ها",
+  "extra users": "کاربر اضافه",
+  "scenario mau": "MAU سناریو",
+  "other parts held fixed; no overlap between the two lifts": "بقیه‌ی اجزا ثابت نگه داشته شده‌اند؛ دو افزایش با هم هم‌پوشانی ندارند",
+  "every month": "همه‌ی ماه‌ها",
+  "a partial month's change is not shown: it would compare part of a month with a whole one": "تغییرِ ماهِ ناقص نشان داده نمی‌شود: یعنی مقایسه‌ی بخشی از یک ماه با یک ماه کامل",
+  "avg dau": "میانگین DAU",
+  "how many users are entering, and how far do they get?": "چند کاربر وارد می‌شوند و تا کجا پیش می‌روند؟",
+  "the journey from registration to a first order": "مسیر از ثبت‌نام تا اولین سفارش",
+  "only the steps pulse can measure carry a number; the others say what they would need": "فقط مرحله‌هایی که PULSE می‌تواند بسنجد عدد دارند؛ بقیه می‌گویند چه چیزی لازم دارند",
+  "candidate new ids are a proxy from the id range, not registrations": "شناسه‌های جدیدِ نامزد یک شاخص جایگزین از بازه‌ی شناسه‌هاست، نه ثبت‌نام",
+  "registered account": "حساب ثبت‌نام‌شده",
+  "needs the account source; pulse does not read it": "منبع حساب لازم است؛ PULSE آن را نمی‌خواند",
+  "first observed active": "اولین فعالیتِ دیده‌شده",
+  "candidate new ids: active users above last month's top id (proxy)": "شناسه‌های جدیدِ نامزد: کاربران فعال با شناسه‌ی بالاتر از بیشترین شناسه‌ی ماه قبل (شاخص جایگزین)",
+  "needs an activation event defined per user": "رویداد فعال‌سازیِ تعریف‌شده برای هر کاربر لازم است",
+  "first purchase": "اولین خرید",
+  "needs first-ever order history per customer": "تاریخچه‌ی اولین سفارشِ هر مشتری لازم است",
+  "no conversion rate between steps is shown: they are not one deduplicated cohort": "نرخ تبدیل بین مرحله‌ها نشان داده نمی‌شود: یک کوهورتِ یکتاشده نیستند",
+  "candidate new active ids per month": "شناسه‌های فعالِ جدیدِ نامزد در هر ماه",
+  "active users with an id above last month's highest id (l, h] · proxy · outlined = partial month": "کاربران فعال با شناسه‌ی بالاتر از بیشترین شناسه‌ی ماه قبل (L, H] · شاخص جایگزین · خط دور = ماه ناقص",
+  "how far can this proxy be trusted?": "تا چه حد می‌شود به این شاخص جایگزین اعتماد کرد؟",
+  "id-boundary checks behind each month": "بررسی‌های مرز شناسه پشتِ هر ماه",
+  "id boundaries of": "مرزهای شناسه‌ی",
+  "the highest id seen on a month's last day is not the highest id allocated: gaps, late first activity and incomplete days bias it": "بیشترین شناسه‌ی دیده‌شده در روز آخر ماه همان بیشترین شناسه‌ی تخصیص‌یافته نیست: شکاف‌ها، اولین فعالیتِ دیرهنگام و روزهای ناقص آن را سوگیرانه می‌کنند",
+  "“id span coverage” is observed candidates over the id span, not registration completeness": "«پوشش بازه‌ی شناسه» یعنی نامزدهای دیده‌شده تقسیم بر بازه‌ی شناسه، نه کامل‌بودنِ ثبت‌نام",
+  "last complete month:": "آخرین ماه کامل:",
+  "candidates,": "نامزد،",
+  "a day, normalized change": "در روز، تغییرِ نرمال‌شده",
+  "create_account_confirm with user_id null or ≤ 0, per platform · last 90 days · an event signal, not registrations": "⁦create_account_confirm⁩ با ⁦user_id⁩ تهی یا ≤ ۰، به تفکیک پلتفرم · ۹۰ روز اخیر · سیگنال رویداد، نه ثبت‌نام",
+  "identity health →": "سلامت هویت ←",
+  "advanced diagnostics · id boundaries and monthly candidates": "عیب‌یابی پیشرفته · مرزهای شناسه و نامزدهای ماهانه",
+  "lower (excl.)": "پایین (بدون خود)",
+  "upper (incl.)": "بالا (با خود)",
+  "prior overlap": "هم‌پوشانی با قبل",
+  "id span": "بازه‌ی شناسه",
+  "per day": "در روز",
+  "mom (norm.)": "ماه‌به‌ماه (نرمال)",
+  "are users coming back month after month?": "آیا کاربران ماه‌به‌ماه برمی‌گردند؟",
+  "retention here is month to month: the share of one month's active users who are active again the next month": "ماندگاری این‌جا ماه‌به‌ماه است: سهم کاربران فعالِ یک ماه که ماه بعد دوباره فعال‌اند",
+  "the cohorts below follow each month's new people into the months after": "کوهورت‌های زیر افراد جدیدِ هر ماه را در ماه‌های بعد دنبال می‌کنند",
+  "month-to-month retention": "ماندگاری ماه‌به‌ماه",
+  "returned so far": "تا الان برگشته‌اند",
+  "back after a gap": "بازگشته پس از وقفه",
+  "needs 90 days of history": "۹۰ روز تاریخچه لازم است",
+  "new users back next month": "کاربران جدیدی که ماه بعد برگشتند",
+  "needs a complete month after a cohort": "یک ماه کامل بعد از کوهورت لازم است",
+  "how has month-to-month retention moved?": "ماندگاری ماه‌به‌ماه چطور تغییر کرده است؟",
+  "complete months solid · the month in progress dashed": "ماه‌های کامل توپُر · ماهِ در جریان خط‌چین",
+  "the lifecycle, in words": "چرخه‌ی عمر، به زبان ساده",
+  "a model of the stages · not a measured distribution": "مدلی از مرحله‌ها · نه یک توزیع اندازه‌گیری‌شده",
+  "first observed": "اولین مشاهده",
+  "the first month an identity is seen active in the stored history": "اولین ماهی که یک هویت در تاریخچه‌ی ذخیره‌شده فعال دیده می‌شود",
+  "active this month and the month before": "فعال در این ماه و ماه قبل",
+  "not yet active": "هنوز فعال نشده",
+  "active last month, not seen yet in a month still in progress": "ماه قبل فعال، هنوز در ماهِ در جریان دیده نشده",
+  "active last month, not active in a complete month. not permanent churn": "ماه قبل فعال، در یک ماه کامل فعال نبوده. ریزشِ دائمی نیست",
+  "active last month, not active in a complete month": "ماه قبل فعال، در یک ماه کامل فعال نبوده",
+  "not permanent churn": "ریزشِ دائمی نیست",
+  "seen in the 90 days before, not last month, and active again now": "در ۹۰ روز قبل دیده شده، ماه قبل نه، و الان دوباره فعال است",
+  "cohort retention": "ماندگاری کوهورت",
+  "new active users of each month, and the share of them seen again in the months after": "کاربران فعالِ جدیدِ هر ماه و سهمی از آن‌ها که در ماه‌های بعد دوباره دیده شدند",
+  "same numbers as growth accounting; only the cohorts and back after a gap are computed from the daily sketches": "همان عددهای حسابداری رشد؛ فقط کوهورت‌ها و «بازگشته پس از وقفه» از اسکچ‌های روزانه محاسبه می‌شوند",
+  "first seen in": "اولین بار دیده‌شده در",
+  "new people": "افراد جدید",
+  "new = seen in the month and not in the": "جدید = در این ماه دیده شده و در",
+  "so someone back after a longer break counts as new": "پس کسی که بعد از وقفه‌ی طولانی‌تر برگردد جدید حساب می‌شود",
+  "rates are about ±2 to 3 points": "نرخ‌ها حدود ±۲ تا ۳ واحد خطا دارند",
+  "dashed = a month that is not complete, so the share can still rise": "خط‌چین = ماهی که کامل نیست، پس سهم هنوز می‌تواند بالا برود",
+  "how many unique customers buy, and how often?": "چند مشتری یکتا خرید می‌کنند و هر چند وقت یک بار؟",
+  "one customer can place many orders:": "یک مشتری می‌تواند چند سفارش بدهد:",
+  "unique buyers ≠ orders": "خریداران یکتا ≠ سفارش‌ها",
+  ", and orders per buyer = net orders / net buyers of the same day": "، و سفارش به ازای هر خریدار = سفارش خالص ÷ خریداران خالصِ همان روز",
+  "daily net buyers": "خریداران خالص روزانه",
+  "daily net orders": "سفارش خالص روزانه",
+  "orders per buyer": "سفارش به ازای هر خریدار",
+  "same day, same population": "همان روز، همان جمعیت",
+  "monthly unique buyers": "خریداران یکتای ماهانه",
+  "monthly buyers / mau · descriptive": "خریداران ماهانه ÷ MAU · توصیفی",
+  "daily net buyers and net orders": "خریداران خالص و سفارش خالص روزانه",
+  "last 90 days · gaps are unpublished days": "۹۰ روز اخیر · جاهای خالی روزهای منتشرنشده‌اند",
+  "show frequency": "نمایش تکرار خرید",
+  "buyers against active users": "خریداران در برابر کاربران فعال",
+  ". shown as two aligned bars, not a funnel: the buyer set is not proven to sit inside the active set": ". به‌صورت دو میله‌ی هم‌تراز نشان داده می‌شود، نه قیف: ثابت نشده که مجموعه‌ی خریداران داخل مجموعه‌ی فعال‌ها باشد",
+  "union of daily sketches · outlined = partial month": "اجتماع اسکچ‌های روزانه · خط دور = ماه ناقص",
+  "new, repeat and returning buyers": "خریداران جدید، تکراری و بازگشتی",
+  "monthly buyers, split by when they last bought": "خریداران ماهانه، به تفکیک آخرین زمان خرید",
+  "no net order in the": "هیچ سفارش خالصی در",
+  "days before the month. not proof of a first-ever order": "روزِ پیش از این ماه. دلیلِ اولین سفارشِ عمر نیست",
+  "days before the month": "روزِ پیش از این ماه",
+  "not proof of a first-ever order": "دلیلِ اولین سفارشِ عمر نیست",
+  "also bought in the month before": "ماه قبل هم خرید کرده‌اند",
+  "bought in those": "در آن",
+  "days, but not in the month before": "روز خرید کرده‌اند، اما ماه قبل نه",
+  "* some days of the month are not in yet": "* داده‌ی برخی روزهای ماه هنوز نرسیده است",
+  "daily buyers are exact distinct customers": "خریداران روزانه، مشتریان یکتای دقیق‌اند",
+  "monthly buyers are a falcon hyperloglog estimate over the daily buyer sketches (not a sum of days)": "خریداران ماهانه برآورد HyperLogLog فالکون روی اسکچ‌های روزانه‌ی خریداران است (نه جمع روزها)",
+  "penetration = monthly buyers / mau: buyers come from orders, mau from app events; the two identities are not certified to match, so read it as a descriptive ratio": "نفوذ = خریداران ماهانه ÷ MAU: خریداران از سفارش‌ها می‌آیند و MAU از رویدادهای اپ؛ تطابق این دو هویت تأیید نشده، پس آن را یک نسبت توصیفی بخوانید",
+  "net buyers": "خریداران خالص",
+  "buyers": "خریداران",
+  "new": "جدید",
+  "repeat": "تکراری",
+  "returning": "بازگشتی",
+  "penetration": "نفوذ",
+  "vs before": "نسبت به قبل",
+  "vs week": "نسبت به هفته",
+  "reference v1": "مرجع V1",
+  "vs the period before": "نسبت به دوره‌ی قبل",
+  "· click any card, city or cell to dig in.": "· برای جزئیات روی هر کارت، شهر یا خانه کلیک کنید.",
+  "click any card, city or cell to dig in": "برای جزئیات روی هر کارت، شهر یا خانه کلیک کنید",
+  "through the day": "در طول روز",
+  "supply and orders over time": "عرضه و سفارش در طول زمان",
+  "tehran time": "به وقت تهران",
+  "hatched bands are half hours without a verified capture: shown as gaps, never as zero": "نوارهای هاشورخورده نیم‌ساعت‌هایی‌اند که ثبت تأییدشده ندارند: خالی نشان داده می‌شوند، هرگز صفر",
+  "30 min": "۳۰ دقیقه",
+  "which places have their vendors open, and when": "فروشنده‌های کدام مکان‌ها و چه زمانی باز هستند",
+  "when cities have vendors open": "شهرها چه زمانی فروشنده‌ی باز دارند",
+  "click a row or cell to open that city": "برای باز کردن آن شهر روی ردیف یا خانه کلیک کنید",
+  "mean of each half hour over the measured days": "میانگین هر نیم‌ساعت در روزهای اندازه‌گیری‌شده",
+  "per vendor": "به ازای هر فروشنده",
+  "click a city to open its areas": "برای دیدن محله‌ها روی شهر کلیک کنید",
+  "names are candidates matched by city id (unverified)": "نام‌ها نامزدهایی‌اند که با شناسه‌ی شهر تطبیق داده شده‌اند (تأییدنشده)",
+  "export csv": "خروجی CSV",
+  "supply × demand": "عرضه × تقاضا",
+  "where supply and orders moved together": "جاهایی که عرضه و سفارش با هم حرکت کردند",
+  "where supply and demand moved together": "جاهایی که عرضه و تقاضا با هم حرکت کردند",
+  "supply against orders": "عرضه در برابر سفارش",
+  "vendors that took orders vs net orders, change vs the period before on the half hours in both periods": "فروشنده‌های دارای سفارش در برابر سفارش خالص؛ تغییر نسبت به دوره‌ی قبل روی نیم‌ساعت‌های مشترک دو دوره",
+  "bubble size is net orders": "اندازه‌ی حباب = سفارش خالص",
+  "with orders": "دارای سفارش",
+  "orders per vendor": "سفارش به ازای هر فروشنده",
+  "how net orders spread over vendors": "سفارش خالص چطور بین فروشنده‌ها پخش شده است",
+  "vendors by their net orders in the range (vendors with no net order are left out)": "فروشنده‌ها بر اساس سفارش خالصشان در این بازه (فروشنده‌های بدون سفارش خالص کنار گذاشته شده‌اند)",
+  "concentration and idle supply": "تمرکز و عرضه‌ی بیکار",
+  "top vendors by net orders in a day": "فروشنده‌های برتر بر اساس سفارش خالص در یک روز",
+  "best single day in the range; click to open the vendor's city": "بهترین روزِ بازه؛ برای باز کردن شهر فروشنده کلیک کنید",
+  "why vendors are not active": "چرا فروشنده‌ها فعال نیستند",
+  "active vendors": "فروشنده‌های فعال",
+  "availability %": "دسترس‌پذیری ٪",
+  "mean each": "میانگین هر",
+  "top 10% at least": "۱۰٪ برتر دست‌کم",
+  "active vendors that took an order in the half hour": "فروشنده‌های فعالی که در آن نیم‌ساعت سفارش گرفتند",
+  "· best day": "· بهترین روز",
+  "net in range": "سفارش خالص در بازه",
+  "from scheduled to active": "از برنامه‌دار تا فعال",
+  "scheduled now": "الان برنامه‌دار",
+  "excluded by status or flags": "کنارگذاشته به‌خاطر وضعیت یا پرچم",
+  "vms offline": "VMS آفلاین",
+  "unknown connectivity": "اتصال نامعلوم",
+  "who counts as open: reference rule (v1) vs new rule (v2)": "چه کسی باز حساب می‌شود: قاعده‌ی مرجع (V1) در برابر قاعده‌ی جدید (V2)",
+  "average per measured half hour": "میانگین هر نیم‌ساعتِ اندازه‌گیری‌شده",
+  "v1 is the official count; v2 is a candidate being tested": "V1 شمارش رسمی است؛ V2 نامزدی در حال آزمایش است",
+  "open by both rules": "باز طبق هر دو قاعده",
+  "open by v1 only": "فقط طبق V1 باز",
+  "open by v1": "باز طبق V1",
+  "official count": "شمارش رسمی",
+  "new rule": "قاعده‌ی جدید",
+  "open, status active": "باز، وضعیت ACTIVE",
+  "v1 open, status exactly active": "طبق V1 باز، وضعیت دقیقاً ACTIVE",
+  "unknown statuses": "وضعیت‌های نامعلوم",
+  "not in the known list": "در فهرست شناخته‌شده نیست",
+  "what the scheduled vendors look like": "فروشنده‌های برنامه‌دار چه وضعی دارند",
+  "city scope only (not narrowed by area or vendor type)": "فقط در سطح شهر (بدون محدود کردن به محله یا نوع فروشنده)",
+  "order inform": "اطلاع‌رسانی سفارش",
+  "active ·": "فعال ·",
+  "biggest moves in vendors that took orders": "بیشترین تغییر در فروشنده‌های دارای سفارش",
+  "without a comparison": "بدون مقایسه",
+  "supply and orders up": "عرضه و سفارش بالا",
+  "fewer vendors, more orders": "فروشنده‌ی کمتر، سفارش بیشتر",
+  "more vendors, fewer orders": "فروشنده‌ی بیشتر، سفارش کمتر",
+  "supply and orders down": "عرضه و سفارش پایین",
+  "half hour": "نیم‌ساعت",
+  "vendors due to be open were open": "از فروشنده‌هایی که باید باز می‌بودند باز بودند",
+  "availability rate": "نرخ دسترس‌پذیری",
+  "active ÷ eligible, summed over measured half hours": "فعال ÷ واجد شرایط، جمع روی نیم‌ساعت‌های اندازه‌گیری‌شده",
+  "active ÷ scheduled, summed over measured half hours": "فعال ÷ برنامه‌دار، جمع روی نیم‌ساعت‌های اندازه‌گیری‌شده",
+  "total vendors": "کل فروشنده‌ها",
+  "scheduled vendors": "فروشنده‌های برنامه‌دار",
+  "of all vendors": "از کل فروشنده‌ها",
+  "eligible vendors": "فروشنده‌های واجد شرایط",
+  "of scheduled": "از برنامه‌دارها",
+  "eligible but offline": "واجد شرایط اما آفلاین",
+  "· today provisional": "· امروز موقت",
+  "net orders per active vendor": "سفارش خالص هر فروشنده‌ی فعال",
+  "per vendor-hour ·": "به ازای هر فروشنده‌-ساعت ·",
+  "covered half hours": "نیم‌ساعت پوشش‌داده‌شده",
+  "transacting vendors": "فروشنده‌های دارای تراکنش",
+  "net orders each ·": "سفارش خالص برای هرکدام ·",
+  "of facts": "از داده‌ها",
+  "of net orders came from active vendors": "از سفارش خالص از فروشنده‌های فعال آمده است",
+  "on matched half hours only.": "فقط روی نیم‌ساعت‌های متناظر.",
+  "on matched half hours only": "فقط روی نیم‌ساعت‌های متناظر",
+  "vendor-area conversion rate": "نرخ تبدیل فروشنده‌-محله",
+  "most active vendors": "بیشترین فروشنده‌ی فعال",
+  "cities, average per half hour": "شهر، میانگین هر نیم‌ساعت",
+  "fewest active vendors": "کمترین فروشنده‌ی فعال",
+  "cities with at least one active vendor": "شهرهایی که دست‌کم یک فروشنده‌ی فعال دارند",
+  "most net orders per vendor": "بیشترین سفارش خالص هر فروشنده",
+  "net orders ÷ active vendors (≥ 20 active)": "سفارش خالص ÷ فروشنده‌ی فعال (≥ ۲۰ فعال)",
+  "fewest net orders per vendor": "کمترین سفارش خالص هر فروشنده",
+  "lowest availability": "کمترین دسترس‌پذیری",
+  "active ÷ eligible (≥ 20 active)": "فعال ÷ واجد شرایط (≥ ۲۰ فعال)",
+  "active ÷ scheduled (≥ 20 active)": "فعال ÷ برنامه‌دار (≥ ۲۰ فعال)",
+  "most vendors offline": "بیشترین فروشنده‌ی آفلاین",
+  "eligible but vms offline, average": "واجد شرایط اما VMS آفلاین، میانگین",
+  "net / active": "خالص ÷ فعال",
+  "show all": "نمایش همه",
+  "net per active vendor": "خالص به ازای هر فروشنده‌ی فعال",
+  "active vendors (avg)": "فروشنده‌ی فعال (میانگین)",
+  "eligible (avg)": "واجد شرایط (میانگین)",
+  "vendors with orders (avg)": "فروشنده‌ی دارای سفارش (میانگین)",
+  "scheduled (avg)": "برنامه‌دار (میانگین)",
+  "both fell · matched half hours only": "هر دو افتادند · فقط نیم‌ساعت‌های متناظر",
+  "possible lower utilisation · matched half hours only": "احتمالِ بهره‌وری کمتر · فقط نیم‌ساعت‌های متناظر",
+  "growth on both sides · matched half hours only": "رشد در هر دو سو · فقط نیم‌ساعت‌های متناظر",
+  "possible supply pressure · matched half hours only": "احتمالِ فشار روی عرضه · فقط نیم‌ساعت‌های متناظر",
+  "v2 is experimental": "V2 آزمایشی است",
+  "it also counts vendors that answer over http while their vms is offline, so it can call a vendor active that cannot take an order": "فروشنده‌هایی را هم که با VMS آفلاین از راه HTTP پاسخ می‌دهند حساب می‌کند، پس ممکن است فروشنده‌ای را فعال بداند که نمی‌تواند سفارش بگیرد",
+  "use v1 for decisions": "برای تصمیم‌گیری از V1 استفاده کنید",
+  "candidate v2": "نامزد V2",
+  "scheduled now (v2)": "الان برنامه‌دار (V2)",
+  "not status active or flags": "وضعیت غیر ACTIVE یا پرچم‌دار",
+  "eligible (v2)": "واجد شرایط (V2)",
+  "not online and not http": "نه آنلاین، نه HTTP",
+  "active (v2)": "فعال (V2)",
+  "open = vms online or orders over http ·": "باز = VMS آنلاین یا سفارش از راه HTTP ·",
+  "all three": "هر سه",
+  "no vendor scheduled, or not measured": "فروشنده‌ی برنامه‌داری نیست، یا اندازه‌گیری نشده",
+  "show every half hour": "نمایش همه‌ی نیم‌ساعت‌ها",
+  "vms not online, no http": "VMS آنلاین نیست، HTTP هم نه",
+  "how open vendors receive orders": "فروشنده‌های باز چطور سفارش می‌گیرند",
+  "average per measured half hour. each vendor counts once": "میانگین هر نیم‌ساعتِ اندازه‌گیری‌شده. هر فروشنده یک بار حساب می‌شود",
+  "each vendor counts once": "هر فروشنده یک بار حساب می‌شود",
+  "vms online": "VMS آنلاین",
+  "http only": "فقط HTTP",
+  "vms online or http": "VMS آنلاین یا HTTP",
+  "not open": "باز نیست",
+  "scheduled, neither of the two": "برنامه‌دار، هیچ‌کدام از این دو",
+  "open through http only": "باز فقط از راه HTTP",
+  "of active · the rest are vms online": "از فعال‌ها · بقیه VMS آنلاین‌اند",
+  "scheduled but not open": "برنامه‌دار اما بسته",
+  "compares complete days only": "فقط روزهای کامل را مقایسه می‌کند",
+  "most vendors not open": "بیشترین فروشنده‌ی بسته",
+  "scheduled but not open, average": "برنامه‌دار اما بسته، میانگین",
+  "scheduled, not open": "برنامه‌دار، بسته",
+  "vendors": "فروشنده‌ها",
+  "eligible": "واجد شرایط",
+  "scheduled": "برنامه‌دار",
+  "active": "فعال",
+  "offline": "آفلاین",
+  "why a day moved in every city, and the orders of any range": "چرا یک روز در هر شهر تغییر کرد، و سفارش‌های هر بازه",
+  "why a day moved": "چرا یک روز تغییر کرد",
+  "orders by date range": "سفارش‌ها بر اساس بازه‌ی تاریخ",
+  "vs 4-week mean": "نسبت به میانگین ۴ هفته",
+  "all day": "کل روز",
+  "all provinces": "همه‌ی استان‌ها",
+  "all results": "همه‌ی نتیجه‌ها",
+  "any cause": "هر علتی",
+  "any weather": "هر وضع هوایی",
+  "cities ·": "شهر ·",
+  "check delivery limits and couriers there first": "اول محدودیت‌های ارسال و پیک‌ها را آن‌جا بررسی کنید",
+  "abnormal drops": "افت‌های غیرعادی",
+  "province colour: change in net orders": "رنگ استان: تغییر سفارش خالص",
+  "bubble: orders gained (green) or lost (red)": "حباب: سفارش به‌دست‌آمده (سبز) یا ازدست‌رفته (قرمز)",
+  "click provinces to filter, a city to open it": "برای فیلتر روی استان‌ها و برای باز کردن شهر روی آن کلیک کنید",
+  "where the orders went": "سفارش‌ها کجا رفتند",
+  "net orders gained or lost at each part of the funnel": "سفارش خالصِ به‌دست‌آمده یا ازدست‌رفته در هر بخش قیف",
+  "basket to payment": "سبد تا پرداخت",
+  "paid, not completed": "پرداخت‌شده‌ی ناتمام",
+  "more in cities whose funnel has an empty stage": "بیشتر در شهرهایی که قیفشان مرحله‌ی خالی دارد",
+  "wet and dry cities": "شهرهای بارانی و خشک",
+  "judged cities of the whole country, 1 mm or more counts as wet": "شهرهای بررسی‌شده‌ی کل کشور؛ ۱ میلی‌متر یا بیشتر بارانی حساب می‌شود",
+  "fell abnormally": "افت غیرعادی داشتند",
+  "valid sessions × vendors × net orders": "سشن معتبر × فروشنده × سفارش خالص",
+  "vendors with an order fall when orders fall, so fewer vendors can be the result of the drop, not its cause": "وقتی سفارش کم شود فروشنده‌های دارای سفارش هم کم می‌شوند، پس کمتر بودن فروشنده‌ها می‌تواند نتیجه‌ی افت باشد، نه علت آن",
+  "vendors online": "فروشنده‌ی آنلاین",
+  "vendors with an order": "فروشنده‌ی دارای سفارش",
+  "net orders up": "سفارش خالص بالا",
+  "net orders down": "سفارش خالص پایین",
+  "moved the most orders": "بیشترین جابه‌جایی سفارش",
+  "the whole market shrank": "کل بازار کوچک شد",
+  "rain or snow": "باران یا برف",
+  "when it happened": "چه زمانی اتفاق افتاد",
+  "every abnormal city: drops first, then rises, largest first": "همه‌ی شهرهای غیرعادی: اول افت‌ها، بعد رشدها، بزرگ‌ترها اول",
+  "percent change of the hour's net orders": "درصد تغییر سفارش خالص آن ساعت",
+  "every city": "همه‌ی شهرها",
+  "click a heading to sort, a city to see its day": "برای مرتب‌سازی روی سرستون و برای دیدن روزِ یک شهر روی آن کلیک کنید",
+  "rain, snow": "باران، برف",
+  "check first": "اول بررسی کنید",
+  "abnormal drop": "افت غیرعادی",
+  "worst from": "بدترین از",
+  "· abnormal drop": "· افت غیرعادی",
+  "· too few orders": "· سفارش خیلی کم",
+  "too few orders": "سفارش خیلی کم",
+  "fewer vendors carried more orders: watch capacity": "فروشنده‌ی کمتر سفارش بیشتری را جابه‌جا کرد: مراقب ظرفیت باشید",
+  "compare with": "مقایسه با",
+  "total of the range": "جمع بازه",
+  "mean per day": "میانگین روزانه",
+  "against the mean": "در برابر میانگین",
+  "the mean is over": "میانگین روی",
+  "complete days": "روز کامل",
+  "why did": "چرا",
+  "move?": "تغییر کرد؟",
+  "day by day": "روزبه‌روز",
+  "the compared day is highlighted, days still incomplete are pale": "روزِ مقایسه‌شده پررنگ است و روزهای هنوز ناقص کم‌رنگ",
+  "click a bar to compare that day": "برای مقایسه‌ی آن روز روی میله کلیک کنید",
+  "click cities to see only them above; click again to take one out": "برای دیدن فقط چند شهر در بالا روی آن‌ها کلیک کنید؛ کلیک دوباره آن را حذف می‌کند",
+  "share of net": "سهم از خالص",
+  "net per day": "خالص روزانه",
+  "gross per day": "ناخالص روزانه",
+  "net against mean": "خالص در برابر میانگین",
+  "home carousels and deal offers, from seen to ordered": "کاروسل‌های خانه و پیشنهادهای ویژه، از دیده‌شدن تا سفارش",
+  "deal offers": "پیشنهادهای ویژه",
+  "deal offer": "پیشنهاد ویژه",
+  "sessions that saw one": "سشن‌هایی که یکی را دیدند",
+  "sessions they brought": "سشن‌هایی که آوردند",
+  "net orders ÷ sessions brought": "سفارش خالص ÷ سشن‌های آورده‌شده",
+  "came through": "از این مسیر آمدند",
+  "/ 1k seen": "در هر ۱هزار دیده‌شده",
+  "all promotions": "همه‌ی پروموشن‌ها",
+  "ordered (net)": "سفارش‌داده (خالص)",
+  "daily cr": "CR روزانه",
+  "no click event": "بدون رویداد کلیک",
+  "colour = clicks (log scale): dark green the most, through yellow, to red the fewest": "رنگ = کلیک (مقیاس لگاریتمی): سبز تیره بیشترین، بعد زرد، تا قرمز کمترین",
+  "impression sessions (daily average)": "سشن‌های Impression (میانگین روزانه)",
+  "thinking…": "در حال فکر کردن…",
+  "where conversion dropped, ranked by lost orders": "جاهایی که نرخ تبدیل افتاد، به ترتیب سفارشِ ازدست‌رفته",
+  "4 weeks": "۴ هفته",
+  "1 week": "۱ هفته",
+  "testing every combination…": "در حال آزمودن همه‌ی ترکیب‌ها…",
+  "forecast (seasonal naive), 10th to 90th percentile of past errors at each horizon": "پیش‌بینی (ساده‌ی فصلی)، صدک ۱۰ تا ۹۰ خطاهای گذشته در هر افق",
+  "secure your account": "از حسابتان محافظت کنید",
+  "set up two-factor sign-in": "راه‌اندازی ورود دومرحله‌ای",
+  "falcon asks for a code from an app on your phone each time you sign in, so a password alone can never open your account": "فالکون هر بار که وارد می‌شوید کدی از یک اپ روی گوشی‌تان می‌خواهد، پس رمز عبور به‌تنهایی هرگز حسابتان را باز نمی‌کند",
+  "install an authenticator app": "یک اپ احراز هویت نصب کنید",
+  "google authenticator is free:": "Google Authenticator رایگان است:",
+  ". microsoft authenticator, 1password or any other totp app works too": ". Microsoft Authenticator، 1Password یا هر اپ TOTP دیگری هم کار می‌کند",
+  "scan the qr code": "کد QR را اسکن کنید",
+  "in the app, tap": "در اپ، روی",
+  "and then": "و سپس",
+  "scan a qr code": "Scan a QR code",
+  "confirm and save recovery codes": "تأیید و ذخیره‌ی کدهای بازیابی",
+  "type the code the app shows, then keep your recovery codes somewhere safe": "کدی را که اپ نشان می‌دهد وارد کنید، بعد کدهای بازیابی را جای امنی نگه دارید",
+  "i have the app — continue": "اپ را دارم — ادامه",
+  "← sign in with a different account": "ورود با حساب دیگر →",
+  "preparing…": "در حال آماده‌سازی…",
+  "scan this qr code": "این کد QR را اسکن کنید",
+  "point your authenticator app's camera at the code": "دوربین اپ احراز هویت را روی کد بگیرید",
+  "it adds a falcon entry that shows a new 6-digit code every 30 seconds": "یک ورودی «Falcon» اضافه می‌شود که هر ۳۰ ثانیه یک کد ۶رقمی تازه نشان می‌دهد",
+  "can't scan?": "نمی‌توانید اسکن کنید؟",
+  "enter a setup key": "Enter a setup key",
+  "in the app and type:": "را در اپ بزنید و این را وارد کنید:",
+  "time-based,": "مبتنی بر زمان،",
+  "digits,": "رقم،",
+  "next — enter a code": "بعدی — وارد کردن کد",
+  "← back": "بازگشت →",
+  "verify the app": "تأیید اپ",
+  "type the 6-digit code your app shows for falcon": "کد ۶رقمی‌ای را که اپ برای Falcon نشان می‌دهد وارد کنید",
+  "new code in": "کد تازه تا",
+  "← show the qr code again": "نمایش دوباره‌ی کد QR →",
+  "verifying…": "در حال تأیید…",
+  "authenticator linked": "اپ احراز هویت وصل شد",
+  "one more step: your recovery codes": "یک قدم دیگر: کدهای بازیابی",
+  "recovery codes": "کدهای بازیابی",
+  "save your recovery codes": "کدهای بازیابی را ذخیره کنید",
+  "if you lose your phone, each of these codes lets you sign in once": "اگر گوشی‌تان گم شود، با هرکدام از این کدها یک بار می‌توانید وارد شوید",
+  "they are shown only now — falcon stores them only in a form it cannot read back": "فقط همین حالا نشان داده می‌شوند — فالکون آن‌ها را به شکلی نگه می‌دارد که خودش هم نمی‌تواند دوباره بخواند",
+  "copy all": "کپی همه",
+  "download .txt": "دانلود ‎.txt",
+  "i saved these codes in a safe place": "این کدها را جای امنی ذخیره کردم",
+  "i saved them — continue": "ذخیره کردم — ادامه",
+  "all set": "همه‌چیز آماده است",
+  "two-factor sign-in is on": "ورود دومرحله‌ای روشن شد",
+  "from now on falcon asks for a code from your app after your password": "از این به بعد فالکون بعد از رمز عبور، کدی از اپ شما می‌خواهد",
+  "you can replace the app or get new recovery codes in account › security": "می‌توانید اپ را عوض کنید یا کدهای بازیابی تازه را از «حساب › امنیت» بگیرید",
+  "open falcon": "باز کردن فالکون",
+  "two-factor sign-in": "ورود دومرحله‌ای",
+  "enter your code": "کدتان را وارد کنید",
+  "open your authenticator app and type the 6-digit code for falcon": "اپ احراز هویت را باز کنید و کد ۶رقمیِ Falcon را وارد کنید",
+  "lost your phone? use a recovery code": "گوشی‌تان گم شده؟ از کد بازیابی استفاده کنید",
+  "that code is not valid or was already used": "این کد معتبر نیست یا قبلاً استفاده شده",
+  "wait for the next code": "منتظر کد بعدی بمانید",
+  "identity confirmed": "هویت تأیید شد",
+  "opening falcon…": "در حال باز کردن فالکون…",
+  "validated": "اعتبارسنجی‌شده",
+  "acquisition": "جذب",
+  "latest complete": "آخرین کامل",
+  "· mtd": "· از ابتدای ماه",
+  "month before": "ماه قبل",
+  "stable": "ثابت",
+  "this period": "این دوره",
+  "inactive": "غیرفعال",
+  "all types": "همه‌ی نوع‌ها",
+  "off": "خاموش",
+  "participation": "مشارکت",
+  "auto": "خودکار",
+  "availability": "دسترس‌پذیری",
+  "heatmap": "هیت‌مپ",
+  "closed": "بسته",
+  "shown": "نمایش‌داده‌شده",
+  "vendors with orders change": "تغییر فروشنده‌های دارای سفارش",
+  "productivity": "بهره‌وری",
+  "transacting": "دارای تراکنش",
+  "falls": "افت‌ها",
+  "rises": "رشدها",
+  "open)": "باز)",
+  "any size": "هر اندازه",
+  "against": "در برابر",
+  "net / gross": "خالص / ناخالص",
+  "map": "نقشه",
+  "wet": "بارانی",
+  "dry": "خشک",
+  "fewer vendors, more traffic": "فروشنده‌ی کمتر، ترافیک بیشتر",
+  "supply and traffic up": "عرضه و ترافیک بالا",
+  "supply and traffic down": "عرضه و ترافیک پایین",
+  "more vendors, less traffic": "فروشنده‌ی بیشتر، ترافیک کمتر",
+  "down": "پایین",
+  "weather is the open-meteo model, not a station": "هوا از مدل Open-Meteo است، نه ایستگاه هواشناسی",
+  "the funnel says where orders were lost; weather and vendors are leads to check, not proof": "قیف می‌گوید سفارش‌ها کجا از دست رفتند؛ هوا و فروشنده‌ها سرنخ‌هایی برای بررسی‌اند، نه اثبات",
+  "carousels": "کاروسل‌ها",
+  "promotions": "پروموشن‌ها",
+  "promotion": "پروموشن",
+  "saw": "دیدند",
+  "ads": "تبلیغ‌ها",
+  "clicked": "کلیک کردند",
+  "depth": "عمق",
+  "single": "تکی",
+  "pairs": "دوتایی",
+  "triples": "سه‌تایی",
+  "four": "چهارتایی",
+  "tested": "آزموده‌شده",
+  "significant": "معنادار",
+  "drops": "افت‌ها",
+  "by dimension": "به تفکیک بُعد",
+  "lost / gained orders": "سفارش ازدست‌رفته / به‌دست‌آمده",
+  "shift": "شیفت",
+  "afternoon": "بعدازظهر",
+  "breakfast": "صبحانه",
+  "night": "شب",
+  "unknown": "نامعلوم",
+  "how to read this": "این را چطور بخوانیم",
+  "lost orders": "سفارش ازدست‌رفته",
+  "kept": "نگه داشته شد",
+  "(baseline conversion - conversion) x the day's sessions of the combination; negative = gained": "(نرخ تبدیل خط پایه − نرخ تبدیل) × سشن‌های آن ترکیب در روز؛ منفی = به‌دست‌آمده",
+  "shifts (tehran time):": "شیفت‌ها (به وقت تهران):",
+  "every finding is a hypothesis to check (a release, an outage, a logging change), not a proven cause": "هر یافته فرضیه‌ای برای بررسی است (یک انتشار، یک قطعی، یک تغییر در لاگ)، نه علتِ اثبات‌شده",
+  "all journeys together": "همه‌ی مسیرها با هم",
+  "the conversion change split over the five steps with shapley values, in orders on the day's traffic; the parts add up to the total": "تغییر نرخ تبدیل با مقادیر Shapley بین پنج مرحله تقسیم شده، بر حسب سفارش روی ترافیک همان روز؛ جمع اجزا برابر کل است",
+  "step split: the conversion is the product of the five step rates, so its change splits exactly over them (shapley values)": "تفکیک مرحله‌ها: نرخ تبدیل حاصل‌ضرب پنج نرخ مرحله است، پس تغییرش دقیقاً بین آن‌ها تقسیم می‌شود (مقادیر Shapley)",
+  "· logged by": "· ثبت‌شده توسط",
+  "conversion fell": "نرخ تبدیل افتاد",
+  "conversion rose": "نرخ تبدیل بالا رفت",
+  "session flow (sankey)": "جریان سشن‌ها (Sankey)",
+  "left": "خارج شدند",
+  "why net orders changed (waterfall)": "چرا سفارش خالص تغییر کرد (آبشاری)",
+  "before": "قبل",
+  "→ add to cart": "← افزودن به سبد",
+  "→ basket": "← سبد",
+  "→ checkout": "← پرداخت",
+  "→ close cart": "← Close Cart",
+  "→ gross orders": "← سفارش ناخالص",
+  "→ net orders": "← سفارش خالص",
+  "overall": "کلی",
+  "analysis": "تحلیل",
+  "all micro funnels": "همه‌ی ریزقیف‌ها",
+  "whole range": "کل بازه",
+  "changes are against the same days a week earlier": "تغییرها نسبت به همان روزها در هفته‌ی قبل‌اند",
+  "two conversion rates on this page, on purpose:": "این صفحه عمداً دو نرخ تبدیل دارد:",
+  "cr of clickers (below)": "CR کلیک‌کننده‌ها (پایین)",
+  "positive": "مثبت",
+  "opportunity score = traffic share × conversion gap × confidence": "امتیاز فرصت = سهم ترافیک × شکاف نرخ تبدیل × اطمینان",
+  "orders dropped during the incident and did not recover": "سفارش‌ها در جریان رخداد افتادند و برنگشتند",
+  "not back within the window": "در این بازه برنگشت",
+  "earlier weekdays": "روزهای مشابهِ هفته‌های قبل",
+  "checkout steps normal": "مرحله‌های پرداخت عادی‌اند",
+  "reached checkout": "به پرداخت رسیدند",
+  "submitted": "ارسال‌شده",
+  "submit → placed": "ارسال ← ثبت",
+  "time to submit (p90)": "زمان تا ارسال (p90)",
+  "time to place (p90)": "زمان تا ثبت (p90)",
+  "events reach rudderstack in batches a few seconds late, so a minute is the finest reliable grain": "رویدادها دسته‌ای و چند ثانیه دیرتر به RudderStack می‌رسند، پس یک دقیقه ریزترین دانه‌بندیِ قابل‌اتکاست",
+  "lost during": "ازدست‌رفته در جریان",
+  "recovered": "برگشته",
+  "net lost": "خالصِ ازدست‌رفته",
+  "fewer sessions started": "سشن‌های کمتری شروع شد",
+  "sessions that started converted less": "سشن‌هایی که شروع شدند کمتر تبدیل شدند",
+  "part of the loss did not come back": "بخشی از افت برنگشت",
+  "data complete": "داده کامل است",
+  "supertype": "Supertype",
+  "validated ·": "اعتبارسنجی‌شده ·",
+  "find a city": "جست‌وجوی شهر",
+  "vs last week": "نسبت به هفته‌ی گذشته",
+  "each release against the platforms it did not touch": "هر انتشار در برابر پلتفرم‌هایی که تغییر نکردند",
+  "log a release in the change log": "یک انتشار را در «تاریخچه‌ی تغییرات» ثبت کنید",
+  "funnel as a markov chain": "قیف به‌شکل زنجیره‌ی مارکوف",
+  "each row starts at one stage: the chance a session there reaches each later stage, and the chance it leaves before close cart": "هر ردیف از یک مرحله شروع می‌شود: احتمال اینکه سشنی در آن مرحله به هر مرحله‌ی بعدی برسد، و احتمال اینکه پیش از Close Cart خارج شود",
+  "darker = more likely": "تیره‌تر = محتمل‌تر",
+  "from ↓ · to →": "از ↓ · به ←",
+  "continue": "ادامه",
+  "leaves": "خروج",
+  "the cell right next to the diagonal is the stage's own conversion (same as the cards above); further cells multiply the steps in between": "خانه‌ی کنار قطر، نرخ تبدیلِ خودِ آن مرحله است (همان کارت‌های بالا)؛ خانه‌های دورتر حاصل‌ضربِ مرحله‌های میانی‌اند",
+  "band width is sessions; hover a band for its orders and cr": "پهنای نوار = سشن؛ برای دیدن سفارش و CR نشانگر را روی نوار ببرید",
+  "sessions with no entry click are left out of the shares": "سشن‌های بدون کلیک ورود در سهم‌ها حساب نمی‌شوند",
+  "no impression event is recorded for this funnel": "برای این قیف هیچ رویداد Impressionی ثبت نمی‌شود",
+  "breadcrumb · chain": "مسیر کلیک · زنجیره",
+  "active order": "سفارش فعال",
+  "sessions at each step, from impression to net orders": "سشن‌ها در هر مرحله، از Impression تا سفارش خالص",
+  "volume of the main steps, or the net-order conversion from impressions": "حجم مرحله‌های اصلی، یا نرخ تبدیل به سفارش خالص از Impressionها",
+  "today is left out until the day is over": "امروز تا تمام شدن روز کنار گذاشته می‌شود",
+  "cr = net orders / impression sessions": "CR = سفارش خالص ÷ سشن‌های Impression",
+  "sorted by close-cart sessions, highest first": "به ترتیب سشن‌های Close Cart، بیشترین اول",
+  "funnel cr (above)": "CR قیف (بالا)",
+  "which effects are real (forest plot)": "کدام اثرها واقعی‌اند (نمودار جنگلی)",
+  "each service's effect with its confidence interval: an interval that crosses zero is not a proven effect": "اثر هر سرویس با فاصله‌ی اطمینانش: بازه‌ای که از صفر عبور کند اثرِ اثبات‌شده نیست",
+  "effect and its interval (0 = no effect)": "اثر و بازه‌اش (۰ = بی‌اثر)",
+  "estimate [interval]": "برآورد [بازه]",
+  "green / red: the whole interval is above / below zero (a real gain or loss)": "سبز / قرمز: کل بازه بالا / پایین صفر است (سود یا زیانِ واقعی)",
+  "grey: the interval crosses zero, so the effect cannot be told apart from none": "خاکستری: بازه از صفر عبور می‌کند، پس اثر از «بی‌اثر» قابل تشخیص نیست",
+  "matching weekdays, while net order rate (net orders ÷ sessions) fell": "روزهای هم‌نام هفته، در حالی که نرخ سفارش خالص (سفارش خالص ÷ سشن) افتاد",
+  "check": "بررسی",
+  "page": "صفحه",
+  "bars = impression volume · line = cr of clickers (net ÷ first click)": "میله = حجم Impression · خط = CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک)",
+  "peak hour highlighted": "ساعت اوج پررنگ شده",
+  "weekday × hour heatmap": "هیت‌مپ روزِ هفته × ساعت",
+  "average impression sessions per weekday and hour (darker = busier)": "میانگین سشن‌های Impression برای هر روزِ هفته و ساعت (تیره‌تر = شلوغ‌تر)",
+  "close-cart rate": "نرخ Close Cart",
+  "hover a cell for its numbers": "برای دیدن عددها نشانگر را روی خانه ببرید",
+  "active cities": "شهرهای فعال",
+  "updated every saturday": "هر شنبه به‌روز می‌شود",
+  "all orders": "همه‌ی سفارش‌ها",
+  "one order a day": "یک سفارش در روز",
+  "at least one net order a day on average": "به‌طور میانگین دست‌کم یک سفارش خالص در روز",
+  "with traffic": "دارای ترافیک",
+  "at least one valid session": "دست‌کم یک سشن معتبر",
+  "traffic without orders": "ترافیک بدون سفارش",
+  "with valid sessions and no net order in the same period, by sessions": "با سشن معتبر و بدون سفارش خالص در همان دوره، به ترتیب سشن",
+  "the data does not say why": "داده دلیلش را نمی‌گوید",
+  "city × funnel step heatmap": "هیت‌مپ شهر × مرحله‌ی قیف",
+  "each cell: the city's conversion at that step": "هر خانه: نرخ تبدیلِ شهر در آن مرحله",
+  "network": "کل شبکه",
+  "all groups": "همه‌ی گروه‌ها",
+  "all grades": "همه‌ی درجه‌ها",
+  "all box status": "همه‌ی وضعیت‌های باکس",
+  "green": "سبز",
+  "yellow": "زرد",
+  "black": "سیاه",
+  "best cr (net)": "بهترین CR (خالص)",
+  "cr (net)": "CR (خالص)",
+  "ranked by cr": "به ترتیب CR",
+  "cr = net orders / valid sessions of that platform (the overall cr's rule)": "CR = سفارش خالص ÷ سشن‌های معتبرِ همان پلتفرم (همان قاعده‌ی CR کلی)",
+  "cr = net orders / valid sessions of that platform (fn_all_30m), the same rule as the overall cr and the funnels' platform cr": "CR = سفارش خالص ÷ سشن‌های معتبرِ همان پلتفرم (⁦fn_all_30m⁩)، همان قاعده‌ی CR کلی و CR پلتفرم در قیف‌ها",
+  "sessions are all sessions": "سشن‌ها یعنی همه‌ی سشن‌ها",
+  "provisional": "موقت",
+  "payment / order placement failing": "پرداخت / ثبت سفارش با خطا روبه‌روست",
+  "payment / order placement failed": "پرداخت / ثبت سفارش ناموفق بود",
+  "checkout stalled": "پرداخت متوقف شده",
+  "fewer users reached checkout": "کاربران کمتری به پرداخت رسیدند",
+  "checkout events": "رویدادهای پرداخت",
+  "start date": "تاریخ شروع",
+  "end date": "تاریخ پایان",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -2097,6 +2729,142 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Computed (.+?); data loaded through (.+?)$/i, (m, a, b) => `محاسبه در ${a}؛ داده تا ${b}`);
     r(/^Regime change \((.+?) SD of residual\)$/i, (m, a) => `تغییر رژیم (${a} انحراف معیارِ باقیمانده)`);
     r(/^(\S+) \(campaign \(Change Log\)\)$/i, (m, d2) => `${d2} (کمپین، از تاریخچه‌ی تغییرات)`);
+    /* v3.3 — صفحه‌های تازه: هوش رشد، هوش عرضه، RCA شهرها، قیف پروموشن‌ها، … */
+    const GMO = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\w*";
+    const gm = (mo, y) => `${month(mo)} ${y}`;
+    r(new RegExp(`^${GMO} (\\d{4})$`, "i"), (m, mo, y) => gm(mo, y));
+    r(/^(\d+)d$/, (m, n) => `${n} روز`);
+    r(/^([+−-][\d.,]+[KMB]?) against ([\d.,]+[KMB]?)$/i, (m, a, b) => `${a} در برابر ${b}`);
+    r(/^against ([+−-]?[\d.,]+[KMB]?)$/i, (m, a) => `در برابر ${a}`);
+    r(/^of ([\d.,]+[KMB]?)$/i, (m, a) => `از ${a}`);
+    r(/^clicked ([\d.,]+[KMB]?)$/i, (m, a) => `${a} کلیک`);
+    r(/^(\d+) weeks?$/i, (m, a) => `${a} هفته`);
+    r(/^No release or rollout in the last (\d+) days$/i, (m, a) => `در ${a} روز گذشته هیچ انتشار یا عرضه‌ی تدریجی‌ای ثبت نشده است`);
+    r(/^vs$/i, () => "در برابر");
+    r(/^([\d.,]+[KMB]?) of ([\d.,]+[KMB]?)$/i, (m, a, b) => `${a} از ${b}`);
+    r(/^(Retained|Inactive|Newly active|Churned) ([\d,]+) \((.+)\)$/i, (m, a, n, x) => `${tr(a)} ${n} (${tr(x)})`);
+    r(new RegExp(`^${GMO} (\\d{4}) vs month before$`, "i"), (m, mo, y) => `${gm(mo, y)} در برابر ماه قبل`);
+    r(new RegExp(`^${GMO} (\\d{4}) against the month before$`, "i"), (m, mo, y) => `${gm(mo, y)} در برابر ماه قبل`);
+    r(new RegExp(`^${GMO} (\\d{4}) \\(complete\\)$`, "i"), (m, mo, y) => `${gm(mo, y)} (کامل)`);
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*(\\d+)\\/(\\d+) days(, still rising)?$`, "i"), (m, mo, y, a, b, s) => `${gm(mo, y)}، ${a} از ${b} روز` + (s ? "، هنوز رو به افزایش" : ""));
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*buyers \\/ MAU \\(descriptive\\)$`, "i"), (m, mo, y) => `${gm(mo, y)}، خریداران ÷ MAU (توصیفی)`);
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*union of daily sketches$`, "i"), (m, mo, y) => `${gm(mo, y)}، اجتماع اسکچ‌های روزانه`);
+    r(new RegExp(`^${GMO} (\\d{4})\\s*[,،·]\\s*([\\d.]+%) of active users$`, "i"), (m, mo, y, p) => `${gm(mo, y)}، ${p} از کاربران فعال`);
+    r(new RegExp(`^new in ${GMO} (\\d{4}), seen in ${GMO} (\\d{4})$`, "i"), (m, a, b, c, d) => `جدید در ${gm(a, b)}، دیده‌شده در ${gm(c, d)}`);
+    r(/^(\d{4}\/\d{2}\/\d{2})\s*[,،·]\s*vs same weekday last week$/i, (m, d) => `${d}، در برابر همان روزِ هفته‌ی قبل`);
+    r(/^(\d+) days to (\d{4}\/\d{2}\/\d{2})\s*[,،·]\s*vs the (\d+) days before$/i, (m, n, d, k) => `${n} روز تا ${d}، در برابر ${k} روزِ پیش از آن`);
+    r(new RegExp(`^([\\d.]+[KMB]?) users active in ${GMO} (\\d{4}) were not active the month before \\(([\\d.]+%) of MAU\\)$`, "i"), (m, n, mo, y, p) => `${n} کاربرِ فعال در ${gm(mo, y)} ماه قبل فعال نبودند (${p} از MAU)`);
+    r(new RegExp(`^([\\d.]+[KMB]?) monthly active users in ${GMO} (\\d{4}), ([−+-]?[\\d.]+%) against ${GMO} (\\d{4}) — inside the estimate's error$`, "i"), (m, n, mo, y, p, mo2, y2) => `${n} کاربر فعال ماهانه در ${gm(mo, y)}، ${p} نسبت به ${gm(mo2, y2)} — داخل خطای برآورد`);
+    r(new RegExp(`^MAU ([−+-]?[\\d.]+%) in ${GMO} (\\d{4}) against the complete month before, inside the estimate's error$`, "i"), (m, p, mo, y) => `MAU در ${gm(mo, y)} نسبت به ماه کامل قبل ${p}، داخل خطای برآورد`);
+    r(new RegExp(`^MAU ([−+-]?[\\d.]+%) in ${GMO} (\\d{4}) against the complete month before$`, "i"), (m, p, mo, y) => `MAU در ${gm(mo, y)} نسبت به ماه کامل قبل ${p}`);
+    r(/^([\d.,]+[KMB]?) buyers$/i, (m, n) => `${n} خریدار`);
+    r(/^([\d.]+%) of ([\d,.]+[KMB]?) confirm events carry no valid id; (\S+) holds ([\d.]+%) of them$/i, (m, a, b, p, c) => `${a} از ${b} رویداد تأیید، شناسه‌ی معتبر ندارند؛ ${c} از آن‌ها مال ${p} است`);
+    r(/^([\d.]+%) of prior \(retention\)$/i, (m, a) => `${a} از ماه قبل (ماندگاری)`);
+    r(/^([\d.]+%) of (prior|current)$/i, (m, a, b) => `${a} از ${b.toLowerCase() === "prior" ? "ماه قبل" : "این ماه"}`);
+    r(/^(\d+) not validated$/i, (m, n) => `${n} اعتبارسنجی‌نشده`);
+    r(/^net buyer: (.+) \(created_at day\)$/i, (m, a) => `خریدار خالص: ${LRI}${a}${PDI} (روزِ created_at)`);
+    r(/^([\d.]+) per 1k seen$/i, (m, a) => `${a} در هر ۱هزار دیده‌شده`);
+    r(/^(Vendor collection|Collection) (\d+)$/i, (m, a, n) => `${a.toLowerCase() === "collection" ? "مجموعه" : "مجموعه‌ی فروشنده"} ${n}`);
+    // هوش عرضه
+    r(/^(\d+) of (\d+) days have vendor facts$/i, (m, a, b) => `${a} از ${b} روز داده‌ی فروشنده دارد`);
+    r(/^Net orders from the top (\d+%) \(([\d,]+) vendors\)$/i, (m, a, b) => `سفارش خالصِ ${a} برتر (${b} فروشنده)`);
+    r(/^Active at some point, no net order \(([\d,]+)\)$/i, (m, a) => `زمانی فعال، بدون سفارش خالص (${a})`);
+    r(/^Average vendors per measured half hour \((\d+) half hours\)(?:, by the (reference V1|experimental V2) definition)?$/i, (m, n, d) => `میانگین فروشنده در هر نیم‌ساعتِ اندازه‌گیری‌شده (${n} نیم‌ساعت)` + (d ? `، طبق تعریف ${/V2/i.test(d) ? "آزمایشی V2" : "مرجع V1"}` : ""));
+    r(/^Average per half hour, against (\d{4}-\d{2}-\d{2}), matched half hours$/i, (m, d) => `میانگین هر نیم‌ساعت، در برابر ${d}، نیم‌ساعت‌های متناظر`);
+    r(/^Largest (\d+) of (\d+) by (eligible supply|scheduled vendors)$/i, (m, a, b, c) => `${a} شهرِ بزرگ از ${b}، بر اساس ${/eligible/i.test(c) ? "عرضه‌ی واجد شرایط" : "فروشنده‌های برنامه‌دار"}`);
+    r(/^·?\s*([\d.]+%) lost before net$/i, (m, a) => `· ${a} پیش از خالص از دست رفت`);
+    r(/^All (\d+) half hours measured$/i, (m, n) => `هر ${n} نیم‌ساعت اندازه‌گیری شد`);
+    r(/^([\d,]+) (offline|not open)$/i, (m, n, s) => `${n} ${s.toLowerCase() === "offline" ? "آفلاین" : "بسته"}`);
+    r(/^Verified\s*[,،·]\s*(\d+)\/(\d+) half hours · orders provisional$/i, (m, a, b) => `تأییدشده، ${a} از ${b} نیم‌ساعت · سفارش‌ها موقت`);
+    r(/^Mean of (\d+) measured days?$/i, (m, n) => `میانگین ${n} روزِ اندازه‌گیری‌شده`);
+    r(/^Without the (\d+) excluded statuses$/i, (m, n) => `بدون ${n} وضعیتِ کنارگذاشته`);
+    // RCA شهرها
+    r(/^(\d+) of (\d+) cities fell abnormally, (.+?) the most \(([−+-]?[\d,]+) Net orders, ([−+-]?[\d.]+%)\)$/i, (m, a, b, c, d, e) => `${a} از ${b} شهر افت غیرعادی داشتند و ${c} بیش از همه (${d} سفارش خالص، ${e})`);
+    r(/^Net orders across the country: ([−+-]?[\d,]+) \(([−+-]?[\d.]+%)\)$/i, (m, a, b) => `سفارش خالص کل کشور: ${a} (${b})`);
+    r(/^The cities that fell abnormally lost ([\d,]+) together, ([\d.]+%) of it in (.+)$/i, (m, a, b, c) => `شهرهایی که افت غیرعادی داشتند روی هم ${a} سفارش از دست دادند، ${b} آن در ${c}`);
+    r(/^Most of those orders were lost at (.+)$/i, (m, a) => `بیشتر این سفارش‌ها در ${a.replace(/“([^”]+)”/g, (x, s) => "«" + tr(s) + "»").replace(/ and /g, " و ")} از دست رفتند`);
+    r(/^Rain or snow goes with it: (\d+) of (\d+) wet cities fell abnormally, against (\d+) of (\d+) dry ones$/i, (m, a, b, c, d) => `باران یا برف هم‌راهش است: ${a} از ${b} شهرِ بارانی افت غیرعادی داشتند، در برابر ${c} از ${d} شهرِ خشک`);
+    r(/^usually ([\d.]+%)$/i, (m, a) => `معمولاً ${a}`);
+    r(/^([\d,]+) (?:orders?|سفارش) lost there\s*[,،·]\s*(\d+) abnormal rises?$/i, (m, a, b) => `${a} سفارش آن‌جا از دست رفت، ${b} رشد غیرعادی`);
+    r(/^Hours with under (\d+) usual orders stay grey$/i, (m, n) => `ساعت‌هایی که معمولاً کمتر از ${n} سفارش دارند خاکستری می‌مانند`);
+    r(/^Bars: Net orders, line: Gross, dashed: mean Net per day \(([\d,]+)\)$/i, (m, a) => `میله: سفارش خالص، خط: ناخالص، خط‌چین: میانگین خالص روزانه (${a})`);
+    r(/^, without (\d{4}\/\d{2}\/\d{2}) itself$/i, (m, d) => `، بدون خودِ ${d}`);
+    { const CAUSE = { "rain or snow": "باران یا برف", "add to cart": "افزودن به سبد", "paid, not completed": "پرداخت‌شده‌ی ناتمام", "basket to payment": "سبد تا پرداخت", "fewer vendors": "فروشنده‌ی کمتر", "fewer sessions": "سشن کمتر" };
+      r(/^(?:(?:Rain or snow|Add to cart|Paid, not completed|Basket to payment)(?:, |$))+$/i, (m) => m.match(/Rain or snow|Add to cart|Paid, not completed|Basket to payment/gi).map((x) => CAUSE[x.toLowerCase()]).join("، ")); }
+    // پرومو، هیت‌مپ، میل فور وان، بقیه
+    r(/^Gross ([\d.]+[KMB]?)\s*[,،·]\s*(\S+)$/i, (m, a, b) => `ناخالص ${a}، ${LRI}${b}${PDI}`);
+    r(/^Net orders \/ ([\d.]+[KMB]?) (?:sessions|سشن) that entered by a tile$/i, (m, a) => `سفارش خالص ÷ ${a} سشن که از یک کاشی وارد شدند`);
+    r(/^CR of clickers \(Net ÷ First click\) (fell|rose) ([\d.]+%) (?:vs the period before|نسبت به دوره‌ی قبل)$/i, (m, a, b) => `CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک) ${b} ${a.toLowerCase() === "fell" ? "افت" : "رشد"} کرد نسبت به دوره‌ی قبل`);
+    r(/^CR of clickers \(Net ÷ First click\) is ([\d.]+%) \(([\d.]+%) previously\)$/i, (m, a, b) => `CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک) ${a} است (قبلاً ${b})`);
+    r(/^Impressions not measured whole on (.+) \(left out\)$/i, (m, a) => `نمایش‌ها در ${a.split(/,\s*/).join("، ")} کامل اندازه‌گیری نشده‌اند (کنار گذاشته شد)`);
+    r(/^\(([+−-]?[\d.]+ ?pt) vs usual\)$/i, (m, a) => `(${a} نسبت به معمول)`);
+    r(/^Open your authenticator app and type the 6-digit code for Falcon \((\S+)\)$/i, (m, a) => `اپ احراز هویت را باز کنید و کد ۶رقمیِ Falcon را وارد کنید (${LRI}${a}${PDI})`);
+    r(/^Step (\d+) of (\d+)$/i, (m, a, b) => `مرحله‌ی ${a} از ${b}`);
+    r(/^(\d+) users active the month before,$/i, (m, a) => `${a} کاربرِ فعال در ماه قبل،`);
+    r(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w* [’'](\d{2})$/i, (m, mo, y) => `${month(mo)} ‎’${y}`);
+    r(/^Had at least (\d+) net orders?\s*[,،·]\s*([\d.]+) (?:orders?|سفارش) each on average$/i, (m, a, b) => `دست‌کم ${a} سفارش خالص داشتند، به‌طور میانگین ${b} سفارش برای هرکدام`);
+    r(/^A city is abnormal when its Net orders are at least (\d+%) away from both last week and the (\d+)-week mean, by more than chance, with ([\d,]+) (?:orders|سفارش) or more$/i, (m, a, b, c) => `شهری غیرعادی است که سفارش خالصش دست‌کم ${a} با هفته‌ی قبل و با میانگین ${b} هفته فاصله داشته باشد، بیش از حدِ شانس، و ${c} سفارش یا بیشتر داشته باشد`);
+    r(/^City is the city of the session; vendors are counted by their own location, online vendors against (\S+), and neither follows the platform filter$/i, (m, a) => `شهر یعنی شهرِ سشن؛ فروشنده‌ها با مکانِ خودشان شمرده می‌شوند، فروشنده‌های آنلاین در برابر ${a}، و هیچ‌کدام از فیلتر پلتفرم پیروی نمی‌کنند`);
+    r(/^([\d,]+) small promotions hidden \(under ([\d,]+) (?:sessions|سشن)\)$/i, (m, a, b) => `${a} پروموشنِ کوچک پنهان شد (زیر ${b} سشن)`);
+    r(/^CR change \(pp\) · top (\d+) cities$/i, (m, a) => `تغییر CR (واحد درصد) · ${a} شهر برتر`);
+    r(/^a combination is shown only when it moves at least ([\d.]+)x the points of each flagged parent, so it says more than the broader finding$/i, (m, a) => `یک ترکیب فقط وقتی نشان داده می‌شود که دست‌کم ${a} برابرِ هر والدِ علامت‌خورده تغییر کند، تا چیزی بیش از یافته‌ی کلی‌تر بگوید`);
+    r(/^two-proportion z-test, Benjamini-Hochberg over every combination tested; q < ([\d.]+), at least ([\d.]+) pp, (\d+) (?:orders|سفارش) and (\d+) (?:sessions|سشن)$/i, (m, a, b, c, d) => `آزمون z دو نسبت، Benjamini-Hochberg روی همه‌ی ترکیب‌های آزموده؛ q < ${a}، دست‌کم ${b} واحد درصد، ${c} سفارش و ${d} سشن`);
+    r(/^Orders tab, from home \((.+)\)$/i, (m, a) => `تب سفارش‌ها، از خانه (${tr(a)})`);
+    r(/^(.+?) \((Best Value)\)$/i, (m, a, b) => `${a} (${b})`);
+    r(/^Source: fn_entry_30m \(the source of Entry Channels and the funnel pages\): each session once, credited to its last entry click before its first add to cart; complete days only$/i, () => `منبع: ${LRI}fn_entry_30m${PDI} (منبعِ «کانال‌های ورود» و صفحه‌های قیف): هر سشن یک بار، به نام آخرین کلیک ورودش پیش از اولین افزودن به سبد؛ فقط روزهای کامل`);
+    r(/^(?:Conversion|نرخ تبدیل): Net orders \/ entry sessions$/i, () => "نرخ تبدیل: سفارش خالص ÷ سشن‌های ورودی");
+    r(/^Steps: Entry → (.+)$/i, (m, a) => `مرحله‌ها: ورود ← ${a.split(/\s*→\s*/).map((x) => tr(x)).join(" ← ")}`);
+    r(/^(?:Baseline|خط پایه): the same weekday in the last four weeks, averaged \(pooled for the tests\)$/i, () => "خط پایه: همان روزِ هفته در چهار هفته‌ی گذشته، میانگین‌گیری‌شده (برای آزمون‌ها تجمیع‌شده)");
+    r(/^Significance: two-proportion z-test against the pooled baseline days, Benjamini-Hochberg per table; a status needs q < ([\d.]+), at least ([\d.]+) pp and (\d+) (?:orders|سفارش)$/i, (m, a, b, c) => `معناداری: آزمون z دو نسبت در برابر روزهای تجمیع‌شده‌ی خط پایه، Benjamini-Hochberg برای هر جدول؛ هر وضعیت q < ${a}، دست‌کم ${b} واحد درصد و ${c} سفارش لازم دارد`);
+    r(/^All platforms · (.+)$/i, (m, a) => `همه‌ی پلتفرم‌ها · ${tr(a)}`);
+    r(/^(.+?) on all platforms$/i, (m, a) => `${tr(a)} در همه‌ی پلتفرم‌ها`);
+    r(/^([−+-][\d,]+) (?:orders?|سفارش) a day\s*[,،·]\s*(\d+) days before, (\d+) after · p ?<\s*([\d.]+)\s*[,،·]\s*mostly at (.+)$/i, (m, a, b, c, p, s) => `${a} سفارش در روز، ${b} روز قبل و ${c} روز بعد · p < ${p}، بیشتر در ${tr(s)}`);
+    r(/^(\S+) to (\S+) \(today so far, updated every (\d+) minutes\)$/i, (m, a, b, c) => `${a} تا ${b} (امروز تا این لحظه، هر ${c} دقیقه به‌روز می‌شود)`);
+    r(/^Of ([\d.]+[KMB]?) entered sessions: the blue band is who continues, the red curls are who leave at each step$/i, (m, a) => `از ${a} سشنِ واردشده: نوار آبی ادامه‌دهندگان‌اند و پیچ‌های قرمز کسانی که در هر مرحله خارج می‌شوند`);
+    r(/^Percent = share of Entered$/i, () => "درصد = سهم از واردشده‌ها");
+    r(/^([\d.]+[KMB]?) → ([\d.]+[KMB]?) vs (\d{4}-\d{2}-\d{2})$/i, (m, a, b, d) => `${a} ← ${b} نسبت به ${d}`);
+    r(/^Each bar: what that step alone gained \(green\) or cost \(red\); the bars add up to the real change$/i, () => "هر میله: آنچه آن مرحله به‌تنهایی افزود (سبز) یا کم کرد (قرمز)؛ جمع میله‌ها برابر تغییر واقعی است");
+    r(/^(.+?) \(from Saturday\)$/i, (m, a) => `${tr(a)} (از شنبه)`);
+    r(/^\* a week with fewer than (\d+) counted days$/i, (m, a) => `* هفته‌ای با کمتر از ${a} روزِ شمرده‌شده`);
+    r(/^= Net orders ÷ sessions credited to (.+?) \(their last entry click before add to cart was a (.+?) click\)$/i, (m, a) => `= سفارش خالص ÷ سشن‌هایی که به نام ${a} ثبت شده‌اند (آخرین کلیک ورودشان پیش از افزودن به سبد، کلیک روی ${a} بوده)`);
+    r(/^The same numbers as Entry Channels$/i, () => "همان عددهای «کانال‌های ورود»");
+    r(/^= Net orders ÷ every session that clicked a (.+?) card at least once \(First click\), from the (.+?) carousel data$/i, (m, a) => `= سفارش خالص ÷ هر سشنی که دست‌کم یک بار روی کارت ${a} کلیک کرده (اولین کلیک)، از داده‌ی کاروسل ${a}`);
+    r(/^CR of clickers \(Net ÷ First click\) on (.+?) was ([\d.]+%) (below|above) its baseline \(z ?= ?([−+-]?[\d.]+)\)$/i, (m, d, p, b, z) => `CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک) در ${d} ${p} ${b.toLowerCase() === "below" ? "پایین‌تر" : "بالاتر"} از خط پایه‌اش بود (z=${z})`);
+    r(/^Upside is an estimate of extra Net orders if the segment reached the benchmark CR \(Net ÷ First click\) over this period$/i, () => "فرصت، برآوردِ سفارش خالصِ اضافه است اگر این بخش در این دوره به CR معیار (خالص ÷ اولین کلیک) می‌رسید");
+    r(/^(\d+) minutes$/i, (m, a) => `${a} دقیقه`);
+    r(/^About ([\d,]+) fewer orders than expected during the (\d+)-minute incident \((\d+%) under expected\)$/i, (m, a, b, c) => `حدود ${a} سفارش کمتر از انتظار در رخدادِ ${b} دقیقه‌ای (${c} کمتر از انتظار)`);
+    r(/^([\d,]+) came back in the (\d+) h after; about ([\d,]+) remain lost \(([\d,]+)–([\d,]+)\)$/i, (m, a, b, c, d, e) => `${a} سفارش در ${b} ساعت بعد برگشت؛ حدود ${c} هنوز ازدست‌رفته‌اند (${d} تا ${e})`);
+    r(/^(\d+%) under expected$/i, (m, a) => `${a} کمتر از انتظار`);
+    r(/^within (\d+) h after$/i, (m, a) => `تا ${a} ساعت بعد`);
+    r(/^continue_purchase → complete_checkout → close_cart, every minute, inside each session; against the same minute on$/i, () => `${LRI}continue_purchase → complete_checkout → close_cart${PDI}، هر دقیقه و درون هر سشن؛ در برابر همان دقیقه در`);
+    r(/^Each step is followed inside its own session \(the next complete_checkout after a continue_purchase, the next close_cart after a complete_checkout, within (\d+) minutes\)$/i, (m, a) => `هر مرحله درون سشنِ خودش دنبال می‌شود (اولین ${LRI}complete_checkout${PDI} بعد از ${LRI}continue_purchase${PDI} و اولین ${LRI}close_cart${PDI} بعد از ${LRI}complete_checkout${PDI}، تا ${a} دقیقه)`);
+    r(/^Conversion ([\d.]+%) against ([\d.]+%) expected$/i, (m, a, b) => `نرخ تبدیل ${a} در برابر ${b} مورد انتظار`);
+    r(/^([\d,]+) (?:sessions|سشن) started against ([\d,]+) expected \((\d+%) fewer\): users could not get in$/i, (m, a, b, c) => `${a} سشن شروع شد در برابر ${b} مورد انتظار (${c} کمتر): کاربران نتوانستند وارد شوند`);
+    r(/^Conversion by session start was ([\d.]+%) against ([\d.]+%) expected: users got in but could not order$/i, (m, a, b) => `نرخ تبدیل بر اساس شروع سشن ${a} بود در برابر ${b} مورد انتظار: کاربران وارد شدند ولی نتوانستند سفارش بدهند`);
+    r(/^([\d,]+) of ([\d,]+) (?:orders|سفارش) came back; about ([\d,]+) remain lost after (\d+) h$/i, (m, a, b, c, d) => `${a} از ${b} سفارش برگشت؛ حدود ${c} سفارش بعد از ${d} ساعت هنوز ازدست‌رفته‌اند`);
+    r(/^Leave at (.+?): ([\d.,]+[KMB]?) \(([\d.]+%) of the step, ([\d.]+%) of Entered\)$/i, (m, s, n, a, b) => `خروج در ${tr(s)}: ${n} (${a} از این مرحله، ${b} از ورودی‌ها)`);
+    r(/^(.+?) → (.+?): ([\d.,]+[KMB]?) continue \(([\d.]+%) of (.+)\)$/i, (m, a, b, n, p, c) => `${tr(a)} ← ${tr(b)}: ${n} ادامه دادند (${p} از ${tr(c)})`);
+    r(/^Flows under ([\d.]+%) are grouped as Other$/i, (m, a) => `جریان‌های زیر ${a} در «سایر» جمع شده‌اند`);
+    r(/^Each session counted once, credited to its last entry click before the first add to cart; orders = Net orders \((\S+), the same as the macro funnel pages\)$/i, (m, a) => `هر سشن یک بار شمرده می‌شود، به نام آخرین کلیک ورودش پیش از اولین افزودن به سبد؛ سفارش = سفارش خالص (${LRI}${a}${PDI}، همانند صفحه‌های قیف کلان)`);
+    r(/^Usual = the (\d+) days before$/i, (m, a) => `معمول = ${a} روزِ قبل`);
+    r(/^Changes are against the same days a week earlier\.? \* a week with fewer than (\d+) counted days$/i, (m, a) => `تغییرها نسبت به همان روزها در هفته‌ی قبل‌اند. * هفته‌ای با کمتر از ${a} روزِ شمرده‌شده`);
+    r(/^(\d{4}[-\/]\d{2}[-\/]\d{2}) \(Asia\/Tehran\)$/i, (m, a) => `${a} (به وقت تهران)`);
+    r(/^(\d+) notes? in the diagnostics$/i, (m, a) => `${a} یادداشت در عیب‌یابی`);
+    r(/^A user active on two services before appears in two rows, so the cells add up to more than the ([\d.,]+[KMB]?) unique users$/i, (m, a) => `کاربری که پیش‌تر در دو سرویس فعال بوده در دو ردیف می‌آید، پس جمع خانه‌ها از ${a} کاربر یکتا بیشتر می‌شود`);
+    r(/^Unit: orders$/i, () => "واحد: سفارش");
+    r(/^Vendor name on product · (.+)$/i, (m, a) => `نام فروشنده روی محصول · ${tr(a)}`);
+    r(/^(.+?) · logged by (.+)$/i, (m, a, b) => `${tr(a)} · ثبت‌شده توسط ${b}`);
+    r(/^([\d,]+)\+ orders$/i, (m, a) => `${a}+ سفارش`);
+    r(/^Cities with at least one net order, (\S+) to (\S+)$/i, (m, a, b) => `شهرهای دارای دست‌کم یک سفارش خالص، ${a} تا ${b}`);
+    r(/^([\d,]+) on an average day\s*[,،·]\s*([\d,]+) on (\S+)$/i, (m, a, b, d) => `${a} در یک روز معمولی، ${b} در ${d}`);
+    r(/^Show all (\d+)$/i, (m, a) => `نمایش هر ${a}`);
+    r(/^Green = better than the network \(all cities shown\), red = worse; the darkest is ±(\d+%) or more$/i, (m, a) => `سبز = بهتر از کل شبکه (همه‌ی شهرها نشان داده شده‌اند)، قرمز = بدتر؛ تیره‌ترین یعنی ±${a} یا بیشتر`);
+    r(/^Top (\d+) cities by traffic$/i, (m, a) => `${a} شهر پرترافیک`);
+    r(/^At least one (.+) order$/i, (m, a) => `دست‌کم یک سفارش ${a}`);
+    r(/^CR ([\d.]+%) of ([\d.,]+[KMB]?) valid sessions$/i, (m, a, b) => `CR ${a} از ${b} سشن معتبر`);
+    r(/^Grade ([A-F])$/, (m, a) => `درجه‌ی ${a}`);
+    r(/^(\d+) of (\d+) half hours measured \((\d+%)\)$/i, (m, a, b, c) => `${a} از ${b} نیم‌ساعت اندازه‌گیری شد (${c})`);
+    r(/^Only (\d+%) of submitted orders were placed within (\d+) minutes, against (\d+%) usually$/i, (m, a, b, c) => `فقط ${a} از سفارش‌های ارسال‌شده ظرف ${b} دقیقه ثبت شدند، در برابر ${c} در حالت معمول`);
     /* v3.2 — پنجره‌های «اثر کسب‌وکاری» و «چشم‌انداز پایان روز» */
     const QUAL = (x) => ({ limited: "محدود", adequate: "کافی", good: "خوب", strong: "قوی", insufficient: "ناکافی", poor: "ضعیف", none: "هیچ" }[x.toLowerCase()] || x);
     r(/^(\d{4}-\d{2}-\d{2}) \(Asia\/Tehran\) · (complete|partial|in progress|live)$/i, (m, a, b) => `${a} (به وقت تهران) · ${({ complete: "کامل", partial: "ناقص", "in progress": "در جریان", live: "زنده" })[b.toLowerCase()]}`);
@@ -2425,6 +3193,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     function faNum(s) {
       s = s.replace(/\b(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2}(?:\.\d+)?)?Z?/g, (m, a, b) => LRI + (a + " " + b).replace(/\d/g, (x) => FA[x]) + PDI);
       s = s.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, (m) => LRI + m.replace(/\d/g, (x) => FA[x]) + PDI);
+      s = s.replace(/(^|[^\d\/])(\d{4})\/(\d{2})\/(\d{2})(?![\d\/])/g, (m, pre, y, mo, d) => pre + LRI + (y + "/" + mo + "/" + d).replace(/\d/g, (x) => FA[x]) + PDI);   // تاریخ شمسی ۱۴۰۵/۰۹/۲۹
+      s = s.replace(/([۰-۹]{4})\/(\d{2})\/(\d{2})(?![\d\/])/g, (m, y, mo, d) => y + "/" + (mo + "/" + d).replace(/\d/g, (x) => FA[x]));   // «۱۴۰۵/09/29» نیمه‌فارسی
       s = s.replace(/([۰-۹]{1,2}):(\d{2})(?![\d:])/g, (m, a, b) => a + ":" + b.replace(/\d/g, (x) => FA[x]));   // «۲۴:00» نیمه‌فارسی
       s = s.replace(/(^|[^\d:\w])(\d{1,2}):(\d{2})(?![\d:])/g, (m, pre, a, b) => pre + LRI + (a + ":" + b).replace(/\d/g, (x) => FA[x]) + PDI);   // ساعت: ۱۱:۳۰
       return s.replace(/([+\-−▲▼]\s?)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(\s?(?:%|pp|pt|[KMBk]|x)(?![A-Za-z]))?/g, (m, sign, int, frac, u, off, str) => {
@@ -2462,10 +3232,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
         if (S.rtl && core === "«") core = "»"; else if (S.rtl && core === "»") core = "«";
         if (/^\u2066[^\u2066-\u2069]*\u2069$/.test(core) && !/[؀-ۿ]/.test(core)) core = core.slice(1, -1);   // ایزوله‌ی قبلی (مثلاً از نسخه‌ی پیشین) مانع ترجمه نشود
         // فالکون حالا گاهی خودش رقم فارسی می‌گذارد (تاریخ شمسی)؛ برای تطبیق قانون‌ها موقتاً لاتین می‌شود
-        const lat = /[۰-۹،]/.test(core) ? core.replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%").replace(/،(?=\s)/g, ",") : core;
+        const lat = /[۰-۹،\u2066-\u2069]/.test(core) ? core.replace(/[\u2066-\u2069]/g, "").replace(/[۰-۹]/g, (x) => FA.indexOf(x)).replace(/(\d)٫(?=\d)/g, "$1.").replace(/(\d)٬(?=\d)/g, "$1,").replace(/(\d)٪/g, "$1%").replace(/،(?=\s)/g, ",") : core;
         const t1 = T(lat);
         core = t1 === lat ? core : t1;
         core = punct(core);
+        if (S.rtl && /[؀-ۿ]/.test(core)) core = core.replace(/\s→$/, " ←").replace(/^←\s/, "→ ");   // «… →» یعنی «بیشتر»؛ در راست‌به‌چپ رو به چپ
       }
       if (S.digits && /\d/.test(core)) core = faNum(core);
       if (S.digits && core.includes("·")) core = sepFix(core);
@@ -2559,7 +3330,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       }
       if (S.rtl && /^\s*→\s*$/.test(cur) && !p.closest("svg")) {   // «۷۷٫۹٪» «→» «۷۸٫۱٪» در سه text node جدا
         const near = (n, dir) => { let x = n[dir]; while (x && !(x.textContent || "").trim()) x = x[dir]; return x ? (x.textContent || "").replace(/[\u2066-\u2069]/g, "").trim() : ""; };
-        if (/[\d۰-۹%٪]$/.test(near(node, "previousSibling")) && /^[+−\-]?[\d۰-۹]/.test(near(node, "nextSibling"))) { const o2 = cur.replace("→", "←"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
+        const isIn = (n, dir) => { let x = n[dir]; while (x && x.nodeType === 3 && !x.nodeValue.trim()) x = x[dir]; return !!(x && x.nodeType === 1 && (x.tagName === "INPUT" || x.querySelector && x.querySelector("input"))); };
+        if ((/[\d۰-۹%٪]$/.test(near(node, "previousSibling")) && /^[+−\-]?[\d۰-۹]/.test(near(node, "nextSibling"))) || (isIn(node, "previousSibling") && isIn(node, "nextSibling")) || (!node.previousSibling && !node.nextSibling && isIn(p, "previousSibling") && isIn(p, "nextSibling"))) { const o2 = cur.replace("→", "←"); recs.set(node, { src: cur, out: o2 }); touched.add(node); node.nodeValue = o2; return; }
       }
       if (out !== cur) { recs.set(node, { src: cur, out }); touched.add(node); node.nodeValue = out; }
       else if (rec) { recs.delete(node); touched.delete(node); }
@@ -2610,7 +3382,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const nodes = kids.filter((c) => c.nodeType === 3);
       if (nodes.length < 2) return false;
       const srcs = nodes.map(srcOf), full = srcs.join("");
-      if (!/[A-Za-z]{2}/.test(full)) return false;
+      if (!/[A-Za-z]{2}/.test(full) && !/^\s*[\d۰-۹]+\s*[dhwm]\s*$/i.test(full)) return false;   // «90» + «d»
       const core = full.trim(), tcore = T(core);
       if (tcore === core) return false;
       const out = transform(full, el.tagName === "TITLE" ? "title" : false);
@@ -2675,6 +3447,12 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     /* کارت‌ها و پنجره‌های «اثر کسب‌وکاری» / «چشم‌انداز پایان روز» برای استایل v3.2 برچسب می‌خورند */
     const CARDK = [[/^(?:Business Impact|اثر کسب‌وکاری)$/i, "impact"], [/^(?:End-of-Day Outlook|چشم‌انداز پایان روز)$/i, "outlook"]];
     function tagCards() {
+      // فالکون برای جمله‌های انگلیسی dir="ltr" می‌گذارد؛ وقتی جمله فارسی شد، جهتش هم راست‌به‌چپ شود
+      if (S.rtl) document.querySelectorAll("main [dir=ltr]:not(input):not(textarea):not(code):not(pre)").forEach((el) => {
+        if (el.closest("svg")) return;
+        const t = el.textContent || ""; const fa = (t.match(/[؀-ۿ]/g) || []).length, la = (t.match(/[A-Za-z]/g) || []).length;
+        if (fa >= 6 && fa > la) { el.setAttribute("dir", "rtl"); el.setAttribute("data-ff-dirfix", ""); }
+      });
       document.querySelectorAll("main h2, [role=dialog] h2").forEach((h) => {
         const t = (h.textContent || "").replace(/[\u2066-\u2069]/g, "").trim(); const hit = CARDK.find(([re]) => re.test(t));
         if (!hit) return;
