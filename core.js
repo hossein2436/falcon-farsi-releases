@@ -3193,6 +3193,8 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     function faNum(s) {
       s = s.replace(/\b(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2}(?:\.\d+)?)?Z?/g, (m, a, b) => LRI + (a + " " + b).replace(/\d/g, (x) => FA[x]) + PDI);
       s = s.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, (m) => LRI + m.replace(/\d/g, (x) => FA[x]) + PDI);
+      s = s.replace(/(^|[^\d\/])(\d{4})\/(\d{2})\/(\d{2})(?![\d\/])/g, (m, pre, y, mo, d) => pre + LRI + (y + "/" + mo + "/" + d).replace(/\d/g, (x) => FA[x]) + PDI);   // تاریخ شمسی ۱۴۰۵/۰۹/۲۹
+      s = s.replace(/([۰-۹]{4})\/(\d{2})\/(\d{2})(?![\d\/])/g, (m, y, mo, d) => y + "/" + (mo + "/" + d).replace(/\d/g, (x) => FA[x]));   // «۱۴۰۵/09/29» نیمه‌فارسی
       s = s.replace(/([۰-۹]{1,2}):(\d{2})(?![\d:])/g, (m, a, b) => a + ":" + b.replace(/\d/g, (x) => FA[x]));   // «۲۴:00» نیمه‌فارسی
       s = s.replace(/(^|[^\d:\w])(\d{1,2}):(\d{2})(?![\d:])/g, (m, pre, a, b) => pre + LRI + (a + ":" + b).replace(/\d/g, (x) => FA[x]) + PDI);   // ساعت: ۱۱:۳۰
       return s.replace(/([+\-−▲▼]\s?)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(\s?(?:%|pp|pt|[KMBk]|x)(?![A-Za-z]))?/g, (m, sign, int, frac, u, off, str) => {
@@ -3380,7 +3382,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
       const nodes = kids.filter((c) => c.nodeType === 3);
       if (nodes.length < 2) return false;
       const srcs = nodes.map(srcOf), full = srcs.join("");
-      if (!/[A-Za-z]{2}/.test(full)) return false;
+      if (!/[A-Za-z]{2}/.test(full) && !/^\s*[\d۰-۹]+\s*[dhwm]\s*$/i.test(full)) return false;   // «90» + «d»
       const core = full.trim(), tcore = T(core);
       if (tcore === core) return false;
       const out = transform(full, el.tagName === "TITLE" ? "title" : false);

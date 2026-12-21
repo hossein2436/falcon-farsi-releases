@@ -1666,3 +1666,6 @@ html[data-ff] main .pointer-events-none.absolute.rounded-full[class*="blur-"] { 
 html[data-ff] main [class*="shadow-[0_10px_30px_-14px_rgba(10,132,255"] { box-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 1px 0 rgba(15, 23, 42, .02) !important; }
 html[data-ff] main [class*="hover:border-[#0A84FF]"]:hover { border-color: var(--ff-line-2) !important; box-shadow: 0 6px 18px -10px rgba(15, 23, 42, .25) !important; }
 html[data-ff] main [class*="rounded-[18px]"][class*="overflow-hidden"] [class*="text-[25px]"] { letter-spacing: -0.01em !important; }
+/* گرادیان‌های روشنِ ثابت فالکون (from-[#FCE7F3] و…) در تم تیره‌ی پوسته متن روشن را ناخوانا می‌کنند */
+html[data-ff-theme="dark"] main [class*="bg-gradient"][class*="from-[#F"],
+html[data-ff-theme="dark"] main [class*="bg-gradient"][class*="from-[#E"] { background-image: linear-gradient(135deg, color-mix(in srgb, var(--ff-logo, #EC489D) 16%, var(--ff-surface)), var(--ff-surface)) !important; }
