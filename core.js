@@ -2307,6 +2307,70 @@ window.FF_DICT = {
   "vs last week": "نسبت به هفته‌ی گذشته",
   "each release against the platforms it did not touch": "هر انتشار در برابر پلتفرم‌هایی که تغییر نکردند",
   "log a release in the change log": "یک انتشار را در «تاریخچه‌ی تغییرات» ثبت کنید",
+  "funnel as a markov chain": "قیف به‌شکل زنجیره‌ی مارکوف",
+  "each row starts at one stage: the chance a session there reaches each later stage, and the chance it leaves before close cart": "هر ردیف از یک مرحله شروع می‌شود: احتمال اینکه سشنی در آن مرحله به هر مرحله‌ی بعدی برسد، و احتمال اینکه پیش از Close Cart خارج شود",
+  "darker = more likely": "تیره‌تر = محتمل‌تر",
+  "from ↓ · to →": "از ↓ · به ←",
+  "continue": "ادامه",
+  "leaves": "خروج",
+  "the cell right next to the diagonal is the stage's own conversion (same as the cards above); further cells multiply the steps in between": "خانه‌ی کنار قطر، نرخ تبدیلِ خودِ آن مرحله است (همان کارت‌های بالا)؛ خانه‌های دورتر حاصل‌ضربِ مرحله‌های میانی‌اند",
+  "band width is sessions; hover a band for its orders and cr": "پهنای نوار = سشن؛ برای دیدن سفارش و CR نشانگر را روی نوار ببرید",
+  "sessions with no entry click are left out of the shares": "سشن‌های بدون کلیک ورود در سهم‌ها حساب نمی‌شوند",
+  "no impression event is recorded for this funnel": "برای این قیف هیچ رویداد Impressionی ثبت نمی‌شود",
+  "breadcrumb · chain": "مسیر کلیک · زنجیره",
+  "active order": "سفارش فعال",
+  "sessions at each step, from impression to net orders": "سشن‌ها در هر مرحله، از Impression تا سفارش خالص",
+  "volume of the main steps, or the net-order conversion from impressions": "حجم مرحله‌های اصلی، یا نرخ تبدیل به سفارش خالص از Impressionها",
+  "today is left out until the day is over": "امروز تا تمام شدن روز کنار گذاشته می‌شود",
+  "cr = net orders / impression sessions": "CR = سفارش خالص ÷ سشن‌های Impression",
+  "sorted by close-cart sessions, highest first": "به ترتیب سشن‌های Close Cart، بیشترین اول",
+  "funnel cr (above)": "CR قیف (بالا)",
+  "which effects are real (forest plot)": "کدام اثرها واقعی‌اند (نمودار جنگلی)",
+  "each service's effect with its confidence interval: an interval that crosses zero is not a proven effect": "اثر هر سرویس با فاصله‌ی اطمینانش: بازه‌ای که از صفر عبور کند اثرِ اثبات‌شده نیست",
+  "effect and its interval (0 = no effect)": "اثر و بازه‌اش (۰ = بی‌اثر)",
+  "estimate [interval]": "برآورد [بازه]",
+  "green / red: the whole interval is above / below zero (a real gain or loss)": "سبز / قرمز: کل بازه بالا / پایین صفر است (سود یا زیانِ واقعی)",
+  "grey: the interval crosses zero, so the effect cannot be told apart from none": "خاکستری: بازه از صفر عبور می‌کند، پس اثر از «بی‌اثر» قابل تشخیص نیست",
+  "matching weekdays, while net order rate (net orders ÷ sessions) fell": "روزهای هم‌نام هفته، در حالی که نرخ سفارش خالص (سفارش خالص ÷ سشن) افتاد",
+  "check": "بررسی",
+  "page": "صفحه",
+  "bars = impression volume · line = cr of clickers (net ÷ first click)": "میله = حجم Impression · خط = CR کلیک‌کننده‌ها (خالص ÷ اولین کلیک)",
+  "peak hour highlighted": "ساعت اوج پررنگ شده",
+  "weekday × hour heatmap": "هیت‌مپ روزِ هفته × ساعت",
+  "average impression sessions per weekday and hour (darker = busier)": "میانگین سشن‌های Impression برای هر روزِ هفته و ساعت (تیره‌تر = شلوغ‌تر)",
+  "close-cart rate": "نرخ Close Cart",
+  "hover a cell for its numbers": "برای دیدن عددها نشانگر را روی خانه ببرید",
+  "active cities": "شهرهای فعال",
+  "updated every saturday": "هر شنبه به‌روز می‌شود",
+  "all orders": "همه‌ی سفارش‌ها",
+  "one order a day": "یک سفارش در روز",
+  "at least one net order a day on average": "به‌طور میانگین دست‌کم یک سفارش خالص در روز",
+  "with traffic": "دارای ترافیک",
+  "at least one valid session": "دست‌کم یک سشن معتبر",
+  "traffic without orders": "ترافیک بدون سفارش",
+  "with valid sessions and no net order in the same period, by sessions": "با سشن معتبر و بدون سفارش خالص در همان دوره، به ترتیب سشن",
+  "the data does not say why": "داده دلیلش را نمی‌گوید",
+  "city × funnel step heatmap": "هیت‌مپ شهر × مرحله‌ی قیف",
+  "each cell: the city's conversion at that step": "هر خانه: نرخ تبدیلِ شهر در آن مرحله",
+  "network": "کل شبکه",
+  "all groups": "همه‌ی گروه‌ها",
+  "all grades": "همه‌ی درجه‌ها",
+  "all box status": "همه‌ی وضعیت‌های باکس",
+  "green": "سبز",
+  "yellow": "زرد",
+  "black": "سیاه",
+  "best cr (net)": "بهترین CR (خالص)",
+  "cr (net)": "CR (خالص)",
+  "ranked by cr": "به ترتیب CR",
+  "cr = net orders / valid sessions of that platform (the overall cr's rule)": "CR = سفارش خالص ÷ سشن‌های معتبرِ همان پلتفرم (همان قاعده‌ی CR کلی)",
+  "cr = net orders / valid sessions of that platform (fn_all_30m), the same rule as the overall cr and the funnels' platform cr": "CR = سفارش خالص ÷ سشن‌های معتبرِ همان پلتفرم (⁦fn_all_30m⁩)، همان قاعده‌ی CR کلی و CR پلتفرم در قیف‌ها",
+  "sessions are all sessions": "سشن‌ها یعنی همه‌ی سشن‌ها",
+  "provisional": "موقت",
+  "payment / order placement failing": "پرداخت / ثبت سفارش با خطا روبه‌روست",
+  "payment / order placement failed": "پرداخت / ثبت سفارش ناموفق بود",
+  "checkout stalled": "پرداخت متوقف شده",
+  "fewer users reached checkout": "کاربران کمتری به پرداخت رسیدند",
+  "checkout events": "رویدادهای پرداخت",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -2736,7 +2800,6 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^(\d+) users active the month before,$/i, (m, a) => `${a} کاربرِ فعال در ماه قبل،`);
     r(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w* [’'](\d{2})$/i, (m, mo, y) => `${month(mo)} ‎’${y}`);
     r(/^Had at least (\d+) net orders?\s*[,،·]\s*([\d.]+) (?:orders?|سفارش) each on average$/i, (m, a, b) => `دست‌کم ${a} سفارش خالص داشتند، به‌طور میانگین ${b} سفارش برای هرکدام`);
-    r(/^(\d+)\+ orders$/i, (m, a) => `${a}+ سفارش`);
     r(/^A city is abnormal when its Net orders are at least (\d+%) away from both last week and the (\d+)-week mean, by more than chance, with ([\d,]+) (?:orders|سفارش) or more$/i, (m, a, b, c) => `شهری غیرعادی است که سفارش خالصش دست‌کم ${a} با هفته‌ی قبل و با میانگین ${b} هفته فاصله داشته باشد، بیش از حدِ شانس، و ${c} سفارش یا بیشتر داشته باشد`);
     r(/^City is the city of the session; vendors are counted by their own location, online vendors against (\S+), and neither follows the platform filter$/i, (m, a) => `شهر یعنی شهرِ سشن؛ فروشنده‌ها با مکانِ خودشان شمرده می‌شوند، فروشنده‌های آنلاین در برابر ${a}، و هیچ‌کدام از فیلتر پلتفرم پیروی نمی‌کنند`);
     r(/^([\d,]+) small promotions hidden \(under ([\d,]+) (?:sessions|سشن)\)$/i, (m, a, b) => `${a} پروموشنِ کوچک پنهان شد (زیر ${b} سشن)`);
@@ -2776,6 +2839,29 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^([\d,]+) (?:sessions|سشن) started against ([\d,]+) expected \((\d+%) fewer\): users could not get in$/i, (m, a, b, c) => `${a} سشن شروع شد در برابر ${b} مورد انتظار (${c} کمتر): کاربران نتوانستند وارد شوند`);
     r(/^Conversion by session start was ([\d.]+%) against ([\d.]+%) expected: users got in but could not order$/i, (m, a, b) => `نرخ تبدیل بر اساس شروع سشن ${a} بود در برابر ${b} مورد انتظار: کاربران وارد شدند ولی نتوانستند سفارش بدهند`);
     r(/^([\d,]+) of ([\d,]+) (?:orders|سفارش) came back; about ([\d,]+) remain lost after (\d+) h$/i, (m, a, b, c, d) => `${a} از ${b} سفارش برگشت؛ حدود ${c} سفارش بعد از ${d} ساعت هنوز ازدست‌رفته‌اند`);
+    r(/^Leave at (.+?): ([\d.,]+[KMB]?) \(([\d.]+%) of the step, ([\d.]+%) of Entered\)$/i, (m, s, n, a, b) => `خروج در ${tr(s)}: ${n} (${a} از این مرحله، ${b} از ورودی‌ها)`);
+    r(/^(.+?) → (.+?): ([\d.,]+[KMB]?) continue \(([\d.]+%) of (.+)\)$/i, (m, a, b, n, p, c) => `${tr(a)} ← ${tr(b)}: ${n} ادامه دادند (${p} از ${tr(c)})`);
+    r(/^Flows under ([\d.]+%) are grouped as Other$/i, (m, a) => `جریان‌های زیر ${a} در «سایر» جمع شده‌اند`);
+    r(/^Each session counted once, credited to its last entry click before the first add to cart; orders = Net orders \((\S+), the same as the macro funnel pages\)$/i, (m, a) => `هر سشن یک بار شمرده می‌شود، به نام آخرین کلیک ورودش پیش از اولین افزودن به سبد؛ سفارش = سفارش خالص (${LRI}${a}${PDI}، همانند صفحه‌های قیف کلان)`);
+    r(/^Usual = the (\d+) days before$/i, (m, a) => `معمول = ${a} روزِ قبل`);
+    r(/^Changes are against the same days a week earlier\.? \* a week with fewer than (\d+) counted days$/i, (m, a) => `تغییرها نسبت به همان روزها در هفته‌ی قبل‌اند. * هفته‌ای با کمتر از ${a} روزِ شمرده‌شده`);
+    r(/^(\d{4}[-\/]\d{2}[-\/]\d{2}) \(Asia\/Tehran\)$/i, (m, a) => `${a} (به وقت تهران)`);
+    r(/^(\d+) notes? in the diagnostics$/i, (m, a) => `${a} یادداشت در عیب‌یابی`);
+    r(/^A user active on two services before appears in two rows, so the cells add up to more than the ([\d.,]+[KMB]?) unique users$/i, (m, a) => `کاربری که پیش‌تر در دو سرویس فعال بوده در دو ردیف می‌آید، پس جمع خانه‌ها از ${a} کاربر یکتا بیشتر می‌شود`);
+    r(/^Unit: orders$/i, () => "واحد: سفارش");
+    r(/^Vendor name on product · (.+)$/i, (m, a) => `نام فروشنده روی محصول · ${tr(a)}`);
+    r(/^(.+?) · logged by (.+)$/i, (m, a, b) => `${tr(a)} · ثبت‌شده توسط ${b}`);
+    r(/^([\d,]+)\+ orders$/i, (m, a) => `${a}+ سفارش`);
+    r(/^Cities with at least one net order, (\S+) to (\S+)$/i, (m, a, b) => `شهرهای دارای دست‌کم یک سفارش خالص، ${a} تا ${b}`);
+    r(/^([\d,]+) on an average day\s*[,،·]\s*([\d,]+) on (\S+)$/i, (m, a, b, d) => `${a} در یک روز معمولی، ${b} در ${d}`);
+    r(/^Show all (\d+)$/i, (m, a) => `نمایش هر ${a}`);
+    r(/^Green = better than the network \(all cities shown\), red = worse; the darkest is ±(\d+%) or more$/i, (m, a) => `سبز = بهتر از کل شبکه (همه‌ی شهرها نشان داده شده‌اند)، قرمز = بدتر؛ تیره‌ترین یعنی ±${a} یا بیشتر`);
+    r(/^Top (\d+) cities by traffic$/i, (m, a) => `${a} شهر پرترافیک`);
+    r(/^At least one (.+) order$/i, (m, a) => `دست‌کم یک سفارش ${a}`);
+    r(/^CR ([\d.]+%) of ([\d.,]+[KMB]?) valid sessions$/i, (m, a, b) => `CR ${a} از ${b} سشن معتبر`);
+    r(/^Grade ([A-F])$/, (m, a) => `درجه‌ی ${a}`);
+    r(/^(\d+) of (\d+) half hours measured \((\d+%)\)$/i, (m, a, b, c) => `${a} از ${b} نیم‌ساعت اندازه‌گیری شد (${c})`);
+    r(/^Only (\d+%) of submitted orders were placed within (\d+) minutes, against (\d+%) usually$/i, (m, a, b, c) => `فقط ${a} از سفارش‌های ارسال‌شده ظرف ${b} دقیقه ثبت شدند، در برابر ${c} در حالت معمول`);
     /* v3.2 — پنجره‌های «اثر کسب‌وکاری» و «چشم‌انداز پایان روز» */
     const QUAL = (x) => ({ limited: "محدود", adequate: "کافی", good: "خوب", strong: "قوی", insufficient: "ناکافی", poor: "ضعیف", none: "هیچ" }[x.toLowerCase()] || x);
     r(/^(\d{4}-\d{2}-\d{2}) \(Asia\/Tehran\) · (complete|partial|in progress|live)$/i, (m, a, b) => `${a} (به وقت تهران) · ${({ complete: "کامل", partial: "ناقص", "in progress": "در جریان", live: "زنده" })[b.toLowerCase()]}`);
