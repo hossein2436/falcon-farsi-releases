@@ -2081,7 +2081,7 @@ window.FF_DICT = {
   "where the orders went": "سفارش‌ها کجا رفتند",
   "net orders gained or lost at each part of the funnel": "سفارش خالصِ به‌دست‌آمده یا ازدست‌رفته در هر بخش قیف",
   "basket to payment": "سبد تا پرداخت",
-  "paid, not completed": "پرداخت‌شده ولی تکمیل‌نشده",
+  "paid, not completed": "پرداخت‌شده‌ی ناتمام",
   "more in cities whose funnel has an empty stage": "بیشتر در شهرهایی که قیفشان مرحله‌ی خالی دارد",
   "wet and dry cities": "شهرهای بارانی و خشک",
   "judged cities of the whole country, 1 mm or more counts as wet": "شهرهای بررسی‌شده‌ی کل کشور؛ ۱ میلی‌متر یا بیشتر بارانی حساب می‌شود",
@@ -2303,6 +2303,10 @@ window.FF_DICT = {
   "data complete": "داده کامل است",
   "supertype": "Supertype",
   "validated ·": "اعتبارسنجی‌شده ·",
+  "find a city": "جست‌وجوی شهر",
+  "vs last week": "نسبت به هفته‌ی گذشته",
+  "each release against the platforms it did not touch": "هر انتشار در برابر پلتفرم‌هایی که تغییر نکردند",
+  "log a release in the change log": "یک انتشار را در «تاریخچه‌ی تغییرات» ثبت کنید",
   "monday": "دوشنبه",
   "tuesday": "سه‌شنبه",
   "wednesday": "چهارشنبه",
@@ -2664,6 +2668,11 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     const gm = (mo, y) => `${month(mo)} ${y}`;
     r(new RegExp(`^${GMO} (\\d{4})$`, "i"), (m, mo, y) => gm(mo, y));
     r(/^(\d+)d$/, (m, n) => `${n} روز`);
+    r(/^against ([+−-]?[\d.,]+[KMB]?)$/i, (m, a) => `در برابر ${a}`);
+    r(/^of ([\d.,]+[KMB]?)$/i, (m, a) => `از ${a}`);
+    r(/^clicked ([\d.,]+[KMB]?)$/i, (m, a) => `${a} کلیک`);
+    r(/^(\d+) weeks?$/i, (m, a) => `${a} هفته`);
+    r(/^No release or rollout in the last (\d+) days$/i, (m, a) => `در ${a} روز گذشته هیچ انتشار یا عرضه‌ی تدریجی‌ای ثبت نشده است`);
     r(/^vs$/i, () => "در برابر");
     r(/^([\d.,]+[KMB]?) of ([\d.,]+[KMB]?)$/i, (m, a, b) => `${a} از ${b}`);
     r(/^(Retained|Inactive|Newly active|Churned) ([\d,]+) \((.+)\)$/i, (m, a, n, x) => `${tr(a)} ${n} (${tr(x)})`);
@@ -2713,7 +2722,7 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     r(/^Hours with under (\d+) usual orders stay grey$/i, (m, n) => `ساعت‌هایی که معمولاً کمتر از ${n} سفارش دارند خاکستری می‌مانند`);
     r(/^Bars: Net orders, line: Gross, dashed: mean Net per day \(([\d,]+)\)$/i, (m, a) => `میله: سفارش خالص، خط: ناخالص، خط‌چین: میانگین خالص روزانه (${a})`);
     r(/^, without (\d{4}\/\d{2}\/\d{2}) itself$/i, (m, d) => `، بدون خودِ ${d}`);
-    { const CAUSE = { "rain or snow": "باران یا برف", "add to cart": "افزودن به سبد", "paid, not completed": "پرداخت‌شده ولی تکمیل‌نشده", "basket to payment": "سبد تا پرداخت", "fewer vendors": "فروشنده‌ی کمتر", "fewer sessions": "سشن کمتر" };
+    { const CAUSE = { "rain or snow": "باران یا برف", "add to cart": "افزودن به سبد", "paid, not completed": "پرداخت‌شده‌ی ناتمام", "basket to payment": "سبد تا پرداخت", "fewer vendors": "فروشنده‌ی کمتر", "fewer sessions": "سشن کمتر" };
       r(/^(?:(?:Rain or snow|Add to cart|Paid, not completed|Basket to payment)(?:, |$))+$/i, (m) => m.match(/Rain or snow|Add to cart|Paid, not completed|Basket to payment/gi).map((x) => CAUSE[x.toLowerCase()]).join("، ")); }
     // پرومو، هیت‌مپ، میل فور وان، بقیه
     r(/^Gross ([\d.]+[KMB]?)\s*[,،·]\s*(\S+)$/i, (m, a, b) => `ناخالص ${a}، ${LRI}${b}${PDI}`);
@@ -3346,6 +3355,12 @@ for (const k in window.FF_SERVICES) if (!window.FF_DICT[k]) window.FF_DICT[k] = 
     /* کارت‌ها و پنجره‌های «اثر کسب‌وکاری» / «چشم‌انداز پایان روز» برای استایل v3.2 برچسب می‌خورند */
     const CARDK = [[/^(?:Business Impact|اثر کسب‌وکاری)$/i, "impact"], [/^(?:End-of-Day Outlook|چشم‌انداز پایان روز)$/i, "outlook"]];
     function tagCards() {
+      // فالکون برای جمله‌های انگلیسی dir="ltr" می‌گذارد؛ وقتی جمله فارسی شد، جهتش هم راست‌به‌چپ شود
+      if (S.rtl) document.querySelectorAll("main [dir=ltr]:not(input):not(textarea):not(code):not(pre)").forEach((el) => {
+        if (el.closest("svg")) return;
+        const t = el.textContent || ""; const fa = (t.match(/[؀-ۿ]/g) || []).length, la = (t.match(/[A-Za-z]/g) || []).length;
+        if (fa >= 6 && fa > la) { el.setAttribute("dir", "rtl"); el.setAttribute("data-ff-dirfix", ""); }
+      });
       document.querySelectorAll("main h2, [role=dialog] h2").forEach((h) => {
         const t = (h.textContent || "").replace(/[\u2066-\u2069]/g, "").trim(); const hit = CARDK.find(([re]) => re.test(t));
         if (!hit) return;
